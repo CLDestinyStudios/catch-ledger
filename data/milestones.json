@@ -1,0 +1,33 @@
+{
+  "milestones": [
+    { "date": "2026-11-11", "order": 1, "title": "Journal started", "details": "Starting line. Global rank 14,886 and US rank 1,865.", "photo": null },
+    { "date": "2026-11-21", "slot": "morning", "order": 1, "title": "Broke top 14,000 globally", "details": "Morning snapshot. Global rank 13,987 at 1,432 pp.", "photo": null },
+    { "date": "2026-11-21", "slot": "evening", "order": 2, "title": "New top play", "details": "Evening snapshot. Global rank 13,658 at 1,468 pp.", "photo": null },
+    { "date": "2026-11-27", "slot": "night", "order": 1, "title": "Level 71 reached", "details": "Night snapshot. Level 71, 23% toward the next level. Global rank 13,156.", "photo": null },
+    { "date": "2026-11-27", "slot": "night", "order": 2, "title": "SS on GRIM", "details": "FLORE - GRIM (Nightcore & Cut Ver.) [DIZZY'S PLATTER]. 2.82 stars, 100.00% accuracy, 227x full combo, 81pp.", "photo": "/gallery/2026-11-27-ss-flore-grim-dizzy-platter-blurred.png" },
+    { "date": "2026-11-27", "slot": "night", "order": 3, "title": "First 80pp play", "details": "81pp on GRIM [DIZZY'S PLATTER], full combo.", "photo": "/gallery/2026-11-27-ss-flore-grim-dizzy-platter-blurred.png", "major": true },
+    { "date": "2026-11-28", "slot": "morning", "order": 3, "title": "Broke top 13,000 globally", "details": "Morning session. First logged under 13k at global rank 12,819; later the same morning 12,730 at 1,585.78 pp.", "photo": null, "major": true },
+    { "date": "2026-11-28", "slot": "morning", "order": 2, "title": "SS on Science Blaster", "details": "SpellingPhailer - Science Blaster (Cut Ver.) [Verti's Platter]. 2.72 stars, 100.00% accuracy, 184x full combo, 75pp.", "photo": "/gallery/2026-11-28-science-blaster-ss-blurred.png" },
+    { "date": "2026-11-28", "slot": "morning", "order": 1, "title": "Broke top 1,600 US", "details": "Morning API sync. Country rank 1,561.", "photo": null },
+    { "date": "2026-11-28", "slot": "morning", "order": 4, "title": "Highest-star clear: Sakuzyo - Imprinting [Rain] 4.16★ (B, 93.44%)", "details": "New personal star high at the time. 4.16 stars, B rank, 93.44% accuracy, 106/730 combo, 17pp.", "photo": "/gallery/2026-11-28-imprinting-b-blurred.png" },
+    { "date": "2026-11-28", "slot": "morning", "order": 5, "title": "Highest-star clear: inoqx - WISH [zileni's rain] 4.4★ (B, 90.61%)", "details": "Passed a few minutes after Imprinting and became the new personal star high. 4.4 stars, B rank, 90.61% accuracy, 63 combo, 3.94pp.", "photo": null },
+    { "date": "2026-11-28", "slot": "evening", "order": 3, "title": "Broke 1,600pp", "details": "Evening session. First logged over 1,600 at 1,604.39 pp, global rank 12,564, US rank 1,543.", "photo": "/gallery/2026-11-28-champion-cynthia-ss-blurred.png", "major": true },
+    { "date": "2026-11-28", "slot": "evening", "order": 2, "title": "SS on Go Ichinose - Champion Cynthia [Platter] (2.58★, 68pp)", "details": "2.58★, 100.00% accuracy, 214x full combo, 67.51pp. The play that pushed the profile over 1,600pp.", "photo": "/gallery/2026-11-28-champion-cynthia-ss-blurred.png" },
+    { "date": "2026-11-28", "slot": "evening", "order": 6, "title": "New #1 top play: M-Project feat. Mayumi Morinaga - D.C. al coda (Game Ver.) [thx for egg's Platter] 87pp (S, 99.61%), dethroning GRIM 81.03pp", "details": "Evening session. 2.99★, S rank, 99.62% accuracy (screenshot 99.61%), 327/334 combo, 1 miss, 86.86pp. Dethroned FLØRE — GRIM [DIZZY'S PLATTER] 81.03pp as the new #1 top play.", "photo": "/gallery/2026-11-28-dc-al-coda-s-blurred.png", "major": true },
+    { "date": "2026-11-28", "slot": "evening", "order": 5, "title": "Broke top 12,500 global", "details": "Evening session. First logged under 12,500 at global rank 12,275 and 1,640.62 pp (screenshot showed 12,297).", "photo": null, "major": true },
+    { "date": "2026-11-28", "slot": "evening", "order": 4, "title": "Broke top 1,500 US", "details": "Evening API sync. Country rank 1,499.", "photo": null },
+    { "date": "2026-11-28", "slot": "evening", "order": 7, "title": "Highest-star S: Sasaki Kissa feat. NIGEMIZU AMU - PUNCH PUNCH FOREVER! (TV Size) [SHAMEIMARU'S PLATTER FOREVER!] 3.12★ (S, 77pp)", "details": "Evening session. 3.12★ (screenshot 3.11★), S rank, 99.78% accuracy, 170/319 combo, 1 miss, 76.8pp (screenshot 77pp). New #3 top play, behind D.C. al coda 86.86pp and GRIM 81.03pp. Highest S in the best-100, ahead of the previous high of 3.08★.", "photo": "/gallery/2026-11-28-punch-punch-forever-s-77pp-blurred.png" },
+    { "date": "2026-11-28", "slot": "evening", "order": 8, "title": "Level 72 reached", "details": "Evening API sync. Level 72, 1% toward the next level. Global rank 12,181, US rank 1,480, 1,654.62 pp.", "photo": null }
+  ],
+  "open": [
+    { "id": "pass-5", "order": 1, "kind": "pass", "title": "First 5★ pass", "details": "Highest-star clear: 4.4★ on inoqx — WISH [zileni's rain].", "current": 4.4, "target": 5, "unit": "★", "currentLabel": "4.4★ WISH", "targetLabel": "5★", "date": "2026-11-28" },
+    { "id": "pp-100", "order": 2, "kind": "top-pp", "title": "First 100pp play", "details": "Current top play: 86.86pp on M-Project feat. Mayumi Morinaga — D.C. al coda (Game Ver.) [thx for egg's Platter].", "current": 86.86, "target": 100, "unit": "pp", "currentLabel": "86.86pp D.C. al coda", "targetLabel": "100pp", "date": "2026-11-28" },
+    { "id": "pass-6", "order": 3, "kind": "pass", "title": "First 6★ pass", "details": "Highest-star clear: 4.4★ on inoqx — WISH [zileni's rain].", "current": 4.4, "target": 6, "unit": "★", "currentLabel": "4.4★ WISH", "targetLabel": "6★", "date": "2026-11-28" },
+    { "id": "fc-3", "order": 4, "kind": "fc", "title": "First 3★ FC", "details": "Highest-star FC in the top plays: 2.83★ SS on FLØRE — GRIM (Nightcore & Cut Ver.) [DIZZY'S PLATTER].", "current": 2.83, "target": 3, "unit": "★", "currentLabel": "2.83★ GRIM", "targetLabel": "3★", "date": "2026-11-28" }
+  ],
+  "records": {
+    "highestPassStars": 4.4,
+    "highestPassLabel": "4.4★ WISH",
+    "highestPassDetails": "inoqx — WISH [zileni's rain]"
+  }
+}

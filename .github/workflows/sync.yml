@@ -1,0 +1,42 @@
+name: osu! sync
+
+on:
+  schedule:
+    # Every 4 hours. The osu! "recent" feed only covers ~24h, so this never misses a pass.
+    - cron: "17 */4 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: osu-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Rescue legacy images (one-time, skips anything already saved)
+        run: node scripts/fetch-legacy-assets.mjs
+
+      - name: Pull stats from the osu! API
+        env:
+          OSU_CLIENT_ID: ${{ secrets.OSU_CLIENT_ID }}
+          OSU_CLIENT_SECRET: ${{ secrets.OSU_CLIENT_SECRET }}
+          OSU_USER: ${{ secrets.OSU_USER }}
+        run: node scripts/sync.mjs
+
+      - name: Commit if anything changed
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then echo "Nothing new."; exit 0; fi
+          git config user.name "Miso (Catch Ledger sync)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data public
+          git commit -m "Sync: $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push
