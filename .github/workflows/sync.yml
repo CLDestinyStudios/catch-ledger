@@ -33,6 +33,7 @@ jobs:
         run: node scripts/sync.mjs
 
       - name: Commit if anything changed
+        if: always()
         run: |
           if [ -z "$(git status --porcelain)" ]; then echo "Nothing new."; exit 0; fi
           git config user.name "Miso (Catch Ledger sync)"
