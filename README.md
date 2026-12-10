@@ -8,7 +8,7 @@ Private osu!catch progress journal, starring Miso.
 
 ## Secrets (repo Settings → Secrets and variables → Actions)
 - `OSU_CLIENT_ID`, `OSU_CLIENT_SECRET` – from an OAuth app at https://osu.ppy.sh/home/account/edit#oauth
-- `OSU_USER` – your osu! username or user id
+- `OSU_USER` – set in `.github/workflows/sync.yml` (currently 15058232, overlordHONESTY)
 
 ## Adding things by hand
 - Screenshot: drop the image in `public/gallery/`, add an entry to `data/gallery.json`, and optionally set `screenshot` on the matching play in `data/topPlays.json`.
