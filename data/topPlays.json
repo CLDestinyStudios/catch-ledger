@@ -1,6 +1,22 @@
 {
  "plays": [
   {
+   "date": "2026-12-04",
+   "map": "ShortStumpyEngine — Thick of HiT (S8-10 Opening Mashup)",
+   "difficulty": "zonda's rain",
+   "stars": 3.44,
+   "mods": [],
+   "accuracy": 99.26,
+   "pp": 114.71,
+   "maxCombo": 178,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2506744/covers/cover@2x.jpg?1777821017",
+   "scoreRank": "S",
+   "beatmapsetId": 2506744,
+   "beatmapId": 5525546
+  },
+  {
    "date": "2026-11-28",
    "map": "M-Project feat. Mayumi Morinaga — D.C. al coda (Game Ver.)",
    "difficulty": "thx for egg's Platter",
@@ -13,11 +29,12 @@
    "screenshot": "/gallery/2026-11-28-dc-al-coda-s-blurred.png",
    "cover": "https://assets.ppy.sh/beatmaps/2222005/covers/cover@2x.jpg?1727729670",
    "scoreRank": "S",
-   "beatmapsetId": 2222005
+   "beatmapsetId": 2222005,
+   "beatmapId": 4711100
   },
   {
    "date": "2026-11-27",
-   "map": "FLØRE — GRIM (Nightcore & Cut Ver.)",
+   "map": "FLORE — GRIM (Nightcore & Cut Ver.)",
    "difficulty": "DIZZY'S PLATTER",
    "stars": 2.83,
    "mods": [],
@@ -28,11 +45,44 @@
    "screenshot": "/gallery/2026-11-27-ss-flore-grim-dizzy-platter-blurred.png",
    "cover": "https://assets.ppy.sh/beatmaps/2516429/covers/cover@2x.jpg?1778359984",
    "scoreRank": "X",
-   "beatmapsetId": 2516429
+   "beatmapsetId": 2516429,
+   "beatmapId": 5553710
+  },
+  {
+   "date": "2026-12-04",
+   "map": "Sakuzyo — Imprinting",
+   "difficulty": "Platter",
+   "stars": 2.98,
+   "mods": [],
+   "accuracy": 99.58,
+   "pp": 79.81,
+   "maxCombo": 484,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2616880/covers/cover@2x.jpg?1793741782",
+   "scoreRank": "S",
+   "beatmapsetId": 2616880,
+   "beatmapId": 5869423
+  },
+  {
+   "date": "2026-12-04",
+   "map": "Sakuragawa Megu — Hayo, New World. (TV Size)",
+   "difficulty": "Zonda's Platter",
+   "stars": 3,
+   "mods": [],
+   "accuracy": 99.42,
+   "pp": 77.89,
+   "maxCombo": 256,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2592861/covers/cover@2x.jpg?1792767398",
+   "scoreRank": "S",
+   "beatmapsetId": 2592861,
+   "beatmapId": 5875976
   },
   {
    "date": "2026-11-28",
-   "map": "佐々木喫茶 (feat. 逃げ水あむ) — パンチパンチフォーエバー! (TV Size)",
+   "map": "Sasaki Kissa (feat. NIGEMIZU AMU) — PUNCH PUNCH FOREVER! (TV Size)",
    "difficulty": "SHAMEIMARU'S PLATTER FOREVER!",
    "stars": 3.12,
    "mods": [],
@@ -43,7 +93,8 @@
    "screenshot": "/gallery/2026-11-28-punch-punch-forever-s-77pp-blurred.png",
    "cover": "https://assets.ppy.sh/beatmaps/2133722/covers/cover@2x.jpg?1732636906",
    "scoreRank": "S",
-   "beatmapsetId": 2133722
+   "beatmapsetId": 2133722,
+   "beatmapId": 4490210
   },
   {
    "date": "2026-11-28",
@@ -58,7 +109,8 @@
    "screenshot": "/gallery/2026-11-28-science-blaster-ss-blurred.png",
    "cover": "https://assets.ppy.sh/beatmaps/2220108/covers/cover@2x.jpg?1724874267",
    "scoreRank": "X",
-   "beatmapsetId": 2220108
+   "beatmapsetId": 2220108,
+   "beatmapId": 4706704
   },
   {
    "date": "2026-11-21",
@@ -73,11 +125,28 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/1446113/covers/cover@2x.jpg?1650709175",
    "scoreRank": "S",
-   "beatmapsetId": 1446113
+   "beatmapsetId": 1446113,
+   "beatmapId": 3354271
+  },
+  {
+   "date": "2026-12-04",
+   "map": "Montablan64 — Harumachi Clover",
+   "difficulty": "Rain",
+   "stars": 3.23,
+   "mods": [],
+   "accuracy": 96.68,
+   "pp": 70.97,
+   "maxCombo": 136,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1792964/covers/cover@2x.jpg?1665595440",
+   "scoreRank": "A",
+   "beatmapsetId": 1792964,
+   "beatmapId": 3674416
   },
   {
    "date": "2026-11-13",
-   "map": "式浦。 — パッチワーク",
+   "map": "Shikiura. — Patchwork",
    "difficulty": "xornado's Platter",
    "stars": 2.69,
    "mods": [],
@@ -88,7 +157,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2443418/covers/cover@2x.jpg?1770227988",
    "scoreRank": "S",
-   "beatmapsetId": 2443418
+   "beatmapsetId": 2443418,
+   "beatmapId": 5335657
   },
   {
    "date": "2026-11-28",
@@ -103,7 +173,40 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2312480/covers/cover@2x.jpg?1774569609",
    "scoreRank": "S",
-   "beatmapsetId": 2312480
+   "beatmapsetId": 2312480,
+   "beatmapId": 4948068
+  },
+  {
+   "date": "2026-12-04",
+   "map": "t+pazolite — Electric Butterfly (Cut Ver.)",
+   "difficulty": "Platter",
+   "stars": 3.2,
+   "mods": [],
+   "accuracy": 99.22,
+   "pp": 68.75,
+   "maxCombo": 276,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2136470/covers/cover@2x.jpg?1772202072",
+   "scoreRank": "S",
+   "beatmapsetId": 2136470,
+   "beatmapId": 4495901
+  },
+  {
+   "date": "2026-12-04",
+   "map": "Kurokotei — wtf",
+   "difficulty": "platter",
+   "stars": 3.01,
+   "mods": [],
+   "accuracy": 98.22,
+   "pp": 68.69,
+   "maxCombo": 122,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2068896/covers/cover@2x.jpg?1704931469",
+   "scoreRank": "S",
+   "beatmapsetId": 2068896,
+   "beatmapId": 4328918
   },
   {
    "date": "2026-11-21",
@@ -118,7 +221,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/1544899/covers/cover@2x.jpg?1693188574",
    "scoreRank": "S",
-   "beatmapsetId": 1544899
+   "beatmapsetId": 1544899,
+   "beatmapId": 3157786
   },
   {
    "date": "2026-11-27",
@@ -133,11 +237,12 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2419197/covers/cover@2x.jpg?1765738882",
    "scoreRank": "S",
-   "beatmapsetId": 2419197
+   "beatmapsetId": 2419197,
+   "beatmapId": 5334341
   },
   {
    "date": "2026-11-28",
-   "map": "一之瀬 剛 — チャンピオンシロナ",
+   "map": "Go Ichinose — Champion Cynthia",
    "difficulty": "Platter",
    "stars": 2.58,
    "mods": [],
@@ -148,22 +253,8 @@
    "screenshot": "/gallery/2026-11-28-champion-cynthia-ss-blurred.png",
    "cover": "https://assets.ppy.sh/beatmaps/2083304/covers/cover@2x.jpg?1707401668",
    "scoreRank": "X",
-   "beatmapsetId": 2083304
-  },
-  {
-   "date": "2026-11-26",
-   "map": "ShortStumpyEngine — Thick of HiT (S8-10 Opening Mashup)",
-   "difficulty": "zonda's rain",
-   "stars": 3.44,
-   "mods": [],
-   "accuracy": 97.04,
-   "pp": 67.23,
-   "maxCombo": 76,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/2506744/covers/cover@2x.jpg?1777821017",
-   "scoreRank": "A",
-   "beatmapsetId": 2506744
+   "beatmapsetId": 2083304,
+   "beatmapId": 4363288
   },
   {
    "date": "2026-11-20",
@@ -171,18 +262,19 @@
    "difficulty": "Platter",
    "stars": 3.01,
    "mods": [],
-   "accuracy": 99.07,
+   "accuracy": 98.77,
    "pp": 66.68,
    "maxCombo": 156,
    "notes": "",
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/1357790/covers/cover@2x.jpg?1631516785",
    "scoreRank": "S",
-   "beatmapsetId": 1357790
+   "beatmapsetId": 1357790,
+   "beatmapId": 2809922
   },
   {
    "date": "2026-11-28",
-   "map": "上原和彦, 上高治己 — Climactic Battle",
+   "map": "Kazuhiko Uehara, Harumi Ueko — Climactic Battle",
    "difficulty": "Malai's Platter",
    "stars": 2.91,
    "mods": [],
@@ -193,7 +285,40 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2407802/covers/cover@2x.jpg?1763766299",
    "scoreRank": "A",
-   "beatmapsetId": 2407802
+   "beatmapsetId": 2407802,
+   "beatmapId": 5227603
+  },
+  {
+   "date": "2026-12-04",
+   "map": "S3RL — Bass Slut (Original Mix) (Cut Ver.)",
+   "difficulty": "Bastian's Rain",
+   "stars": 3.89,
+   "mods": [],
+   "accuracy": 96.96,
+   "pp": 66.17,
+   "maxCombo": 186,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2419318/covers/cover@2x.jpg?1769346069",
+   "scoreRank": "A",
+   "beatmapsetId": 2419318,
+   "beatmapId": 5333227
+  },
+  {
+   "date": "2026-12-03",
+   "map": "Jack Black — Steve's Lava Chicken",
+   "difficulty": "Jakku's Platter",
+   "stars": 2.87,
+   "mods": [],
+   "accuracy": 99.13,
+   "pp": 65.81,
+   "maxCombo": 113,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2352142/covers/cover@2x.jpg?1746800672",
+   "scoreRank": "S",
+   "beatmapsetId": 2352142,
+   "beatmapId": 5063061
   },
   {
    "date": "2026-11-09",
@@ -208,7 +333,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2383655/covers/cover@2x.jpg?1750552823",
    "scoreRank": "X",
-   "beatmapsetId": 2383655
+   "beatmapsetId": 2383655,
+   "beatmapId": 5153844
   },
   {
    "date": "2026-11-28",
@@ -223,11 +349,12 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/579551/covers/cover@2x.jpg?1650654567",
    "scoreRank": "S",
-   "beatmapsetId": 579551
+   "beatmapsetId": 579551,
+   "beatmapId": 1252437
   },
   {
    "date": "2026-11-28",
-   "map": "エレン・ジョー (CV: 若山詩音) — モエチャッカファイア",
+   "map": "Ellen Joe (CV: Shion Wakayama) — MoeChakkaFire",
    "difficulty": "Hex's Platter",
    "stars": 2.91,
    "mods": [],
@@ -238,22 +365,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2423486/covers/cover@2x.jpg?1757177795",
    "scoreRank": "S",
-   "beatmapsetId": 2423486
-  },
-  {
-   "date": "2026-11-28",
-   "map": "Jack Black — Steve's Lava Chicken",
-   "difficulty": "Jakku's Platter",
-   "stars": 2.87,
-   "mods": [],
-   "accuracy": 99.13,
-   "pp": 64.31,
-   "maxCombo": 97,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/2352142/covers/cover@2x.jpg?1746800672",
-   "scoreRank": "S",
-   "beatmapsetId": 2352142
+   "beatmapsetId": 2423486,
+   "beatmapId": 5280396
   },
   {
    "date": "2026-11-10",
@@ -268,11 +381,12 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/591442/covers/cover@2x.jpg?1650661949",
    "scoreRank": "S",
-   "beatmapsetId": 591442
+   "beatmapsetId": 591442,
+   "beatmapId": 1332881
   },
   {
    "date": "2026-11-28",
-   "map": "Montablan64 — 春待ちクローバー",
+   "map": "Montablan64 — Harumachi Clover",
    "difficulty": "Platter",
    "stars": 2.53,
    "mods": [],
@@ -283,7 +397,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/1792964/covers/cover@2x.jpg?1665595440",
    "scoreRank": "S",
-   "beatmapsetId": 1792964
+   "beatmapsetId": 1792964,
+   "beatmapId": 3674418
   },
   {
    "date": "2026-11-26",
@@ -298,7 +413,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2563238/covers/cover@2x.jpg?1782219744",
    "scoreRank": "S",
-   "beatmapsetId": 2563238
+   "beatmapsetId": 2563238,
+   "beatmapId": 5699056
   },
   {
    "date": "2026-11-09",
@@ -313,11 +429,12 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2514626/covers/cover@2x.jpg?1780437027",
    "scoreRank": "S",
-   "beatmapsetId": 2514626
+   "beatmapsetId": 2514626,
+   "beatmapId": 5650541
   },
   {
    "date": "2026-11-28",
-   "map": "目黒将司 — Period",
+   "map": "Meguro Shoji — Period",
    "difficulty": "Platter",
    "stars": 2.99,
    "mods": [],
@@ -328,7 +445,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/1669802/covers/cover@2x.jpg?1677725391",
    "scoreRank": "S",
-   "beatmapsetId": 1669802
+   "beatmapsetId": 1669802,
+   "beatmapId": 4011643
   },
   {
    "date": "2026-11-27",
@@ -343,7 +461,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/788905/covers/cover@2x.jpg?1650664492",
    "scoreRank": "S",
-   "beatmapsetId": 788905
+   "beatmapsetId": 788905,
+   "beatmapId": 1655891
   },
   {
    "date": "2026-11-10",
@@ -358,7 +477,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2377334/covers/cover@2x.jpg?1758681144",
    "scoreRank": "X",
-   "beatmapsetId": 2377334
+   "beatmapsetId": 2377334,
+   "beatmapId": 5175981
   },
   {
    "date": "2026-11-28",
@@ -373,7 +493,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/1919493/covers/cover@2x.jpg?1678124029",
    "scoreRank": "A",
-   "beatmapsetId": 1919493
+   "beatmapsetId": 1919493,
+   "beatmapId": 3961496
   },
   {
    "date": "2026-11-10",
@@ -388,11 +509,12 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/1669850/covers/cover@2x.jpg?1711153431",
    "scoreRank": "S",
-   "beatmapsetId": 1669850
+   "beatmapsetId": 1669850,
+   "beatmapId": 4463279
   },
   {
    "date": "2026-11-28",
-   "map": "久遠千歳 — FOREST",
+   "map": "Kudou Chitose — FOREST",
    "difficulty": "PLATTER",
    "stars": 2.59,
    "mods": [],
@@ -403,7 +525,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/1926110/covers/cover@2x.jpg?1684518032",
    "scoreRank": "S",
-   "beatmapsetId": 1926110
+   "beatmapsetId": 1926110,
+   "beatmapId": 4014002
   },
   {
    "date": "2026-11-10",
@@ -418,7 +541,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2377334/covers/cover@2x.jpg?1758681144",
    "scoreRank": "A",
-   "beatmapsetId": 2377334
+   "beatmapsetId": 2377334,
+   "beatmapId": 5159972
   },
   {
    "date": "2026-11-09",
@@ -433,11 +557,12 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2506744/covers/cover@2x.jpg?1777821017",
    "scoreRank": "S",
-   "beatmapsetId": 2506744
+   "beatmapsetId": 2506744,
+   "beatmapId": 5525545
   },
   {
    "date": "2026-11-28",
-   "map": "近藤浩治 — ＭＡＰ５ （迷いの森）",
+   "map": "Kondo Koji — MAP5 (Mayoi no Mori)",
    "difficulty": "Stage 4",
    "stars": 2.93,
    "mods": [],
@@ -448,7 +573,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/1641935/covers/cover@2x.jpg?1650056275",
    "scoreRank": "A",
-   "beatmapsetId": 1641935
+   "beatmapsetId": 1641935,
+   "beatmapId": 3351184
   },
   {
    "date": "2026-11-21",
@@ -456,18 +582,35 @@
    "difficulty": "Platter",
    "stars": 3.05,
    "mods": [],
-   "accuracy": 98.72,
+   "accuracy": 98.54,
    "pp": 57.12,
    "maxCombo": 164,
    "notes": "",
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2442300/covers/cover@2x.jpg?1770208180",
    "scoreRank": "S",
-   "beatmapsetId": 2442300
+   "beatmapsetId": 2442300,
+   "beatmapId": 5328951
+  },
+  {
+   "date": "2026-12-04",
+   "map": "Yu-Peng Chen @HOYO-MiX — Reconnaissance Captain",
+   "difficulty": "Glacier",
+   "stars": 3,
+   "mods": [],
+   "accuracy": 96.22,
+   "pp": 57.1,
+   "maxCombo": 80,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1539665/covers/cover@2x.jpg?1629817140",
+   "scoreRank": "A",
+   "beatmapsetId": 1539665,
+   "beatmapId": 3147664
   },
   {
    "date": "2026-11-28",
-   "map": "平野義人 — Opening",
+   "map": "Yoshito Hirano — Opening",
    "difficulty": "MBomb's Platter",
    "stars": 2.85,
    "mods": [],
@@ -478,7 +621,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/290520/covers/cover@2x.jpg?1650628209",
    "scoreRank": "A",
-   "beatmapsetId": 290520
+   "beatmapsetId": 290520,
+   "beatmapId": 654837
   },
   {
    "date": "2026-10-22",
@@ -493,7 +637,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2499570/covers/cover@2x.jpg?1771093258",
    "scoreRank": "A",
-   "beatmapsetId": 2499570
+   "beatmapsetId": 2499570,
+   "beatmapId": 5500363
   },
   {
    "date": "2026-11-21",
@@ -508,7 +653,24 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/471346/covers/cover@2x.jpg?1650642240",
    "scoreRank": "S",
-   "beatmapsetId": 471346
+   "beatmapsetId": 471346,
+   "beatmapId": 1007525
+  },
+  {
+   "date": "2026-12-04",
+   "map": "Renard — Layers Of Shit",
+   "difficulty": "MBomb's Platter",
+   "stars": 2.91,
+   "mods": [],
+   "accuracy": 98.05,
+   "pp": 54.93,
+   "maxCombo": 72,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/322121/covers/cover@2x.jpg?1650631826",
+   "scoreRank": "S",
+   "beatmapsetId": 322121,
+   "beatmapId": 758848
   },
   {
    "date": "2026-11-12",
@@ -523,41 +685,28 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2580772/covers/cover@2x.jpg?1792981216",
    "scoreRank": "S",
-   "beatmapsetId": 2580772
+   "beatmapsetId": 2580772,
+   "beatmapId": 5792412
   },
   {
    "date": "2026-11-28",
-   "map": "랍도 — 퉁퉁라이드",
+   "map": "Rabdo — Tungtungride",
    "difficulty": "Platter",
    "stars": 2.99,
    "mods": [],
-   "accuracy": 99.13,
+   "accuracy": 98.99,
    "pp": 54.44,
    "maxCombo": 187,
    "notes": "",
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2390090/covers/cover@2x.jpg?1758224580",
    "scoreRank": "S",
-   "beatmapsetId": 2390090
+   "beatmapsetId": 2390090,
+   "beatmapId": 5174883
   },
   {
    "date": "2026-11-27",
-   "map": "削除 — Imprinting",
-   "difficulty": "Platter",
-   "stars": 2.98,
-   "mods": [],
-   "accuracy": 98.45,
-   "pp": 53.4,
-   "maxCombo": 260,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/2616880/covers/cover@2x.jpg?1793741782",
-   "scoreRank": "S",
-   "beatmapsetId": 2616880
-  },
-  {
-   "date": "2026-11-27",
-   "map": "花坂結衣(CV：Ｍ・Ａ・Ｏ) — 春待ちクローバー",
+   "map": "Hanasaka Yui(CV: M.A.O) — Harumachi Clover",
    "difficulty": "Ascenshichan's Light Rain",
    "stars": 3.33,
    "mods": [],
@@ -568,22 +717,24 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/611826/covers/cover@2x.jpg?1650649861",
    "scoreRank": "A",
-   "beatmapsetId": 611826
+   "beatmapsetId": 611826,
+   "beatmapId": 1291405
   },
   {
    "date": "2026-11-21",
-   "map": "平野綾、加藤英美里、福原香織、遠藤綾 — もってけ！セーラーふく (TV Size)",
+   "map": "Hirano Aya, Katou Emiri, Fukuhara Kaori, Endou Aya — Motteke! Sailor Fuku (TV Size)",
    "difficulty": "Platter",
    "stars": 2.81,
    "mods": [],
-   "accuracy": 98.58,
+   "accuracy": 98.43,
    "pp": 52.97,
    "maxCombo": 249,
    "notes": "",
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/1822454/covers/cover@2x.jpg?1680360092",
    "scoreRank": "S",
-   "beatmapsetId": 1822454
+   "beatmapsetId": 1822454,
+   "beatmapId": 3748300
   },
   {
    "date": "2026-11-26",
@@ -598,7 +749,24 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2475962/covers/cover@2x.jpg?1784243645",
    "scoreRank": "A",
-   "beatmapsetId": 2475962
+   "beatmapsetId": 2475962,
+   "beatmapId": 5545851
+  },
+  {
+   "date": "2026-12-03",
+   "map": "TIA feat. Le Thien Hieu — Ai Dua Em Ve (Cukak Remix) (Agnes Tachyon Low Cortisol Edit) (Cut Ver.)",
+   "difficulty": "FruktoLove's Rain",
+   "stars": 2.9,
+   "mods": [],
+   "accuracy": 96.93,
+   "pp": 51.66,
+   "maxCombo": 70,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2524788/covers/cover@2x.jpg?1774645968",
+   "scoreRank": "A",
+   "beatmapsetId": 2524788,
+   "beatmapId": 5577814
   },
   {
    "date": "2026-11-26",
@@ -613,11 +781,12 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/921053/covers/cover@2x.jpg?1650687856",
    "scoreRank": "S",
-   "beatmapsetId": 921053
+   "beatmapsetId": 921053,
+   "beatmapId": 1943566
   },
   {
    "date": "2026-11-14",
-   "map": "木戸 衣吹 & 山崎 エリイ — pupa",
+   "map": "Kido Ibuki & Yamazaki Erii — pupa",
    "difficulty": "Salad",
    "stars": 2.31,
    "mods": [],
@@ -628,7 +797,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/192208/covers/cover@2x.jpg?1650623438",
    "scoreRank": "S",
-   "beatmapsetId": 192208
+   "beatmapsetId": 192208,
+   "beatmapId": 457372
   },
   {
    "date": "2026-11-27",
@@ -643,7 +813,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2363570/covers/cover@2x.jpg?1747834522",
    "scoreRank": "S",
-   "beatmapsetId": 2363570
+   "beatmapsetId": 2363570,
+   "beatmapId": 5095601
   },
   {
    "date": "2026-11-21",
@@ -658,11 +829,12 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/1141444/covers/cover@2x.jpg?1622185811",
    "scoreRank": "S",
-   "beatmapsetId": 1141444
+   "beatmapsetId": 1141444,
+   "beatmapId": 2384118
   },
   {
    "date": "2026-11-09",
-   "map": "藍月なくる — ぷれぜんたー☆ (Cut Ver.)",
+   "map": "Aitsuki Nakuru — Presenter* (Cut Ver.)",
    "difficulty": "Vaqu's Salad",
    "stars": 2.34,
    "mods": [],
@@ -673,7 +845,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2533025/covers/cover@2x.jpg?1783526610",
    "scoreRank": "S",
-   "beatmapsetId": 2533025
+   "beatmapsetId": 2533025,
+   "beatmapId": 5683263
   },
   {
    "date": "2026-11-13",
@@ -688,7 +861,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2414009/covers/cover@2x.jpg?1783011866",
    "scoreRank": "A",
-   "beatmapsetId": 2414009
+   "beatmapsetId": 2414009,
+   "beatmapId": 5249954
   },
   {
    "date": "2026-11-20",
@@ -703,7 +877,8 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2471999/covers/cover@2x.jpg?1775922243",
    "scoreRank": "S",
-   "beatmapsetId": 2471999
+   "beatmapsetId": 2471999,
+   "beatmapId": 5598107
   },
   {
    "date": "2026-11-28",
@@ -718,22 +893,40 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2120798/covers/cover@2x.jpg?1705662489",
    "scoreRank": "S",
-   "beatmapsetId": 2120798
+   "beatmapsetId": 2120798,
+   "beatmapId": 4456163
   },
   {
    "date": "2026-11-28",
-   "map": "NAKAMA & Mc Staff — DIA DELÍCIA",
+   "map": "NAKAMA & Mc Staff — DIA DELICIA",
    "difficulty": "PLATTER",
    "stars": 2.5,
    "mods": [],
-   "accuracy": 98.63,
+   "accuracy": 98.47,
    "pp": 49.37,
    "maxCombo": 224,
    "notes": "",
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/2464354/covers/cover@2x.jpg?1768643843",
    "scoreRank": "S",
-   "beatmapsetId": 2464354
+   "beatmapsetId": 2464354,
+   "beatmapId": 5393647
+  },
+  {
+   "date": "2026-12-09",
+   "map": "Totaka Kazumi — Pumpkin Zone",
+   "difficulty": "Platter",
+   "stars": 2.6,
+   "mods": [],
+   "accuracy": 98.66,
+   "pp": 49.22,
+   "maxCombo": 62,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2071212/covers/cover@2x.jpg?1697917236",
+   "scoreRank": "S",
+   "beatmapsetId": 2071212,
+   "beatmapId": 4333891
   },
   {
    "date": "2026-11-28",
@@ -748,7 +941,666 @@
    "screenshot": null,
    "cover": "https://assets.ppy.sh/beatmaps/1835043/covers/cover@2x.jpg?1664724267",
    "scoreRank": "A",
-   "beatmapsetId": 1835043
+   "beatmapsetId": 1835043,
+   "beatmapId": 3772229
+  },
+  {
+   "date": "2026-11-10",
+   "map": "Beach Bunny — Cloud 9 (Cut Ver.)",
+   "difficulty": "Smoke's Insane",
+   "stars": 3.44,
+   "mods": [],
+   "accuracy": 96.76,
+   "pp": 48.73,
+   "maxCombo": 163,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2525652/covers/cover@2x.jpg?1775379966",
+   "scoreRank": "A",
+   "beatmapsetId": 2525652,
+   "beatmapId": 5583414
+  },
+  {
+   "date": "2026-11-21",
+   "map": "nao — Towa naru Kizuna to Omoi no Kiseki",
+   "difficulty": "Platter",
+   "stars": 2.93,
+   "mods": [],
+   "accuracy": 98.36,
+   "pp": 48.72,
+   "maxCombo": 244,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/601392/covers/cover@2x.jpg?1650660633",
+   "scoreRank": "S",
+   "beatmapsetId": 601392,
+   "beatmapId": 1368964
+  },
+  {
+   "date": "2026-11-26",
+   "map": "saradisk — 183 - yo-kai disco",
+   "difficulty": "shameimaru's platter",
+   "stars": 3.18,
+   "mods": [],
+   "accuracy": 97.94,
+   "pp": 48.71,
+   "maxCombo": 153,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2159774/covers/cover@2x.jpg?1729867710",
+   "scoreRank": "A",
+   "beatmapsetId": 2159774,
+   "beatmapId": 4818782
+  },
+  {
+   "date": "2026-11-27",
+   "map": "Hei Shou De Yu Tou — o i i a i o o o o o i a i",
+   "difficulty": "Platter",
+   "stars": 2.84,
+   "mods": [],
+   "accuracy": 98.26,
+   "pp": 47.98,
+   "maxCombo": 110,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2165425/covers/cover@2x.jpg?1755527045",
+   "scoreRank": "S",
+   "beatmapsetId": 2165425,
+   "beatmapId": 5164166
+  },
+  {
+   "date": "2026-11-21",
+   "map": "ta1lsd0ll — ta1lsd001",
+   "difficulty": "p",
+   "stars": 2.76,
+   "mods": [],
+   "accuracy": 98.4,
+   "pp": 47.84,
+   "maxCombo": 294,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2420592/covers/cover@2x.jpg?1775497540",
+   "scoreRank": "S",
+   "beatmapsetId": 2420592,
+   "beatmapId": 5588650
+  },
+  {
+   "date": "2026-10-16",
+   "map": "Getter Jaani — Rockefeller Street (New Nightcore) [#Rockefellerstreet Remix] (Cut Ver.)",
+   "difficulty": "hakashii's Insane",
+   "stars": 3.03,
+   "mods": [],
+   "accuracy": 97.04,
+   "pp": 47.68,
+   "maxCombo": 159,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2533966/covers/cover@2x.jpg?1787131220",
+   "scoreRank": "A",
+   "beatmapsetId": 2533966,
+   "beatmapId": 5616782
+  },
+  {
+   "date": "2026-11-09",
+   "map": "lumious2 — clarity rmx (hayakou bootleg) (cut ver.)",
+   "difficulty": "salad",
+   "stars": 2.19,
+   "mods": [],
+   "accuracy": 99.3,
+   "pp": 47.65,
+   "maxCombo": 154,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2414009/covers/cover@2x.jpg?1783011866",
+   "scoreRank": "S",
+   "beatmapsetId": 2414009,
+   "beatmapId": 5253899
+  },
+  {
+   "date": "2021-02-11",
+   "map": "O2i3 — TSLove",
+   "difficulty": "Hyper",
+   "stars": 2.13,
+   "mods": [],
+   "accuracy": 100,
+   "pp": 47.42,
+   "maxCombo": 508,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/620910/covers/cover@2x.jpg?1650650533",
+   "scoreRank": "X",
+   "beatmapsetId": 620910,
+   "beatmapId": 1311888
+  },
+  {
+   "date": "2026-11-27",
+   "map": "Vengaboys — Boom, Boom, Boom, Boom!! (Nightcore & Cut Ver.)",
+   "difficulty": "CyborKk's Platter",
+   "stars": 2.88,
+   "mods": [],
+   "accuracy": 98.17,
+   "pp": 47.22,
+   "maxCombo": 115,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2572301/covers/cover@2x.jpg?1783121445",
+   "scoreRank": "S",
+   "beatmapsetId": 2572301,
+   "beatmapId": 5726105
+  },
+  {
+   "date": "2026-11-10",
+   "map": "Never Dull — Gypsy In My Mind (Disco Rave Edit 2022) (Sped Up & Cut Ver.)",
+   "difficulty": "Bloxi's Insane",
+   "stars": 3.21,
+   "mods": [],
+   "accuracy": 96.59,
+   "pp": 47.17,
+   "maxCombo": 65,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2377334/covers/cover@2x.jpg?1758681144",
+   "scoreRank": "A",
+   "beatmapsetId": 2377334,
+   "beatmapId": 5136070
+  },
+  {
+   "date": "2026-11-29",
+   "map": "Perfume — Lovefool (30 Byou Ver.)",
+   "difficulty": "Radance's Rain",
+   "stars": 3.48,
+   "mods": [],
+   "accuracy": 92.17,
+   "pp": 47.01,
+   "maxCombo": 95,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1178794/covers/cover@2x.jpg?1650696249",
+   "scoreRank": "B",
+   "beatmapsetId": 1178794,
+   "beatmapId": 2459531
+  },
+  {
+   "date": "2026-11-28",
+   "map": "Haywyre — Never Count On Me (Cut Ver.)",
+   "difficulty": "Greaper's Platter",
+   "stars": 2.87,
+   "mods": [],
+   "accuracy": 98.51,
+   "pp": 46.61,
+   "maxCombo": 220,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1741059/covers/cover@2x.jpg?1665508286",
+   "scoreRank": "S",
+   "beatmapsetId": 1741059,
+   "beatmapId": 3617843
+  },
+  {
+   "date": "2026-11-03",
+   "map": "lumious2 — clarity rmx (hayakou bootleg) (cut ver.)",
+   "difficulty": "ex's hard",
+   "stars": 2.55,
+   "mods": [],
+   "accuracy": 98.24,
+   "pp": 46.38,
+   "maxCombo": 148,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2448427/covers/cover@2x.jpg?1768009040",
+   "scoreRank": "S",
+   "beatmapsetId": 2448427,
+   "beatmapId": 5464553
+  },
+  {
+   "date": "2026-11-28",
+   "map": "Hirata Hironobu — AI CATCH",
+   "difficulty": "PLATTER",
+   "stars": 2.55,
+   "mods": [],
+   "accuracy": 98.85,
+   "pp": 46.25,
+   "maxCombo": 73,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2401522/covers/cover@2x.jpg?1753106953",
+   "scoreRank": "S",
+   "beatmapsetId": 2401522,
+   "beatmapId": 5207767
+  },
+  {
+   "date": "2026-10-16",
+   "map": "THE ORAL CIGARETTES — ERASE (TV SIZE)",
+   "difficulty": "AMATS' HARD",
+   "stars": 2.23,
+   "mods": [],
+   "accuracy": 99.61,
+   "pp": 46.15,
+   "maxCombo": 407,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2491770/covers/cover@2x.jpg?1768240680",
+   "scoreRank": "S",
+   "beatmapsetId": 2491770,
+   "beatmapId": 5474428
+  },
+  {
+   "date": "2021-08-03",
+   "map": "Will Stetson — Super Driver",
+   "difficulty": "Nikakis' Hard",
+   "stars": 2.11,
+   "mods": [],
+   "accuracy": 99.57,
+   "pp": 46.14,
+   "maxCombo": 612,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/805224/covers/cover@2x.jpg?1650665948",
+   "scoreRank": "S",
+   "beatmapsetId": 805224,
+   "beatmapId": 1692248
+  },
+  {
+   "date": "2026-11-28",
+   "map": "S3RL — Bass Slut (Original Mix) (Cut Ver.)",
+   "difficulty": "CyborKk's Platter",
+   "stars": 2.95,
+   "mods": [],
+   "accuracy": 98.07,
+   "pp": 46.04,
+   "maxCombo": 192,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2419318/covers/cover@2x.jpg?1769346069",
+   "scoreRank": "S",
+   "beatmapsetId": 2419318,
+   "beatmapId": 5275788
+  },
+  {
+   "date": "2026-11-28",
+   "map": "Toby Fox — Beginning",
+   "difficulty": "First Day in The New Town",
+   "stars": 3.12,
+   "mods": [],
+   "accuracy": 96.64,
+   "pp": 46,
+   "maxCombo": 62,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1055790/covers/cover@2x.jpg?1622172696",
+   "scoreRank": "A",
+   "beatmapsetId": 1055790,
+   "beatmapId": 2206570
+  },
+  {
+   "date": "2026-11-21",
+   "map": "3OH!3 — My First Kiss (feat. Ke$ha) (Nightcore & Cut Ver.)",
+   "difficulty": "Snyc's Insane",
+   "stars": 3.1,
+   "mods": [],
+   "accuracy": 97.38,
+   "pp": 45.96,
+   "maxCombo": 93,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2487912/covers/cover@2x.jpg?1774063530",
+   "scoreRank": "A",
+   "beatmapsetId": 2487912,
+   "beatmapId": 5518945
+  },
+  {
+   "date": "2026-11-10",
+   "map": "BaconAkin — Yeah Boy - Shooting Stars",
+   "difficulty": "Platter",
+   "stars": 2.36,
+   "mods": [],
+   "accuracy": 99.61,
+   "pp": 45.73,
+   "maxCombo": 61,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/576426/covers/cover@2x.jpg?1650648050",
+   "scoreRank": "S",
+   "beatmapsetId": 576426,
+   "beatmapId": 1220324
+  },
+  {
+   "date": "2026-11-13",
+   "map": "Ian Taylor — Sea Shanty 2",
+   "difficulty": "Ascendance's Platter",
+   "stars": 2.67,
+   "mods": [],
+   "accuracy": 98.13,
+   "pp": 45.52,
+   "maxCombo": 152,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/854840/covers/cover@2x.jpg?1650670383",
+   "scoreRank": "S",
+   "beatmapsetId": 854840,
+   "beatmapId": 1807536
+  },
+  {
+   "date": "2026-11-26",
+   "map": "SEBii — BONErr",
+   "difficulty": "RAInn",
+   "stars": 2.94,
+   "mods": [],
+   "accuracy": 97.97,
+   "pp": 45.27,
+   "maxCombo": 113,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2525818/covers/cover@2x.jpg?1774362125",
+   "scoreRank": "A",
+   "beatmapsetId": 2525818,
+   "beatmapId": 5579316
+  },
+  {
+   "date": "2026-10-16",
+   "map": "Mrs. GREEN APPLE — Ao to Natsu (katagiri Bootleg) (Sped Up Ver.)",
+   "difficulty": "Amatraqqy's Hard",
+   "stars": 2.34,
+   "mods": [],
+   "accuracy": 99.82,
+   "pp": 45.18,
+   "maxCombo": 564,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2311267/covers/cover@2x.jpg?1744647072",
+   "scoreRank": "S",
+   "beatmapsetId": 2311267,
+   "beatmapId": 4963962
+  },
+  {
+   "date": "2021-02-11",
+   "map": "saradisk — 222 - wewewe",
+   "difficulty": "Hard",
+   "stars": 2.17,
+   "mods": [],
+   "accuracy": 99.74,
+   "pp": 45.13,
+   "maxCombo": 231,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1114649/covers/cover@2x.jpg?1650691985",
+   "scoreRank": "S",
+   "beatmapsetId": 1114649,
+   "beatmapId": 2328397
+  },
+  {
+   "date": "2026-11-09",
+   "map": "Will Stetson — Harumachi Clover (Swing Arrangement) [Dictate Edit]",
+   "difficulty": "Light Insane",
+   "stars": 2.96,
+   "mods": [],
+   "accuracy": 96.28,
+   "pp": 45.03,
+   "maxCombo": 74,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/842412/covers/cover@2x.jpg?1650668705",
+   "scoreRank": "A",
+   "beatmapsetId": 842412,
+   "beatmapId": 1762729
+  },
+  {
+   "date": "2021-08-03",
+   "map": "Will Stetson — Harumachi Clover (Swing Arrangement) [Dictate Edit]",
+   "difficulty": "NiNo's Insane",
+   "stars": 2.37,
+   "mods": [],
+   "accuracy": 99,
+   "pp": 44.93,
+   "maxCombo": 111,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/842412/covers/cover@2x.jpg?1650668705",
+   "scoreRank": "S",
+   "beatmapsetId": 842412,
+   "beatmapId": 1762730
+  },
+  {
+   "date": "2021-01-26",
+   "map": "Delta Heavy — Ghost",
+   "difficulty": "Danii's Hard",
+   "stars": 2.08,
+   "mods": [],
+   "accuracy": 100,
+   "pp": 44.92,
+   "maxCombo": 317,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/558303/covers/cover@2x.jpg?1650647546",
+   "scoreRank": "X",
+   "beatmapsetId": 558303,
+   "beatmapId": 1181039
+  },
+  {
+   "date": "2026-11-28",
+   "map": "I MY ME MINE — Troublemaker",
+   "difficulty": "Platter",
+   "stars": 2.57,
+   "mods": [],
+   "accuracy": 98.98,
+   "pp": 44.88,
+   "maxCombo": 55,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/368989/covers/cover@2x.jpg?1650635085",
+   "scoreRank": "S",
+   "beatmapsetId": 368989,
+   "beatmapId": 809648
+  },
+  {
+   "date": "2026-10-22",
+   "map": "Shiggy Jr. — oyasumi (Speed Up Ver.)",
+   "difficulty": "Hard",
+   "stars": 2.31,
+   "mods": [],
+   "accuracy": 99.39,
+   "pp": 44.78,
+   "maxCombo": 170,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1019207/covers/cover@2x.jpg?1650684122",
+   "scoreRank": "S",
+   "beatmapsetId": 1019207,
+   "beatmapId": 2132856
+  },
+  {
+   "date": "2021-08-03",
+   "map": "Victorious Cast — Take a Hint feat. Victoria Justice & Elizabeth Gillies (Speed Up Ver.)",
+   "difficulty": "Light Insane",
+   "stars": 2.32,
+   "mods": [],
+   "accuracy": 99.19,
+   "pp": 44.62,
+   "maxCombo": 201,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/984684/covers/cover@2x.jpg?1650681093",
+   "scoreRank": "S",
+   "beatmapsetId": 984684,
+   "beatmapId": 2060306
+  },
+  {
+   "date": "2026-11-12",
+   "map": "Zachz Winner — blu",
+   "difficulty": "fayew's platter",
+   "stars": 2.75,
+   "mods": [],
+   "accuracy": 97.68,
+   "pp": 44.56,
+   "maxCombo": 144,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2314502/covers/cover@2x.jpg?1745681749",
+   "scoreRank": "A",
+   "beatmapsetId": 2314502,
+   "beatmapId": 5073560
+  },
+  {
+   "date": "2026-11-28",
+   "map": "[Kyoro] — Mochio-",
+   "difficulty": "Platter",
+   "stars": 2.86,
+   "mods": [],
+   "accuracy": 98.42,
+   "pp": 44.24,
+   "maxCombo": 154,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1939725/covers/cover@2x.jpg?1707898994",
+   "scoreRank": "S",
+   "beatmapsetId": 1939725,
+   "beatmapId": 4443408
+  },
+  {
+   "date": "2021-07-15",
+   "map": "Vickeblanka — Black Rover (TV Size)",
+   "difficulty": "GrwvY's Hard",
+   "stars": 2.07,
+   "mods": [],
+   "accuracy": 99.61,
+   "pp": 44.21,
+   "maxCombo": 409,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1224232/covers/cover@2x.jpg?1650704773",
+   "scoreRank": "S",
+   "beatmapsetId": 1224232,
+   "beatmapId": 2547950
+  },
+  {
+   "date": "2026-10-15",
+   "map": "Altermis & takehirotei & Violet Delta — Christmas Slop",
+   "difficulty": "Amats' Hard",
+   "stars": 2.2,
+   "mods": [],
+   "accuracy": 99.48,
+   "pp": 44.15,
+   "maxCombo": 322,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2472271/covers/cover@2x.jpg?1765043571",
+   "scoreRank": "S",
+   "beatmapsetId": 2472271,
+   "beatmapId": 5416760
+  },
+  {
+   "date": "2026-11-27",
+   "map": "Aitsuki Nakuru — Presenter* (Cut Ver.)",
+   "difficulty": "CyborKk's Platter",
+   "stars": 2.88,
+   "mods": [],
+   "accuracy": 98.49,
+   "pp": 44.13,
+   "maxCombo": 120,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2533025/covers/cover@2x.jpg?1783526610",
+   "scoreRank": "S",
+   "beatmapsetId": 2533025,
+   "beatmapId": 5683249
+  },
+  {
+   "date": "2021-02-10",
+   "map": "Suzuki Aina — Hikariiro no Uta (TV Size)",
+   "difficulty": "Nao's Hard",
+   "stars": 2.24,
+   "mods": [],
+   "accuracy": 99.65,
+   "pp": 44.06,
+   "maxCombo": 377,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1102876/covers/cover@2x.jpg?1650691500",
+   "scoreRank": "S",
+   "beatmapsetId": 1102876,
+   "beatmapId": 2313269
+  },
+  {
+   "date": "2021-02-10",
+   "map": "Fujiwara Chika (CV: Kohara Konomi) — Chikatto Chika Chika (TV Size)",
+   "difficulty": "thzz's Hard",
+   "stars": 2.08,
+   "mods": [],
+   "accuracy": 99.83,
+   "pp": 43.92,
+   "maxCombo": 349,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/921889/covers/cover@2x.jpg?1650675795",
+   "scoreRank": "S",
+   "beatmapsetId": 921889,
+   "beatmapId": 1940335
+  },
+  {
+   "date": "2026-10-16",
+   "map": "Shiggy Jr. — oyasumi (Speed Up Ver.)",
+   "difficulty": "Advanced",
+   "stars": 2.05,
+   "mods": [],
+   "accuracy": 100,
+   "pp": 43.7,
+   "maxCombo": 198,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1019207/covers/cover@2x.jpg?1650684122",
+   "scoreRank": "X",
+   "beatmapsetId": 1019207,
+   "beatmapId": 2138831
+  },
+  {
+   "date": "2026-11-09",
+   "map": "Hei Shou De Yu Tou — o i i a i o o o o o i a i",
+   "difficulty": "Cup",
+   "stars": 1.8,
+   "mods": [
+    "NC"
+   ],
+   "accuracy": 98.44,
+   "pp": 43.53,
+   "maxCombo": 79,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2165425/covers/cover@2x.jpg?1755527045",
+   "scoreRank": "S",
+   "beatmapsetId": 2165425,
+   "beatmapId": 4688559
+  },
+  {
+   "date": "2026-11-14",
+   "map": "Pedro Silva — It Means Everything.",
+   "difficulty": "Platter",
+   "stars": 2.95,
+   "mods": [],
+   "accuracy": 97.05,
+   "pp": 43.26,
+   "maxCombo": 123,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1488663/covers/cover@2x.jpg?1634939878",
+   "scoreRank": "A",
+   "beatmapsetId": 1488663,
+   "beatmapId": 3274196
+  },
+  {
+   "date": "2026-12-03",
+   "map": "M2U — Happy birthday to You (M2U Version)",
+   "difficulty": "Kukkai's Rain",
+   "stars": 3.06,
+   "mods": [],
+   "accuracy": 90.8,
+   "pp": 43.2,
+   "maxCombo": 97,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1741881/covers/cover@2x.jpg?1653492444",
+   "scoreRank": "B",
+   "beatmapsetId": 1741881,
+   "beatmapId": 3563071
   }
  ]
 }
