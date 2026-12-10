@@ -7,8 +7,9 @@ import meta from '../data/meta.json';
 import { buildJournal, misoContext } from './lib/journal.js';
 import { Ears } from './components/Bits.jsx';
 import { Board, Progress, Quests, Bounties, Gallery } from './components/Sections.jsx';
+import Grounds from './components/Grounds.jsx';
 
-const NAV = [['board', 'Board'], ['progress', 'Progress'], ['quests', 'Quests'], ['bounties', 'Bounties'], ['gallery', 'Gallery']];
+const NAV = [['board', 'Board'], ['progress', 'Progress'], ['grounds', 'Grounds'], ['quests', 'Quests'], ['bounties', 'Bounties'], ['gallery', 'Gallery']];
 
 function useActiveSection() {
   const [active, setActive] = useState(() => (location.hash || '#board').slice(1));
@@ -27,7 +28,7 @@ function useActiveSection() {
 function syncedLabel(iso) {
   if (!iso) return null;
   const d = new Date(iso);
-  return `Last synced ${d.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/Los_Angeles' })} PT`;
+  return `Last guild report ${d.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/Los_Angeles' })} PT`;
 }
 
 export default function App() {
@@ -43,9 +44,9 @@ export default function App() {
             <div className="brand">
               <Ears />
               <div>
-                <p className="private-pill">Private board</p>
+                <p className="private-pill">Guild ledger</p>
                 <h1>Catch Ledger</h1>
-                <p className="brand-sub">Catch the beat · {j.country}</p>
+                <p className="brand-sub">Fruit hunter · {j.country} branch</p>
                 {syncedLabel(meta.lastSync) && <p className="synced">{syncedLabel(meta.lastSync)}</p>}
               </div>
             </div>
@@ -57,11 +58,12 @@ export default function App() {
         <main>
           <Board j={j} ctx={ctx} />
           <Progress j={j} />
+          <Grounds j={j} ctx={ctx} />
           <Quests j={j} ctx={ctx} />
           <Bounties j={j} ctx={ctx} />
           <Gallery j={j} ctx={ctx} />
         </main>
-        <footer className="footer">Private journal. Not indexed. No profile linked.</footer>
+        <footer className="footer">Guild ledger. Not indexed. No profile linked. Miso keeps the keys.</footer>
       </div>
     </div>
   );

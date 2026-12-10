@@ -1,3 +1,5 @@
+import { huntingGrounds, tierFor } from './threat.js';
+
 // Turns the raw data files into everything the board renders.
 // Rule carried over from the original: a missing number is "not recorded", never zero.
 
@@ -120,5 +122,29 @@ export function misoContext(j) {
     recentSs: j.plays.filter((p) => p.scoreRank === 'X' || p.scoreRank === 'XH').filter((p) => p.date === l.date).map((p) => p.map.split(' — ').pop()),
     recentMilestones: j.recentMilestones,
     galleryCount: j.gallery.length,
+    // guild extras
+    level: num(l.level), levelProgress: num(l.levelProgress),
+    ppGain: j.deltas.pp ?? null, playsGain: j.deltas.playCount ?? null, rankGain: j.deltas.globalRank ?? null,
+    accGain: j.deltas.accuracy ?? null,
+    reports: j.snapshots.length,
+    daysHunting: j.first && l.date ? Math.round((new Date(l.date) - new Date(j.first.date)) / 864e5) : null,
+    grades: l.grades ?? null,
+    playTimeHours: l.playTimeSeconds != null ? Math.round(l.playTimeSeconds / 3600) : null,
+    totalHits: num(l.totalHits),
+    maxCombo: num(l.maxCombo),
+    grounds: (() => {
+      const g = huntingGrounds(j.plays);
+      return {
+        comfort: g.comfort ? { rank: g.comfort.rank, beast: g.comfort.beast, count: g.comfort.count } : null,
+        frontier: g.topStar ? { stars: g.topStar.stars, name: g.topStar.map.split(' — ').pop(), rank: tierFor(g.topStar.stars).rank } : null,
+        topSS: g.topSS ? { stars: g.topSS.stars, name: g.topSS.map.split(' — ').pop() } : null,
+        topS: g.topSStar ? { stars: g.topSStar.stars, name: g.topSStar.map.split(' — ').pop() } : null,
+        avgStars: g.avgStars,
+        next: g.next ? { rank: g.next.rank, beast: g.next.beast, min: g.next.min } : null,
+        highTierKills: g.tiers.filter((t) => t.threat >= 4).reduce((a, t) => a + t.count, 0),
+        total: g.total,
+        sharpest: g.sharpest ? { rank: g.sharpest.rank, acc: g.sharpest.avgAcc } : null,
+      };
+    })(),
   };
 }

@@ -4,6 +4,7 @@ import {
 } from '../lib/journal.js';
 import Chart from './Chart.jsx';
 import { Pin, Seal, Meter, MisoBig, SectionHead, Paw } from './Bits.jsx';
+import { tierFor, threatStars } from '../lib/threat.js';
 
 const plural = (n, w) => `${fmtInt(Math.abs(n))} ${w}${Math.abs(n) === 1 ? '' : 's'}`;
 
@@ -48,7 +49,7 @@ export function Board({ j, ctx }) {
 
   return (
     <section className="section" id="board" aria-labelledby="board-title">
-      <div className="section-head"><p className="kicker">Standing</p><h2 id="board-title">The board</h2><p className="intro">Latest entry, set against the snapshot before it.</p></div>
+      <div className="section-head"><p className="kicker">Hunter card</p><h2 id="board-title">The board</h2><p className="intro">Latest guild report, set against the one before it.</p></div>
       <div className="hero-grid">
         <article className="note seal-card">
           <Seal letter={seal.letter} />
@@ -60,21 +61,21 @@ export function Board({ j, ctx }) {
               {climbFirst > 0 && <li>Climbed {fmtInt(climbFirst)} since {fmtShort(j.first.date)}.</li>}
               {climbStart > 0 && <li>{fmtInt(climbStart)} since the {fmtShort(j.journalStart)} journal start.</li>}
             </ul>
-            <p className="snapshot-count">{j.snapshots.length} snapshots</p>
-            <details className="rank-key"><summary>Board marks</summary><p>Letters on this board only. SS is top 10, S is top 100, A is top 1,000, B is top 10,000, C is top 50,000.</p></details>
+            <p className="snapshot-count">{j.snapshots.length} guild reports filed</p>
+            <details className="rank-key"><summary>Guild marks</summary><p>Seals on this board only. SS Mythic is top 10, S Champion top 100, A Adept top 1,000, B Hunter top 10,000, C Scout top 50,000, D Recruit beyond.</p></details>
           </div>
         </article>
         <MisoBig ctx={ctx} />
         {g && (
           <article className="note goal-card">
             <Pin i={0} />
-            <p className="open-ribbon">{g.reached ? 'Done' : 'Open quest'}</p>
+            <p className="open-ribbon">{g.reached ? 'Quest clear' : 'Urgent quest'}</p>
             <h3>{g.title}</h3>
             <p className="goal-percent">{g.reached ? 'Reached' : g.pct == null ? '–' : fmtPct(g.pct)}</p>
             <Meter pct={g.bar} label={`${g.title}. ${g.pct == null ? 'Not recorded' : fmtPct(g.pct)}.`} />
             <div className="goal-scale"><span>Start {fmtInt(g.startGlobalRank)}</span><span>Now {fmtInt(g.rank)}</span><span>Goal {fmtInt(g.targetGlobalRank)}</span></div>
             {g.closed != null && <p>{g.closed >= 0 ? `${fmtInt(g.closed)} places closed from ${fmtInt(g.startGlobalRank)}.` : `${fmtInt(-g.closed)} places behind the starting line.`}</p>}
-            {g.remaining > 0 && <p>{fmtInt(g.remaining)} places to go.</p>}
+            {g.remaining > 0 && <p>{fmtInt(g.remaining)} places left on the hunt.</p>}
           </article>
         )}
       </div>
@@ -86,7 +87,7 @@ export function Board({ j, ctx }) {
         <Stat i={3} label="Accuracy" value={fmtAcc(l.accuracy)}><Delta value={d.accuracy} kind="acc" /></Stat>
         <Stat i={4} label="Play count" value={fmtInt(l.playCount)}><Delta value={d.playCount} kind="plays" /></Stat>
         <Stat i={5} label="Play time" value={fmtDuration(l.playTimeSeconds)}><Delta value={d.playTimeSeconds} kind="time" /></Stat>
-        <Stat i={6} label="Level" value={l.level ?? '–'} hint={l.levelProgress != null ? `${l.levelProgress}% into this level` : null}>
+        <Stat i={6} label="Hunter rank" value={l.level != null ? `HR ${l.level}` : '–'} hint={l.levelProgress != null ? `${l.levelProgress}% to HR ${l.level + 1}` : null}>
           {l.levelProgress != null && <div className="level-bar"><span style={{ width: `${l.levelProgress}%` }} /></div>}
           <Delta value={d.level} kind="level" />
         </Stat>
@@ -94,11 +95,11 @@ export function Board({ j, ctx }) {
       </div>
 
       <article className="note field-notes">
-        <h3>Also on this entry</h3>
+        <h3>Also in the report</h3>
         <dl>
           <div><dt>Total score</dt><dd>{fmtInt(l.totalScore)}{d.totalScore ? <span className="delta good">+{fmtInt(d.totalScore)}</span> : null}</dd></div>
-          <div><dt>Total hits</dt><dd>{fmtInt(l.totalHits)}{d.totalHits ? <span className="delta good">+{fmtInt(d.totalHits)}</span> : null}</dd></div>
-          <div><dt>Medals</dt><dd>{fmtInt(l.medals)}</dd></div>
+          <div><dt>Fruit caught</dt><dd>{fmtInt(l.totalHits)}{d.totalHits ? <span className="delta good">+{fmtInt(d.totalHits)}</span> : null}</dd></div>
+          <div><dt>Medals (guild crests)</dt><dd>{fmtInt(l.medals)}</dd></div>
           <div><dt>Max combo</dt><dd>{fmtInt(l.maxCombo)}</dd></div>
           {gr && <div><dt>Grades</dt><dd>{['ss', 'ssh', 's', 'sh', 'a'].map((k) => {
             const pg = j.prev?.grades?.[k]; const dv = pg != null && gr[k] != null ? gr[k] - pg : 0;
@@ -113,7 +114,7 @@ export function Board({ j, ctx }) {
 export function Progress({ j }) {
   return (
     <section className="section" id="progress" aria-labelledby="progress-title">
-      <SectionHead id="progress" kicker="Field notes" title="Progress" intro="Each saved line. A gap means the number was not written down, not that it was zero." />
+      <SectionHead id="progress" kicker="Field notes" title="Progress" intro="Each guild report, plotted. A gap means the number was not written down, not that it was zero." />
       <div className="chart-grid">
         <Chart title="Global rank" snapshots={j.snapshots} field="globalRank" format={fmtInt} invert note="Higher on the chart is a better rank." />
         <Chart title="Performance" snapshots={j.snapshots} field="pp" format={(v) => `${fmtPp(Math.round(v * 100) / 100)}pp`} tickFormat={(v) => `${fmtInt(v)}pp`} />
@@ -127,12 +128,12 @@ export function Progress({ j }) {
 export function Quests({ j, ctx }) {
   return (
     <section className="section" id="quests" aria-labelledby="quests-title">
-      <SectionHead id="quests" kicker="Open & finished" title="Quests" intro="Active hunts and marks worth keeping." ctx={ctx} page="quests" />
+      <SectionHead id="quests" kicker="Quest board" title="Quests" intro="Posted hunts up top, cleared quests and legendary kills below." ctx={ctx} page="quests" />
       <ol className="timeline">
         {j.openQuests.map((q) => (
           <li key={q.id ?? q.title} className="quest quest-open">
             <article className="note">
-              <div className="quest-top"><p className="open-ribbon">{q.reached ? 'Done' : 'Open'}</p><div><p className="quest-date">{fmtDate(q.date)}</p><h3>{q.title}</h3></div></div>
+              <div className="quest-top"><p className="open-ribbon">{q.reached ? 'Clear!' : 'Posted'}</p><div><p className="quest-date">{fmtDate(q.date)}</p><h3>{q.title}</h3></div></div>
               <p>{q.details}</p>
               <p className="quest-progress">{q.percentLabel}</p>
               <Meter className="quest-track" pct={q.bar} label={`${q.title}. ${q.percentLabel}. Now ${q.currentLabel} toward ${q.targetLabel}.`} />
@@ -144,7 +145,7 @@ export function Quests({ j, ctx }) {
           <li key={`${m.date}-${m.slot}-${m.order}-${k}`} className={`quest${m.major ? ' quest-major' : ''}`}>
             <article className="note">
               <div className="quest-top">
-                {m.major ? <p className="legendary-ribbon">Legendary</p> : <span className="done-seal">Done</span>}
+                {m.major ? <p className="legendary-ribbon">Legendary</p> : <span className="done-seal">Clear!</span>}
                 <div><p className="quest-date">{entryLabel(m)}</p><h3>{m.title}</h3></div>
               </div>
               {m.details && <p>{m.details}</p>}
@@ -170,21 +171,22 @@ export function Bounties({ j, ctx }) {
   const [shown, setShown] = useState(12);
   return (
     <section className="section" id="bounties" aria-labelledby="bounties-title">
-      <SectionHead id="bounties" kicker="Posted" title="Legendary bounties" intro="Best catches pinned to the board." ctx={ctx} page="bounties" />
+      <SectionHead id="bounties" kicker="Trophy wall" title="Legendary bounties" intro="Best catches pinned to the cork, heaviest carve first." ctx={ctx} page="bounties" />
       {j.plays.length === 0 ? <div className="empty"><p>The bounty board is empty.</p></div> : (
         <>
           <div className="bounty-grid">
             {j.plays.slice(0, shown).map((p, i) => (
               <article className="note bounty" key={`${p.map}-${p.difficulty}-${p.date}`}>
-                {i === 0 && <p className="first-ribbon">Head bounty</p>}
+                {i === 0 && <p className="first-ribbon">Apex bounty</p>}
                 <BountyArt play={p} />
                 <p className="bounty-kicker">Legendary bounty</p>
                 <h3>{p.map}</h3>
                 <p className="bounty-diff">{p.difficulty} · ★ {p.stars?.toFixed(2)}</p>
+                {tierFor(p.stars) && <p className="threat-badge" style={{ '--tier': tierFor(p.stars).color }}><span className="ts">{threatStars(tierFor(p.stars).threat)}</span>{tierFor(p.stars).rank}</p>}
                 {p.mods?.length > 0 && <ul className="mod-row">{p.mods.map((m) => <li key={m}>{m}</li>)}</ul>}
                 <dl className="bounty-stats">
                   <div><dt>Accuracy</dt><dd>{fmtAcc(p.accuracy)}</dd></div>
-                  <div><dt>PP</dt><dd>{fmtPp(p.pp)}</dd></div>
+                  <div><dt>Carve (pp)</dt><dd>{fmtPp(p.pp)}</dd></div>
                   <div><dt>Combo</dt><dd>{fmtInt(p.maxCombo)}</dd></div>
                   <div><dt>Grade</dt><dd>{GRADE[p.scoreRank] ?? p.scoreRank}</dd></div>
                 </dl>
@@ -194,7 +196,7 @@ export function Bounties({ j, ctx }) {
             ))}
           </div>
           {shown < j.plays.length && (
-            <div className="more-row"><button className="more-btn" onClick={() => setShown((n) => n + 12)}>Show more bounties ({j.plays.length - shown} left)</button></div>
+            <div className="more-row"><button className="more-btn" onClick={() => setShown((n) => n + 12)}>Unpin more bounties ({j.plays.length - shown} left)</button></div>
           )}
         </>
       )}
@@ -214,7 +216,7 @@ export function Gallery({ j, ctx }) {
 
   return (
     <section className="section" id="gallery" aria-labelledby="gallery-title">
-      <SectionHead id="gallery" kicker="Pinned" title="Gallery" intro="Pictures grouped into milestones, top plays, and setup." ctx={ctx} page="gallery" />
+      <SectionHead id="gallery" kicker="Hunt records" title="Gallery" intro="Proof of kill. Screens grouped into milestones, top plays, and setup." ctx={ctx} page="gallery" />
       <div className="gallery-tabs" role="tablist">
         {CATS.map(([k, label]) => (
           <button key={k} role="tab" aria-selected={cat === k} className={`tab${cat === k ? ' active' : ''}`} onClick={() => { setCat(k); setOpen(null); }}>
