@@ -1,4 +1,4 @@
-// Catch Ledger auto-sync.
+// Catch Ledger auto-sync (osu!catch / fruits).
 // Pulls the osu!catch (fruits) profile from the osu! API v2, writes a snapshot,
 // refreshes the top-100 bounties, stamps milestones, and advances quests.
 //
