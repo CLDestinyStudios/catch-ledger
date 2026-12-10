@@ -5,6 +5,10 @@ on:
     # Every 4 hours. The osu! "recent" feed only covers ~24h, so this never misses a pass.
     - cron: "17 */4 * * *"
   workflow_dispatch: {}
+  # Also run when the sync code itself changes (the bot's own data commits don't re-trigger this).
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/**"]
 
 permissions:
   contents: write
