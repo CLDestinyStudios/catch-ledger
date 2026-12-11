@@ -1,6 +1,9 @@
 [build]
   command = "npm run build"
   publish = "dist"
+  # Builds stopped Dec 11, 2026: the site now lives on Cloudflare (Worker "catch-ledger").
+  # "exit 0" tells Netlify to skip every build. Delete this line to turn Netlify builds back on.
+  ignore = "exit 0"
 
 [build.environment]
   NODE_VERSION = "22"
