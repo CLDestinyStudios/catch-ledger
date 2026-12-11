@@ -1,8 +1,7 @@
-// Only used if the site is deployed as a Cloudflare Worker (Workers & Pages > Import a repository).
-// A Cloudflare Pages project ignores this file. The Worker's name in the dashboard must match "name".
+// Cloudflare Workers Builds deploys this repo to the Worker "catch-ledger" on every push to main
+// (build: npm run build, deploy: npx wrangler deploy). "name" must match that Worker.
 {
-  "name": "catch-ledger-site",
+  "name": "catch-ledger",
   "compatibility_date": "2026-06-01",
-  "build": { "command": "npm run build" },
   "assets": { "directory": "./dist", "not_found_handling": "single-page-application" }
 }
