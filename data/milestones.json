@@ -260,6 +260,23 @@
    "details": "Highest-star FC in the top plays: 3.44★ S on ShortStumpyEngine — Thick of HiT (S8-10 Opening Mashup) [zonda's rain].",
    "photo": null,
    "major": true
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "evening",
+   "order": 1,
+   "title": "Broke top 11,500 global",
+   "details": "Evening API sync. Global rank 11,436, US rank 1,379, 1,764.88 pp.",
+   "photo": null,
+   "major": false
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "evening",
+   "order": 2,
+   "title": "Level 73 reached",
+   "details": "Evening API sync. Level 73, 0% toward the next level. Global rank 11,436, US rank 1,379, 1,764.88 pp.",
+   "photo": null
   }
  ],
  "open": [
@@ -274,7 +291,7 @@
    "unit": "★",
    "currentLabel": "4.4★ WISH",
    "targetLabel": "5★",
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   {
    "id": "pass-6",
@@ -287,7 +304,7 @@
    "unit": "★",
    "currentLabel": "4.4★ WISH",
    "targetLabel": "6★",
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   {
    "id": "top-pp-125",
@@ -300,7 +317,7 @@
    "unit": "pp",
    "currentLabel": "114.71pp Thick of HiT (S8-10 Opening Mashup)",
    "targetLabel": "125pp",
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   {
    "id": "fc-3.5",
@@ -313,7 +330,7 @@
    "unit": "★",
    "currentLabel": "3.44★ Thick of HiT (S8-10 Opening Mashup)",
    "targetLabel": "3.5★",
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   }
  ],
  "records": {

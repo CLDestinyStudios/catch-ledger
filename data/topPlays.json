@@ -97,6 +97,22 @@
    "beatmapId": 4490210
   },
   {
+   "date": "2026-12-09",
+   "map": "Yoo Jong Ho — A Dream Girl",
+   "difficulty": "Platter",
+   "stars": 2.88,
+   "mods": [],
+   "accuracy": 99.53,
+   "pp": 75.43,
+   "maxCombo": 383,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2502164/covers/cover@2x.jpg?1777391082",
+   "scoreRank": "S",
+   "beatmapsetId": 2502164,
+   "beatmapId": 5534345
+  },
+  {
    "date": "2026-11-28",
    "map": "SpellingPhailer — Science Blaster (Cut Ver.)",
    "difficulty": "Verti's Platter",
@@ -639,6 +655,22 @@
    "scoreRank": "A",
    "beatmapsetId": 2499570,
    "beatmapId": 5500363
+  },
+  {
+   "date": "2026-12-10",
+   "map": "SEBii — Play Poker Remix (w/ Maple) (Cut Ver.)",
+   "difficulty": "Rain",
+   "stars": 3.01,
+   "mods": [],
+   "accuracy": 98.13,
+   "pp": 55.39,
+   "maxCombo": 164,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1512572/covers/cover@2x.jpg?1626457259",
+   "scoreRank": "S",
+   "beatmapsetId": 1512572,
+   "beatmapId": 3101670
   },
   {
    "date": "2026-11-21",
@@ -1569,38 +1601,6 @@
    "scoreRank": "S",
    "beatmapsetId": 2165425,
    "beatmapId": 4688559
-  },
-  {
-   "date": "2026-11-14",
-   "map": "Pedro Silva — It Means Everything.",
-   "difficulty": "Platter",
-   "stars": 2.95,
-   "mods": [],
-   "accuracy": 97.05,
-   "pp": 43.26,
-   "maxCombo": 123,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/1488663/covers/cover@2x.jpg?1634939878",
-   "scoreRank": "A",
-   "beatmapsetId": 1488663,
-   "beatmapId": 3274196
-  },
-  {
-   "date": "2026-12-03",
-   "map": "M2U — Happy birthday to You (M2U Version)",
-   "difficulty": "Kukkai's Rain",
-   "stars": 3.06,
-   "mods": [],
-   "accuracy": 90.8,
-   "pp": 43.2,
-   "maxCombo": 97,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/1741881/covers/cover@2x.jpg?1653492444",
-   "scoreRank": "B",
-   "beatmapsetId": 1741881,
-   "beatmapId": 3563071
   }
  ]
 }
