@@ -277,6 +277,49 @@
    "title": "Level 73 reached",
    "details": "Evening API sync. Level 73, 0% toward the next level. Global rank 11,436, US rank 1,379, 1,764.88 pp.",
    "photo": null
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "evening",
+   "order": 1,
+   "title": "Broke top 11,000 global",
+   "details": "Evening API sync. Global rank 10,660, US rank 1,279, 1,876.99 pp.",
+   "photo": null,
+   "major": true
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "evening",
+   "order": 2,
+   "title": "Broke top 1,300 US",
+   "details": "Evening API sync. Country rank 1,279.",
+   "photo": null,
+   "major": false
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "evening",
+   "order": 3,
+   "title": "Broke 1,800pp",
+   "details": "Evening API sync. First logged over 1,800 at 1,876.99 pp, global rank 10,660.",
+   "photo": null,
+   "major": false
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "evening",
+   "order": 4,
+   "title": "Level 74 reached",
+   "details": "Evening API sync. Level 74, 79% toward the next level. Global rank 10,660, US rank 1,279, 1,876.99 pp.",
+   "photo": null
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "evening",
+   "order": 5,
+   "title": "SS on Yamajet feat. haru*ama*nya — Sweets Holic (Cut Ver.) [Amats' Hard]",
+   "details": "2.40★, SS rank, 100.00% accuracy, 521x combo (full combo), 60.46pp.",
+   "photo": null
   }
  ],
  "open": [
@@ -291,7 +334,7 @@
    "unit": "★",
    "currentLabel": "4.4★ WISH",
    "targetLabel": "5★",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   {
    "id": "pass-6",
@@ -304,7 +347,7 @@
    "unit": "★",
    "currentLabel": "4.4★ WISH",
    "targetLabel": "6★",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   {
    "id": "top-pp-125",
@@ -317,7 +360,7 @@
    "unit": "pp",
    "currentLabel": "114.71pp Thick of HiT (S8-10 Opening Mashup)",
    "targetLabel": "125pp",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   },
   {
    "id": "fc-3.5",
@@ -330,7 +373,7 @@
    "unit": "★",
    "currentLabel": "3.44★ Thick of HiT (S8-10 Opening Mashup)",
    "targetLabel": "3.5★",
-   "date": "2026-12-10"
+   "date": "2026-12-11"
   }
  ],
  "records": {
