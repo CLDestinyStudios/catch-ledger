@@ -4,7 +4,7 @@ Private osu!catch progress journal, starring Miso.
 
 - `data/` – every snapshot, milestone, quest, bounty and gallery entry. The site is built from these files.
 - `scripts/sync.mjs` – pulls the profile from the osu! API v2, writes a snapshot, stamps milestones, advances quests.
-- `.github/workflows/sync.yml` – runs the sync every 4 hours and commits changes. The host redeploys on each commit to `main`.
+- `.github/workflows/sync.yml` – runs the sync every 30 minutes and commits only when something changed. The host redeploys on each commit to `main`.
 
 ## Hosting (Cloudflare Pages)
 - Framework preset: Vite. Build command `npm run build`, output directory `dist`, production branch `main`.
