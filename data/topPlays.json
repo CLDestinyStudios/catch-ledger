@@ -689,6 +689,22 @@
    "beatmapId": 4363288
   },
   {
+   "date": "2026-12-18",
+   "map": "Hanasaka Yui(CV: M.A.O) — Harumachi Clover",
+   "difficulty": "Ascenshichan's Light Rain",
+   "stars": 3.33,
+   "mods": [],
+   "accuracy": 95.19,
+   "pp": 67.15,
+   "maxCombo": 112,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/611826/covers/cover@2x.jpg?1650649861",
+   "scoreRank": "A",
+   "beatmapsetId": 611826,
+   "beatmapId": 1291405
+  },
+  {
    "date": "2026-12-11",
    "map": "BLANKFIELD — Voyage",
    "difficulty": "Platter",
@@ -719,6 +735,22 @@
    "scoreRank": "S",
    "beatmapsetId": 1357790,
    "beatmapId": 2809922
+  },
+  {
+   "date": "2026-12-18",
+   "map": "NAKAMA & Mc Staff — DIA DELICIA",
+   "difficulty": "ZONDA'S RAIN",
+   "stars": 3.37,
+   "mods": [],
+   "accuracy": 98.03,
+   "pp": 66.63,
+   "maxCombo": 168,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2464354/covers/cover@2x.jpg?1768643843",
+   "scoreRank": "S",
+   "beatmapsetId": 2464354,
+   "beatmapId": 5402300
   },
   {
    "date": "2026-12-04",
@@ -1361,20 +1393,20 @@
    "beatmapId": 4818782
   },
   {
-   "date": "2026-12-10",
-   "map": "Hanasaka Yui(CV: M.A.O) — Harumachi Clover",
-   "difficulty": "Ascenshichan's Light Rain",
-   "stars": 3.33,
+   "date": "2026-12-18",
+   "map": "ClariS — Hitorigoto -TV MIX-",
+   "difficulty": "Fii's Platter",
+   "stars": 3.17,
    "mods": [],
-   "accuracy": 95.67,
-   "pp": 54.5,
-   "maxCombo": 57,
+   "accuracy": 98.76,
+   "pp": 54.56,
+   "maxCombo": 149,
    "notes": "",
    "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/611826/covers/cover@2x.jpg?1650649861",
-   "scoreRank": "A",
-   "beatmapsetId": 611826,
-   "beatmapId": 1291405
+   "cover": "https://assets.ppy.sh/beatmaps/624544/covers/cover@2x.jpg?1650650580",
+   "scoreRank": "S",
+   "beatmapsetId": 624544,
+   "beatmapId": 1316292
   },
   {
    "date": "2026-11-28",
@@ -1439,6 +1471,22 @@
    "scoreRank": "A",
    "beatmapsetId": 2475962,
    "beatmapId": 5545851
+  },
+  {
+   "date": "2026-12-18",
+   "map": "Perfume — Lovefool (30 Byou Ver.)",
+   "difficulty": "Loverdose",
+   "stars": 3.99,
+   "mods": [],
+   "accuracy": 93.33,
+   "pp": 51.63,
+   "maxCombo": 72,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1178794/covers/cover@2x.jpg?1650696249",
+   "scoreRank": "B",
+   "beatmapsetId": 1178794,
+   "beatmapId": 2458295
   },
   {
    "date": "2026-11-26",
@@ -1551,54 +1599,6 @@
    "scoreRank": "S",
    "beatmapsetId": 2533025,
    "beatmapId": 5683263
-  },
-  {
-   "date": "2026-12-18",
-   "map": "musicos Cinicos — el Siiii de CR7 pero es navideno",
-   "difficulty": "Rain",
-   "stars": 3.31,
-   "mods": [],
-   "accuracy": 95.67,
-   "pp": 50.31,
-   "maxCombo": 65,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/1912920/covers/cover@2x.jpg?1703726475",
-   "scoreRank": "A",
-   "beatmapsetId": 1912920,
-   "beatmapId": 4412107
-  },
-  {
-   "date": "2026-11-13",
-   "map": "lumious2 — clarity rmx (hayakou bootleg) (cut ver.)",
-   "difficulty": "platter",
-   "stars": 3.2,
-   "mods": [],
-   "accuracy": 95.38,
-   "pp": 49.79,
-   "maxCombo": 98,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/2414009/covers/cover@2x.jpg?1783011866",
-   "scoreRank": "A",
-   "beatmapsetId": 2414009,
-   "beatmapId": 5249954
-  },
-  {
-   "date": "2026-11-28",
-   "map": "fiend — 2DF2",
-   "difficulty": "Platter",
-   "stars": 2.57,
-   "mods": [],
-   "accuracy": 98.85,
-   "pp": 49.46,
-   "maxCombo": 107,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/2120798/covers/cover@2x.jpg?1705662489",
-   "scoreRank": "S",
-   "beatmapsetId": 2120798,
-   "beatmapId": 4456163
   }
  ]
 }
