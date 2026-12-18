@@ -478,25 +478,25 @@
   {
    "date": "2026-12-18",
    "slot": "morning",
-   "globalRank": 10704,
-   "countryRank": 1285,
-   "pp": 1877.22,
-   "accuracy": 99.28,
-   "playCount": 2999,
-   "playTimeSeconds": 133752,
-   "level": 74,
-   "levelProgress": 81,
-   "rankedScore": 1315059654,
-   "totalScore": 2763317568,
-   "totalHits": 955084,
+   "globalRank": 10035,
+   "countryRank": 1201,
+   "pp": 1989.26,
+   "accuracy": 99.27,
+   "playCount": 3136,
+   "playTimeSeconds": 138961,
+   "level": 75,
+   "levelProgress": 79,
+   "rankedScore": 1363865889,
+   "totalScore": 2874742106,
+   "totalHits": 992281,
    "medals": 64,
    "maxCombo": 822,
    "grades": {
-    "ss": 23,
+    "ss": 24,
     "ssh": 0,
-    "s": 261,
+    "s": 274,
     "sh": 0,
-    "a": 102
+    "a": 104
    }
   }
  ]

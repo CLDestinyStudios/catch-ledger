@@ -320,6 +320,48 @@
    "title": "SS on Yamajet feat. haru*ama*nya — Sweets Holic (Cut Ver.) [Amats' Hard]",
    "details": "2.40★, SS rank, 100.00% accuracy, 521x combo (full combo), 60.46pp.",
    "photo": null
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "morning",
+   "order": 1,
+   "title": "Broke top 10,500 global",
+   "details": "Morning API sync. Global rank 10,035, US rank 1,201, 1,989.26 pp.",
+   "photo": null,
+   "major": false
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "morning",
+   "order": 2,
+   "title": "Broke 1,900pp",
+   "details": "Morning API sync. First logged over 1,900 at 1,989.26 pp, global rank 10,035.",
+   "photo": null,
+   "major": false
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "morning",
+   "order": 3,
+   "title": "Level 75 reached",
+   "details": "Morning API sync. Level 75, 79% toward the next level. Global rank 10,035, US rank 1,201, 1,989.26 pp.",
+   "photo": null
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "morning",
+   "order": 4,
+   "title": "SS on WangleLine — Dice [Hard]",
+   "details": "2.93★, SS rank, 100.00% accuracy, 305x combo (full combo), 87.84pp.",
+   "photo": null
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "morning",
+   "order": 5,
+   "title": "Highest-star S: Kuroneko Dungeon — Ryuu to Shoujo to Decoherence [RAIN] 4.14★",
+   "details": "4.14★, S rank, 98.19% accuracy, 342x combo, 75.27pp. Highest S in the best-100, ahead of the previous high of 3.44★.",
+   "photo": null
   }
  ],
  "open": [
