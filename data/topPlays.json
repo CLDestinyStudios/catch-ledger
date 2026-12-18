@@ -34,6 +34,22 @@
   },
   {
    "date": "2026-12-18",
+   "map": "Jeff Williams feat. Casey Lee Williams — This Will Be the Day (TV Size)",
+   "difficulty": "Platter",
+   "stars": 3.05,
+   "mods": [],
+   "accuracy": 99.64,
+   "pp": 91.41,
+   "maxCombo": 373,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2442300/covers/cover@2x.jpg?1770208180",
+   "scoreRank": "S",
+   "beatmapsetId": 2442300,
+   "beatmapId": 5328951
+  },
+  {
+   "date": "2026-12-18",
    "map": "Toby Fox — Beginning",
    "difficulty": "First Day in The New Town",
    "stars": 3.12,
@@ -607,22 +623,6 @@
    "scoreRank": "S",
    "beatmapsetId": 1821381,
    "beatmapId": 3737301
-  },
-  {
-   "date": "2026-12-10",
-   "map": "Jeff Williams feat. Casey Lee Williams — This Will Be the Day (TV Size)",
-   "difficulty": "Platter",
-   "stars": 3.05,
-   "mods": [],
-   "accuracy": 98.91,
-   "pp": 68.4,
-   "maxCombo": 259,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/2442300/covers/cover@2x.jpg?1770208180",
-   "scoreRank": "S",
-   "beatmapsetId": 2442300,
-   "beatmapId": 5328951
   },
   {
    "date": "2026-11-21",

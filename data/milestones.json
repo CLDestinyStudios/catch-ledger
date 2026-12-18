@@ -380,6 +380,24 @@
    "details": "Same play: 2,001pp (+11pp) after This Will Be the Day, global rank 9,965.",
    "photo": "/gallery/2026-12-18-top10k-rank-9965-blurred.webp",
    "major": true
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "morning",
+   "order": 8,
+   "title": "Broke top 1,200 US",
+   "details": "Morning API sync. Country rank 1,190.",
+   "photo": null,
+   "major": false
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "morning",
+   "order": 9,
+   "title": "Quest complete: Top 10,000 global",
+   "details": "Morning API sync. Reached global rank 9,965. Started the hunt at 14,886.",
+   "photo": null,
+   "major": true
   }
  ],
  "open": [
