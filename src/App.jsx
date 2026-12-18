@@ -8,6 +8,7 @@ import { buildJournal, misoContext } from './lib/journal.js';
 import { Ears } from './components/Bits.jsx';
 import { Board, Progress, Quests, Bounties, Gallery } from './components/Sections.jsx';
 import Grounds from './components/Grounds.jsx';
+import SyncButton from './components/SyncButton.jsx';
 
 const NAV = [['board', 'Board'], ['progress', 'Progress'], ['grounds', 'Grounds'], ['quests', 'Quests'], ['bounties', 'Bounties'], ['gallery', 'Gallery']];
 
@@ -48,6 +49,7 @@ export default function App() {
                 <h1>Catch Ledger</h1>
                 <p className="brand-sub">Fruit hunter · {j.country} branch</p>
                 {syncedLabel(meta.lastSync) && <p className="synced">{syncedLabel(meta.lastSync)}</p>}
+                <SyncButton />
               </div>
             </div>
             <nav className="nav" aria-label="Sections">

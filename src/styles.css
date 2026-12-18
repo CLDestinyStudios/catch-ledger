@@ -237,3 +237,12 @@ a { color: inherit; text-decoration: inherit; }
 /* threat badge on bounty cards */
 .threat-badge { display: inline-flex; align-items: center; gap: .35rem; margin-top: .45rem; padding: .1rem .5rem; border-radius: 999px; font-size: .78rem; font-weight: 800; color: #fff8ee; background: var(--tier); }
 .threat-badge .ts { letter-spacing: -.05em; }
+.sync-now { align-items: center; flex-wrap: wrap; gap: .3rem .6rem; margin-top: .4rem; display: flex; }
+.sync-btn { color: #2a1020; background: var(--pink); letter-spacing: .04em; border-radius: 999px; align-items: center; gap: .45rem; min-height: 36px; padding: .3rem .85rem; font-family: Cinzel, Palatino, serif; font-size: .8rem; font-weight: 700; display: inline-flex; box-shadow: 0 2px 0 #2a1020; }
+.sync-btn:hover:not(:disabled) { filter: brightness(1.06); }
+.sync-btn:disabled { cursor: progress; opacity: .85; }
+.sync-spin { border: 2px solid #2a102055; border-top-color: #2a1020; border-radius: 50%; width: .8rem; height: .8rem; animation: sync-spin .8s linear infinite; }
+@keyframes sync-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .sync-spin { animation: none; } }
+.sync-note { color: #f0d7b8; font-size: .8rem; }
+.sync-note:empty { display: none; }
