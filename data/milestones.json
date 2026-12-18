@@ -362,6 +362,24 @@
    "title": "Highest-star S: Kuroneko Dungeon — Ryuu to Shoujo to Decoherence [RAIN] 4.14★",
    "details": "4.14★, S rank, 98.19% accuracy, 342x combo, 75.27pp. Highest S in the best-100, ahead of the previous high of 3.44★.",
    "photo": null
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "morning",
+   "order": 6,
+   "title": "Broke top 10,000 global",
+   "details": "11:24 AM PT, on Jeff Williams feat. Casey Lee Williams — This Will Be the Day (TV Size) [Platter]: 3.05★, S, 99.63% accuracy, 373/375 combo, 1 miss, 91pp. Global rank 9,965 (+68), US rank 1,190, 2,001pp. Medal unlocked: The Gradual Rise.",
+   "photo": "/gallery/2026-12-18-top10k-medal-gradual-rise-blurred.webp",
+   "major": true
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "morning",
+   "order": 7,
+   "title": "Broke 2,000pp",
+   "details": "Same play: 2,001pp (+11pp) after This Will Be the Day, global rank 9,965.",
+   "photo": "/gallery/2026-12-18-top10k-rank-9965-blurred.webp",
+   "major": true
   }
  ],
  "open": [
