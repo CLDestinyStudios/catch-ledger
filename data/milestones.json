@@ -398,6 +398,14 @@
    "details": "Morning API sync. Reached global rank 9,965. Started the hunt at 14,886.",
    "photo": null,
    "major": true
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "morning",
+   "order": 1,
+   "title": "Level 76 reached",
+   "details": "Morning API sync. Level 76, 2% toward the next level. Global rank 9,955, US rank 1,185, 2,003.29 pp.",
+   "photo": null
   }
  ],
  "open": [

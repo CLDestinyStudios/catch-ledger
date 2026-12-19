@@ -705,6 +705,22 @@
    "beatmapId": 1291405
   },
   {
+   "date": "2026-12-19",
+   "map": "Bo Burnham — Unpaid Intern",
+   "difficulty": "Mniam's Platter",
+   "stars": 2.98,
+   "mods": [],
+   "accuracy": 99.03,
+   "pp": 67.05,
+   "maxCombo": 80,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1919493/covers/cover@2x.jpg?1678124029",
+   "scoreRank": "S",
+   "beatmapsetId": 1919493,
+   "beatmapId": 3961496
+  },
+  {
    "date": "2026-12-11",
    "map": "BLANKFIELD — Voyage",
    "difficulty": "Platter",
@@ -1041,6 +1057,22 @@
    "beatmapId": 4011643
   },
   {
+   "date": "2026-12-19",
+   "map": "Tomita Miyu, Onishi Saori, Ohzora Naomi, Hanazawa Kana — Gabriel Drop Kick",
+   "difficulty": "Sc4's Platter",
+   "stars": 2.82,
+   "mods": [],
+   "accuracy": 98.8,
+   "pp": 59.89,
+   "maxCombo": 299,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/572809/covers/cover@2x.jpg?1650657251",
+   "scoreRank": "S",
+   "beatmapsetId": 572809,
+   "beatmapId": 1329035
+  },
+  {
    "date": "2026-11-27",
    "map": "Sporty-O — Let Me Hit It (Audiostalkers Original Mix)",
    "difficulty": "Platter",
@@ -1071,22 +1103,6 @@
    "scoreRank": "X",
    "beatmapsetId": 2377334,
    "beatmapId": 5175981
-  },
-  {
-   "date": "2026-11-28",
-   "map": "Bo Burnham — Unpaid Intern",
-   "difficulty": "Mniam's Platter",
-   "stars": 2.98,
-   "mods": [],
-   "accuracy": 97.58,
-   "pp": 58.77,
-   "maxCombo": 98,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/1919493/covers/cover@2x.jpg?1678124029",
-   "scoreRank": "A",
-   "beatmapsetId": 1919493,
-   "beatmapId": 3961496
   },
   {
    "date": "2026-12-18",
@@ -1583,22 +1599,6 @@
    "scoreRank": "S",
    "beatmapsetId": 1543977,
    "beatmapId": 3178956
-  },
-  {
-   "date": "2026-11-09",
-   "map": "Aitsuki Nakuru — Presenter* (Cut Ver.)",
-   "difficulty": "Vaqu's Salad",
-   "stars": 2.34,
-   "mods": [],
-   "accuracy": 99.12,
-   "pp": 50.69,
-   "maxCombo": 272,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/2533025/covers/cover@2x.jpg?1783526610",
-   "scoreRank": "S",
-   "beatmapsetId": 2533025,
-   "beatmapId": 5683263
   }
  ]
 }
