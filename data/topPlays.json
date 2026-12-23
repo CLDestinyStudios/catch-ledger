@@ -417,6 +417,22 @@
    "beatmapId": 4706704
   },
   {
+   "date": "2026-12-22",
+   "map": "Shintani Ryo — Neko Atsume no Thema",
+   "difficulty": "Rain",
+   "stars": 2.9,
+   "mods": [],
+   "accuracy": 97.37,
+   "pp": 73.49,
+   "maxCombo": 207,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1062960/covers/cover@2x.jpg?1683285936",
+   "scoreRank": "A",
+   "beatmapsetId": 1062960,
+   "beatmapId": 2225826
+  },
+  {
    "date": "2026-12-11",
    "map": "Marmalade butcher — Noxious",
    "difficulty": "aku's platter",
@@ -881,6 +897,22 @@
    "beatmapId": 4835366
   },
   {
+   "date": "2026-12-22",
+   "map": "SEBii — Play Poker Remix (w/ Maple) (Cut Ver.)",
+   "difficulty": "Rain",
+   "stars": 3.01,
+   "mods": [],
+   "accuracy": 98.75,
+   "pp": 65.33,
+   "maxCombo": 200,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1512572/covers/cover@2x.jpg?1626457259",
+   "scoreRank": "S",
+   "beatmapsetId": 1512572,
+   "beatmapId": 3101670
+  },
+  {
    "date": "2026-11-28",
    "map": "Ellen Joe (CV: Shion Wakayama) — MoeChakkaFire",
    "difficulty": "Hex's Platter",
@@ -1281,22 +1313,6 @@
    "beatmapId": 5500363
   },
   {
-   "date": "2026-12-10",
-   "map": "SEBii — Play Poker Remix (w/ Maple) (Cut Ver.)",
-   "difficulty": "Rain",
-   "stars": 3.01,
-   "mods": [],
-   "accuracy": 98.13,
-   "pp": 55.39,
-   "maxCombo": 164,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/1512572/covers/cover@2x.jpg?1626457259",
-   "scoreRank": "S",
-   "beatmapsetId": 1512572,
-   "beatmapId": 3101670
-  },
-  {
    "date": "2026-11-21",
    "map": "saradisk — 220 - Kumano",
    "difficulty": "Insane",
@@ -1457,6 +1473,22 @@
    "beatmapId": 1630241
   },
   {
+   "date": "2026-12-22",
+   "map": "A-One — Wanna Be My Dream (Cut Ver.)",
+   "difficulty": "MomoX & Verti's Platter",
+   "stars": 3.02,
+   "mods": [],
+   "accuracy": 98.41,
+   "pp": 53.73,
+   "maxCombo": 251,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1474048/covers/cover@2x.jpg?1639757346",
+   "scoreRank": "S",
+   "beatmapsetId": 1474048,
+   "beatmapId": 3325208
+  },
+  {
    "date": "2026-11-21",
    "map": "Hirano Aya, Katou Emiri, Fukuhara Kaori, Endou Aya — Motteke! Sailor Fuku (TV Size)",
    "difficulty": "Platter",
@@ -1567,38 +1599,6 @@
    "scoreRank": "S",
    "beatmapsetId": 1964641,
    "beatmapId": 4073714
-  },
-  {
-   "date": "2026-11-21",
-   "map": "Memme — Plasma Gun",
-   "difficulty": "Hyper",
-   "stars": 3,
-   "mods": [],
-   "accuracy": 98.03,
-   "pp": 51.18,
-   "maxCombo": 143,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/1141444/covers/cover@2x.jpg?1622185811",
-   "scoreRank": "S",
-   "beatmapsetId": 1141444,
-   "beatmapId": 2384118
-  },
-  {
-   "date": "2026-12-10",
-   "map": "Nekomata Master+ — chaos eater -IIDX edition-",
-   "difficulty": "Salad",
-   "stars": 2.53,
-   "mods": [],
-   "accuracy": 99.35,
-   "pp": 50.87,
-   "maxCombo": 286,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/1543977/covers/cover@2x.jpg?1631685532",
-   "scoreRank": "S",
-   "beatmapsetId": 1543977,
-   "beatmapId": 3178956
   }
  ]
 }
