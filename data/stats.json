@@ -690,6 +690,30 @@
     "sh": 0,
     "a": 106
    }
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "night",
+   "globalRank": 9971,
+   "countryRank": 1186,
+   "pp": 2006.13,
+   "accuracy": 99.25,
+   "playCount": 3219,
+   "playTimeSeconds": 141844,
+   "level": 76,
+   "levelProgress": 10,
+   "rankedScore": 1377305676,
+   "totalScore": 2909492295,
+   "totalHits": 1009813,
+   "medals": 65,
+   "maxCombo": 822,
+   "grades": {
+    "ss": 24,
+    "ssh": 0,
+    "s": 279,
+    "sh": 0,
+    "a": 106
+   }
   }
  ]
 }
