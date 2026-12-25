@@ -1,0 +1,821 @@
+{
+ "snapshots": [
+  {
+   "date": "2026-12-24",
+   "slot": "night",
+   "globalRank": 573011,
+   "countryRank": 90322,
+   "pp": 126.01,
+   "accuracy": 81.01,
+   "playCount": 218,
+   "playTimeSeconds": 14715,
+   "level": 18,
+   "levelProgress": 77,
+   "rankedScore": 23778905,
+   "totalScore": 42391266,
+   "totalHits": 78637,
+   "medals": 66,
+   "maxCombo": 2028,
+   "grades": {
+    "ss": 0,
+    "ssh": 0,
+    "s": 0,
+    "sh": 0,
+    "a": 6
+   }
+  }
+ ],
+ "plays": [
+  {
+   "date": "2021-08-04",
+   "map": "Zekk — Re_Construct",
+   "difficulty": "[4K] Normal",
+   "stars": 2.31,
+   "mods": [],
+   "accuracy": 90.95,
+   "pp": 19.92,
+   "maxCombo": 351,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1492528/covers/cover@2x.jpg?1641132247",
+   "scoreRank": "A",
+   "beatmapsetId": 1492528,
+   "beatmapId": 3060262
+  },
+  {
+   "date": "2021-03-04",
+   "map": "FLOWxGRANRODEO — 7 -seven- -TV SIZE -",
+   "difficulty": "[4K] Normal",
+   "stars": 2.02,
+   "mods": [],
+   "accuracy": 91.97,
+   "pp": 15.23,
+   "maxCombo": 282,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/282345/covers/cover@2x.jpg?1622082761",
+   "scoreRank": "A",
+   "beatmapsetId": 282345,
+   "beatmapId": 650735
+  },
+  {
+   "date": "2026-12-24",
+   "map": "Roselia — MIIRO",
+   "difficulty": "[4K] Shini's NM",
+   "stars": 2.28,
+   "mods": [],
+   "accuracy": 87.75,
+   "pp": 11.73,
+   "maxCombo": 327,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1002819/covers/cover@2x.jpg?1650683910",
+   "scoreRank": "B",
+   "beatmapsetId": 1002819,
+   "beatmapId": 2117594
+  },
+  {
+   "date": "2021-02-10",
+   "map": "fourfolium — Gugutto Work* (Short Ver.)",
+   "difficulty": "[4K] Normal",
+   "stars": 2.29,
+   "mods": [],
+   "accuracy": 87.62,
+   "pp": 10.75,
+   "maxCombo": 861,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1099840/covers/cover@2x.jpg?1622180300",
+   "scoreRank": "B",
+   "beatmapsetId": 1099840,
+   "beatmapId": 2297605
+  },
+  {
+   "date": "2026-12-24",
+   "map": "Jin feat. MARiA from GARNiDELiA — daze (short ver.)",
+   "difficulty": "[4K] Yuuto's NM",
+   "stars": 1.9,
+   "mods": [],
+   "accuracy": 88.83,
+   "pp": 9.19,
+   "maxCombo": 251,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/165391/covers/cover@2x.jpg?1650622953",
+   "scoreRank": "B",
+   "beatmapsetId": 165391,
+   "beatmapId": 408911
+  },
+  {
+   "date": "2026-12-24",
+   "map": "Sakuragawa Megu — Hayo, New World. (TV Size)",
+   "difficulty": "[4K] Easy",
+   "stars": 1.36,
+   "mods": [],
+   "accuracy": 91.91,
+   "pp": 5.86,
+   "maxCombo": 205,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2592861/covers/cover@2x.jpg?1792767398",
+   "scoreRank": "A",
+   "beatmapsetId": 2592861,
+   "beatmapId": 5803190
+  },
+  {
+   "date": "2021-08-24",
+   "map": "linear ring — enchanted love",
+   "difficulty": "[7K] Necho's Another",
+   "stars": 3.14,
+   "mods": [
+    "4K"
+   ],
+   "accuracy": 83.39,
+   "pp": 4.08,
+   "maxCombo": 250,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1403832/covers/cover@2x.jpg?1635932582",
+   "scoreRank": "B",
+   "beatmapsetId": 1403832,
+   "beatmapId": 2895643
+  },
+  {
+   "date": "2026-12-24",
+   "map": "BaconAkin — Yeah Boy - Shooting Stars",
+   "difficulty": "[4K] EZ",
+   "stars": 1.07,
+   "mods": [],
+   "accuracy": 93.77,
+   "pp": 3.93,
+   "maxCombo": 91,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/576426/covers/cover@2x.jpg?1650648050",
+   "scoreRank": "A",
+   "beatmapsetId": 576426,
+   "beatmapId": 1228216
+  },
+  {
+   "date": "2021-03-04",
+   "map": "Aoi Eir — IGNITE (TV Size)",
+   "difficulty": "[4K] Easy",
+   "stars": 1.01,
+   "mods": [],
+   "accuracy": 93.77,
+   "pp": 3.21,
+   "maxCombo": 482,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/190187/covers/cover@2x.jpg?1650623955",
+   "scoreRank": "A",
+   "beatmapsetId": 190187,
+   "beatmapId": 476541
+  },
+  {
+   "date": "2020-03-22",
+   "map": "Sporty-O — Let Me Hit It",
+   "difficulty": "[4K] Easy",
+   "stars": 0.94,
+   "mods": [],
+   "accuracy": 89.55,
+   "pp": 1.61,
+   "maxCombo": 103,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/486008/covers/cover@2x.jpg?1622106827",
+   "scoreRank": "B",
+   "beatmapsetId": 486008,
+   "beatmapId": 1041738
+  },
+  {
+   "date": "2019-10-13",
+   "map": "55x55 — TIPA PRIVIDENIE (feat. Utopia Show)",
+   "difficulty": "[4K] EASY A R M I N SHOW",
+   "stars": 0.97,
+   "mods": [],
+   "accuracy": 73.4,
+   "pp": 0,
+   "maxCombo": 342,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/634648/covers/cover@2x.jpg?1622121234",
+   "scoreRank": "C",
+   "beatmapsetId": 634648,
+   "beatmapId": 1347137
+  },
+  {
+   "date": "2019-10-13",
+   "map": "Sporty-O — Let Me Hit It",
+   "difficulty": "[4K] Normal",
+   "stars": 0.95,
+   "mods": [],
+   "accuracy": 52.11,
+   "pp": 0,
+   "maxCombo": 106,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/486008/covers/cover@2x.jpg?1622106827",
+   "scoreRank": "D",
+   "beatmapsetId": 486008,
+   "beatmapId": 1036394
+  },
+  {
+   "date": "2019-10-28",
+   "map": "MYTH & ROID — VORACITY (TV Size)",
+   "difficulty": "[4K] SHIINOHA'S VERY CRAZY EASY",
+   "stars": 0.77,
+   "mods": [],
+   "accuracy": 46.44,
+   "pp": 0,
+   "maxCombo": 83,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/814486/covers/cover@2x.jpg?1645787961",
+   "scoreRank": "D",
+   "beatmapsetId": 814486,
+   "beatmapId": 1709365
+  },
+  {
+   "date": "2019-10-28",
+   "map": "Chotu (C.V: Saurav Chakraborty) — D se Dab",
+   "difficulty": "[4K] Easy",
+   "stars": 0.79,
+   "mods": [],
+   "accuracy": 46.42,
+   "pp": 0,
+   "maxCombo": 70,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/725103/covers/cover@2x.jpg?1622132510",
+   "scoreRank": "D",
+   "beatmapsetId": 725103,
+   "beatmapId": 1557421
+  },
+  {
+   "date": "2019-10-28",
+   "map": "Toby Fox — dogcheck",
+   "difficulty": "[4K] Nyantiaz's Easy",
+   "stars": 0.95,
+   "mods": [],
+   "accuracy": 78.89,
+   "pp": 0,
+   "maxCombo": 200,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/882341/covers/cover@2x.jpg?1622151255",
+   "scoreRank": "C",
+   "beatmapsetId": 882341,
+   "beatmapId": 1862905
+  },
+  {
+   "date": "2019-10-28",
+   "map": "maki ligon — Chikatto Chika Chika",
+   "difficulty": "[4K] Chalwa's Easy",
+   "stars": 1.03,
+   "mods": [],
+   "accuracy": 59.95,
+   "pp": 0,
+   "maxCombo": 67,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/943606/covers/cover@2x.jpg?1650678401",
+   "scoreRank": "D",
+   "beatmapsetId": 943606,
+   "beatmapId": 1991369
+  },
+  {
+   "date": "2019-10-28",
+   "map": "Musashi Project & Toshiro Masuda — Ofuzake Mode",
+   "difficulty": "[4K] Marianna's Easy",
+   "stars": 0.8,
+   "mods": [],
+   "accuracy": 71.22,
+   "pp": 0,
+   "maxCombo": 154,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/444793/covers/cover@2x.jpg?1650638562",
+   "scoreRank": "C",
+   "beatmapsetId": 444793,
+   "beatmapId": 957483
+  },
+  {
+   "date": "2020-03-22",
+   "map": "Manaka Kataoka & Atsuko Asahi — Gozen 1-ji (Rain)",
+   "difficulty": "[4K] 1:10 AM (Novice)",
+   "stars": 0.83,
+   "mods": [],
+   "accuracy": 67.1,
+   "pp": 0,
+   "maxCombo": 249,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/550486/covers/cover@2x.jpg?1622112986",
+   "scoreRank": "D",
+   "beatmapsetId": 550486,
+   "beatmapId": 1166230
+  },
+  {
+   "date": "2020-03-22",
+   "map": "UNDEAD CORPORATION — Yoru Naku Usagi wa Yume o Miru",
+   "difficulty": "[4K] Normal",
+   "stars": 1.09,
+   "mods": [],
+   "accuracy": 75.83,
+   "pp": 0,
+   "maxCombo": 186,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/58951/covers/cover@2x.jpg?1650616586",
+   "scoreRank": "C",
+   "beatmapsetId": 58951,
+   "beatmapId": 243850
+  },
+  {
+   "date": "2020-03-22",
+   "map": "HO-KAGO TEA TIME — Kira Kira Days",
+   "difficulty": "[4K] Rocket's Easy!!",
+   "stars": 1.08,
+   "mods": [],
+   "accuracy": 77.54,
+   "pp": 0,
+   "maxCombo": 133,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/444335/covers/cover@2x.jpg?1650638834",
+   "scoreRank": "C",
+   "beatmapsetId": 444335,
+   "beatmapId": 961652
+  },
+  {
+   "date": "2021-02-10",
+   "map": "Victorious Cast — Take a Hint feat. Victoria Justice & Elizabeth Gillies (Speed Up Ver.)",
+   "difficulty": "[7K] Cris' Insane",
+   "stars": 2.31,
+   "mods": [
+    "4K"
+   ],
+   "accuracy": 82.08,
+   "pp": 0,
+   "maxCombo": 205,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/984684/covers/cover@2x.jpg?1650681093",
+   "scoreRank": "B",
+   "beatmapsetId": 984684,
+   "beatmapId": 2060304
+  },
+  {
+   "date": "2021-03-04",
+   "map": "GALNERYUS — RAISE MY SWORD",
+   "difficulty": "[7K] A THOUSAND FLAMES",
+   "stars": 3.42,
+   "mods": [
+    "4K"
+   ],
+   "accuracy": 69.38,
+   "pp": 0,
+   "maxCombo": 220,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/889855/covers/cover@2x.jpg?1622152096",
+   "scoreRank": "D",
+   "beatmapsetId": 889855,
+   "beatmapId": 1860169
+  },
+  {
+   "date": "2021-03-04",
+   "map": "GYZE — HONESTY",
+   "difficulty": "[7K] RIGHTEOUSNESS OF MORALITY",
+   "stars": 3.6,
+   "mods": [
+    "4K"
+   ],
+   "accuracy": 69.43,
+   "pp": 0,
+   "maxCombo": 232,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/905621/covers/cover@2x.jpg?1631512039",
+   "scoreRank": "D",
+   "beatmapsetId": 905621,
+   "beatmapId": 2079597
+  },
+  {
+   "date": "2021-09-03",
+   "map": "antiPLUR — Runengon",
+   "difficulty": "[4K] Easy",
+   "stars": 1.26,
+   "mods": [],
+   "accuracy": 81.15,
+   "pp": 0,
+   "maxCombo": 415,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/971561/covers/cover@2x.jpg?1650680268",
+   "scoreRank": "B",
+   "beatmapsetId": 971561,
+   "beatmapId": 2034200
+  },
+  {
+   "date": "2026-12-24",
+   "map": "Morikazu Aoki, Minako Adachi — Touka City",
+   "difficulty": "[4K] Chrisse's Normal",
+   "stars": 1.59,
+   "mods": [],
+   "accuracy": 80.94,
+   "pp": 0,
+   "maxCombo": 130,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2155969/covers/cover@2x.jpg?1722029974",
+   "scoreRank": "B",
+   "beatmapsetId": 2155969,
+   "beatmapId": 4698341
+  },
+  {
+   "date": "2026-12-24",
+   "map": "JOYLESS — PRESS START",
+   "difficulty": "[4K] PY'S NORMAL",
+   "stars": 2.34,
+   "mods": [],
+   "accuracy": 78.9,
+   "pp": 0,
+   "maxCombo": 178,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2501801/covers/cover@2x.jpg?1771629918",
+   "scoreRank": "C",
+   "beatmapsetId": 2501801,
+   "beatmapId": 5514426
+  }
+ ],
+ "playsSynced": true,
+ "rankHistory": [
+  {
+   "date": "2026-09-27",
+   "rank": 552305
+  },
+  {
+   "date": "2026-09-28",
+   "rank": 552955
+  },
+  {
+   "date": "2026-09-29",
+   "rank": 553588
+  },
+  {
+   "date": "2026-09-30",
+   "rank": 554263
+  },
+  {
+   "date": "2026-10-01",
+   "rank": 554931
+  },
+  {
+   "date": "2026-10-02",
+   "rank": 555657
+  },
+  {
+   "date": "2026-10-03",
+   "rank": 556464
+  },
+  {
+   "date": "2026-10-04",
+   "rank": 557209
+  },
+  {
+   "date": "2026-10-05",
+   "rank": 557810
+  },
+  {
+   "date": "2026-10-06",
+   "rank": 558434
+  },
+  {
+   "date": "2026-10-07",
+   "rank": 559077
+  },
+  {
+   "date": "2026-10-08",
+   "rank": 559705
+  },
+  {
+   "date": "2026-10-09",
+   "rank": 560456
+  },
+  {
+   "date": "2026-10-10",
+   "rank": 561264
+  },
+  {
+   "date": "2026-10-11",
+   "rank": 562039
+  },
+  {
+   "date": "2026-10-12",
+   "rank": 562671
+  },
+  {
+   "date": "2026-10-13",
+   "rank": 563255
+  },
+  {
+   "date": "2026-10-14",
+   "rank": 563917
+  },
+  {
+   "date": "2026-10-15",
+   "rank": 564593
+  },
+  {
+   "date": "2026-10-16",
+   "rank": 565280
+  },
+  {
+   "date": "2026-10-17",
+   "rank": 566128
+  },
+  {
+   "date": "2026-10-18",
+   "rank": 566868
+  },
+  {
+   "date": "2026-10-19",
+   "rank": 567444
+  },
+  {
+   "date": "2026-10-20",
+   "rank": 568036
+  },
+  {
+   "date": "2026-10-21",
+   "rank": 568589
+  },
+  {
+   "date": "2026-10-22",
+   "rank": 569224
+  },
+  {
+   "date": "2026-10-23",
+   "rank": 569951
+  },
+  {
+   "date": "2026-10-24",
+   "rank": 570741
+  },
+  {
+   "date": "2026-10-25",
+   "rank": 571434
+  },
+  {
+   "date": "2026-10-26",
+   "rank": 572026
+  },
+  {
+   "date": "2026-10-27",
+   "rank": 572604
+  },
+  {
+   "date": "2026-10-28",
+   "rank": 573230
+  },
+  {
+   "date": "2026-10-29",
+   "rank": 573826
+  },
+  {
+   "date": "2026-10-30",
+   "rank": 574534
+  },
+  {
+   "date": "2026-10-31",
+   "rank": 575252
+  },
+  {
+   "date": "2026-11-01",
+   "rank": 575958
+  },
+  {
+   "date": "2026-11-02",
+   "rank": 576558
+  },
+  {
+   "date": "2026-11-03",
+   "rank": 577119
+  },
+  {
+   "date": "2026-11-04",
+   "rank": 577695
+  },
+  {
+   "date": "2026-11-05",
+   "rank": 578243
+  },
+  {
+   "date": "2026-11-06",
+   "rank": 578890
+  },
+  {
+   "date": "2026-11-07",
+   "rank": 579703
+  },
+  {
+   "date": "2026-11-08",
+   "rank": 580443
+  },
+  {
+   "date": "2026-11-09",
+   "rank": 580971
+  },
+  {
+   "date": "2026-11-10",
+   "rank": 581562
+  },
+  {
+   "date": "2026-11-11",
+   "rank": 582237
+  },
+  {
+   "date": "2026-11-12",
+   "rank": 582837
+  },
+  {
+   "date": "2026-11-13",
+   "rank": 583530
+  },
+  {
+   "date": "2026-11-14",
+   "rank": 584246
+  },
+  {
+   "date": "2026-11-15",
+   "rank": 584856
+  },
+  {
+   "date": "2026-11-16",
+   "rank": 585407
+  },
+  {
+   "date": "2026-11-17",
+   "rank": 585978
+  },
+  {
+   "date": "2026-11-18",
+   "rank": 586549
+  },
+  {
+   "date": "2026-11-19",
+   "rank": 587159
+  },
+  {
+   "date": "2026-11-20",
+   "rank": 587884
+  },
+  {
+   "date": "2026-11-21",
+   "rank": 588692
+  },
+  {
+   "date": "2026-11-22",
+   "rank": 589376
+  },
+  {
+   "date": "2026-11-23",
+   "rank": 589950
+  },
+  {
+   "date": "2026-11-24",
+   "rank": 590526
+  },
+  {
+   "date": "2026-11-25",
+   "rank": 591159
+  },
+  {
+   "date": "2026-11-26",
+   "rank": 591817
+  },
+  {
+   "date": "2026-11-27",
+   "rank": 592545
+  },
+  {
+   "date": "2026-11-28",
+   "rank": 593322
+  },
+  {
+   "date": "2026-11-29",
+   "rank": 594010
+  },
+  {
+   "date": "2026-11-30",
+   "rank": 594600
+  },
+  {
+   "date": "2026-12-01",
+   "rank": 595242
+  },
+  {
+   "date": "2026-12-02",
+   "rank": 595819
+  },
+  {
+   "date": "2026-12-03",
+   "rank": 596444
+  },
+  {
+   "date": "2026-12-04",
+   "rank": 597198
+  },
+  {
+   "date": "2026-12-05",
+   "rank": 597998
+  },
+  {
+   "date": "2026-12-06",
+   "rank": 598736
+  },
+  {
+   "date": "2026-12-07",
+   "rank": 599414
+  },
+  {
+   "date": "2026-12-08",
+   "rank": 600164
+  },
+  {
+   "date": "2026-12-09",
+   "rank": 600818
+  },
+  {
+   "date": "2026-12-10",
+   "rank": 601482
+  },
+  {
+   "date": "2026-12-11",
+   "rank": 602191
+  },
+  {
+   "date": "2026-12-12",
+   "rank": 603017
+  },
+  {
+   "date": "2026-12-13",
+   "rank": 603776
+  },
+  {
+   "date": "2026-12-14",
+   "rank": 604417
+  },
+  {
+   "date": "2026-12-15",
+   "rank": 605106
+  },
+  {
+   "date": "2026-12-16",
+   "rank": 605773
+  },
+  {
+   "date": "2026-12-17",
+   "rank": 606522
+  },
+  {
+   "date": "2026-12-18",
+   "rank": 607242
+  },
+  {
+   "date": "2026-12-19",
+   "rank": 608069
+  },
+  {
+   "date": "2026-12-20",
+   "rank": 608855
+  },
+  {
+   "date": "2026-12-21",
+   "rank": 609634
+  },
+  {
+   "date": "2026-12-22",
+   "rank": 610408
+  },
+  {
+   "date": "2026-12-23",
+   "rank": 611184
+  },
+  {
+   "date": "2026-12-24",
+   "rank": 573011
+  },
+  {
+   "date": "2026-12-25",
+   "rank": 573011
+  }
+ ],
+ "peak": {
+  "rank": 400986,
+  "date": "2021-08-24"
+ }
+}

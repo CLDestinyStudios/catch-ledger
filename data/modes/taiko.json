@@ -1,0 +1,823 @@
+{
+ "snapshots": [
+  {
+   "date": "2026-12-24",
+   "slot": "night",
+   "globalRank": 84889,
+   "countryRank": 11906,
+   "pp": 164.91,
+   "accuracy": 81.46,
+   "playCount": 79,
+   "playTimeSeconds": 4405,
+   "level": 9,
+   "levelProgress": 0,
+   "rankedScore": 2887924,
+   "totalScore": 4452827,
+   "totalHits": 6660,
+   "medals": 66,
+   "maxCombo": 158,
+   "grades": {
+    "ss": 0,
+    "ssh": 0,
+    "s": 0,
+    "sh": 0,
+    "a": 6
+   }
+  }
+ ],
+ "plays": [
+  {
+   "date": "2020-03-22",
+   "map": "S3RL — MTC (Radio Edit)",
+   "difficulty": "Delis' Easy",
+   "stars": 1.16,
+   "mods": [],
+   "accuracy": 94.82,
+   "pp": 26.46,
+   "maxCombo": 151,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/716630/covers/cover@2x.jpg?1650658231",
+   "scoreRank": "A",
+   "beatmapsetId": 716630,
+   "beatmapId": 1514865
+  },
+  {
+   "date": "2019-10-13",
+   "map": "Thaehan — Chiptune & Baroque",
+   "difficulty": "Easy",
+   "stars": 1.06,
+   "mods": [],
+   "accuracy": 96.41,
+   "pp": 20.59,
+   "maxCombo": 150,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1021450/covers/cover@2x.jpg?1650684625",
+   "scoreRank": "A",
+   "beatmapsetId": 1021450,
+   "beatmapId": 2162144
+  },
+  {
+   "date": "2026-09-10",
+   "map": "Aoshima Moka (CV: Mimori Suzuko) — kibo refrain",
+   "difficulty": "Akitoshi's Normal",
+   "stars": 1.64,
+   "mods": [],
+   "accuracy": 87.38,
+   "pp": 11.16,
+   "maxCombo": 36,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/715596/covers/cover@2x.jpg?1650657624",
+   "scoreRank": "B",
+   "beatmapsetId": 715596,
+   "beatmapId": 1512557
+  },
+  {
+   "date": "2019-10-13",
+   "map": "Musashi Project & Toshiro Masuda — Ofuzake Mode",
+   "difficulty": "Normal",
+   "stars": 1.21,
+   "mods": [],
+   "accuracy": 86.99,
+   "pp": 9.58,
+   "maxCombo": 68,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/444793/covers/cover@2x.jpg?1650638562",
+   "scoreRank": "B",
+   "beatmapsetId": 444793,
+   "beatmapId": 956668
+  },
+  {
+   "date": "2022-05-06",
+   "map": "S3RL — I Will Pick You Up (feat. Tamika)",
+   "difficulty": "Kantan",
+   "stars": 1.36,
+   "mods": [],
+   "accuracy": 87.88,
+   "pp": 9.5,
+   "maxCombo": 89,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/919704/covers/cover@2x.jpg?1650674862",
+   "scoreRank": "B",
+   "beatmapsetId": 919704,
+   "beatmapId": 1920739
+  },
+  {
+   "date": "2020-03-22",
+   "map": "Sporty-O — Let Me Hit It",
+   "difficulty": "Easy",
+   "stars": 0.79,
+   "mods": [],
+   "accuracy": 93.75,
+   "pp": 8.68,
+   "maxCombo": 21,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/486008/covers/cover@2x.jpg?1622106827",
+   "scoreRank": "A",
+   "beatmapsetId": 486008,
+   "beatmapId": 1041738
+  },
+  {
+   "date": "2020-03-22",
+   "map": "Musashi Project & Toshiro Masuda — Ofuzake Mode",
+   "difficulty": "Marianna's Easy",
+   "stars": 0.67,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 82.93,
+   "pp": 8.21,
+   "maxCombo": 27,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/444793/covers/cover@2x.jpg?1650638562",
+   "scoreRank": "B",
+   "beatmapsetId": 444793,
+   "beatmapId": 957483
+  },
+  {
+   "date": "2026-11-10",
+   "map": "BaconAkin — Yeah Boy - Shooting Stars",
+   "difficulty": "Easy",
+   "stars": 0.74,
+   "mods": [
+    "NC"
+   ],
+   "accuracy": 83.65,
+   "pp": 7.17,
+   "maxCombo": 44,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/576426/covers/cover@2x.jpg?1650648050",
+   "scoreRank": "B",
+   "beatmapsetId": 576426,
+   "beatmapId": 1228325
+  },
+  {
+   "date": "2019-10-13",
+   "map": "AcesToAces — Memory Lane",
+   "difficulty": "Easy",
+   "stars": 0.73,
+   "mods": [],
+   "accuracy": 89.74,
+   "pp": 5.2,
+   "maxCombo": 112,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/888887/covers/cover@2x.jpg?1622151979",
+   "scoreRank": "B",
+   "beatmapsetId": 888887,
+   "beatmapId": 1857981
+  },
+  {
+   "date": "2019-10-28",
+   "map": "SOOOO — iiillluuuvvvUUU",
+   "difficulty": "Normal",
+   "stars": 1.78,
+   "mods": [],
+   "accuracy": 78.4,
+   "pp": 4.66,
+   "maxCombo": 39,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/959688/covers/cover@2x.jpg?1650684524",
+   "scoreRank": "C",
+   "beatmapsetId": 959688,
+   "beatmapId": 2090618
+  },
+  {
+   "date": "2019-10-28",
+   "map": "Hatsune Miku — Ievan Polkka",
+   "difficulty": "Easy",
+   "stars": 1.47,
+   "mods": [],
+   "accuracy": 75.91,
+   "pp": 3.84,
+   "maxCombo": 50,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1287/covers/cover@2x.jpg?1622019251",
+   "scoreRank": "C",
+   "beatmapsetId": 1287,
+   "beatmapId": 10818
+  },
+  {
+   "date": "2019-10-13",
+   "map": "maki ligon — Chikatto Chika Chika",
+   "difficulty": "Chalwa's Easy",
+   "stars": 0.95,
+   "mods": [],
+   "accuracy": 83.33,
+   "pp": 3.66,
+   "maxCombo": 47,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/943606/covers/cover@2x.jpg?1650678401",
+   "scoreRank": "B",
+   "beatmapsetId": 943606,
+   "beatmapId": 1991369
+  },
+  {
+   "date": "2019-10-13",
+   "map": "Nightcore — Lucky Star II",
+   "difficulty": "Normal",
+   "stars": 1.25,
+   "mods": [],
+   "accuracy": 70,
+   "pp": 2.74,
+   "maxCombo": 25,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/9651/covers/cover@2x.jpg?1650602728",
+   "scoreRank": "C",
+   "beatmapsetId": 9651,
+   "beatmapId": 38327
+  },
+  {
+   "date": "2020-03-22",
+   "map": "yes we cant — wh",
+   "difficulty": "Easy",
+   "stars": 0.84,
+   "mods": [],
+   "accuracy": 80.61,
+   "pp": 1.4,
+   "maxCombo": 18,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/295480/covers/cover@2x.jpg?1650630064",
+   "scoreRank": "B",
+   "beatmapsetId": 295480,
+   "beatmapId": 663818
+  },
+  {
+   "date": "2020-03-22",
+   "map": "Ni-Sokkususu — Blade Dance",
+   "difficulty": "Normal",
+   "stars": 1.15,
+   "mods": [],
+   "accuracy": 75.89,
+   "pp": 1.36,
+   "maxCombo": 31,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/372851/covers/cover@2x.jpg?1650634157",
+   "scoreRank": "C",
+   "beatmapsetId": 372851,
+   "beatmapId": 821890
+  },
+  {
+   "date": "2026-11-10",
+   "map": "TheFatRat ft. Laura Brehm — MAYDAY (Nightcore Mix)",
+   "difficulty": "Easy",
+   "stars": 0.76,
+   "mods": [
+    "NC"
+   ],
+   "accuracy": 71.7,
+   "pp": 1.31,
+   "maxCombo": 15,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/754219/covers/cover@2x.jpg?1650661061",
+   "scoreRank": "C",
+   "beatmapsetId": 754219,
+   "beatmapId": 1592896
+  },
+  {
+   "date": "2019-10-13",
+   "map": "Toby Fox — dogcheck",
+   "difficulty": "Kantan",
+   "stars": 1.08,
+   "mods": [],
+   "accuracy": 85.11,
+   "pp": 1.25,
+   "maxCombo": 40,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/882341/covers/cover@2x.jpg?1622151255",
+   "scoreRank": "B",
+   "beatmapsetId": 882341,
+   "beatmapId": 1845428
+  },
+  {
+   "date": "2020-03-22",
+   "map": "Nightcore — Lucky Star II",
+   "difficulty": "Jar's Easy",
+   "stars": 0.8,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 72.06,
+   "pp": 1.07,
+   "maxCombo": 15,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/9651/covers/cover@2x.jpg?1650602728",
+   "scoreRank": "C",
+   "beatmapsetId": 9651,
+   "beatmapId": 38329
+  },
+  {
+   "date": "2019-10-13",
+   "map": "HoneyWorks feat.sana — Kawaiku Naritai (Short Ver.)",
+   "difficulty": "Advanced",
+   "stars": 1.6,
+   "mods": [],
+   "accuracy": 62.5,
+   "pp": 1.04,
+   "maxCombo": 14,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/544647/covers/cover@2x.jpg?1650645663",
+   "scoreRank": "D",
+   "beatmapsetId": 544647,
+   "beatmapId": 1154151
+  },
+  {
+   "date": "2019-10-13",
+   "map": "Hans Zimmer — Samara's Song",
+   "difficulty": "Lightness",
+   "stars": 1.13,
+   "mods": [],
+   "accuracy": 81.55,
+   "pp": 0.98,
+   "maxCombo": 49,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/35952/covers/cover@2x.jpg?1622049556",
+   "scoreRank": "B",
+   "beatmapsetId": 35952,
+   "beatmapId": 116346
+  },
+  {
+   "date": "2019-10-11",
+   "map": "Toby Fox — dogcheck",
+   "difficulty": "Futsuu",
+   "stars": 1.47,
+   "mods": [],
+   "accuracy": 67.57,
+   "pp": 0.71,
+   "maxCombo": 21,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/882341/covers/cover@2x.jpg?1622151255",
+   "scoreRank": "D",
+   "beatmapsetId": 882341,
+   "beatmapId": 1845427
+  },
+  {
+   "date": "2019-10-13",
+   "map": "Syoko Hoshi (CV: Satsumi Matsuda) — Zettai Tokken Shuchou Shimasu! Hoshi Syoko Solo Remix",
+   "difficulty": "Ezreal's Easy",
+   "stars": 0.95,
+   "mods": [],
+   "accuracy": 70.21,
+   "pp": 0.65,
+   "maxCombo": 15,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/546878/covers/cover@2x.jpg?1650647696",
+   "scoreRank": "C",
+   "beatmapsetId": 546878,
+   "beatmapId": 1195098
+  },
+  {
+   "date": "2019-10-13",
+   "map": "M2U & NICODE — Lune",
+   "difficulty": "Easy",
+   "stars": 1.07,
+   "mods": [],
+   "accuracy": 71.65,
+   "pp": 0.65,
+   "maxCombo": 27,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/417408/covers/cover@2x.jpg?1650639378",
+   "scoreRank": "C",
+   "beatmapsetId": 417408,
+   "beatmapId": 903871
+  },
+  {
+   "date": "2019-10-13",
+   "map": "MADKID — FAITH (TV Size)",
+   "difficulty": "Normal",
+   "stars": 1.52,
+   "mods": [],
+   "accuracy": 62.97,
+   "pp": 0.58,
+   "maxCombo": 30,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/950994/covers/cover@2x.jpg?1650677974",
+   "scoreRank": "D",
+   "beatmapsetId": 950994,
+   "beatmapId": 1986055
+  },
+  {
+   "date": "2020-03-22",
+   "map": "IOSYS — Cirno's Perfect Math Class",
+   "difficulty": "Easy",
+   "stars": 0.6,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 56.12,
+   "pp": 0.14,
+   "maxCombo": 9,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/25739/covers/cover@2x.jpg?1650607117",
+   "scoreRank": "D",
+   "beatmapsetId": 25739,
+   "beatmapId": 87170
+  },
+  {
+   "date": "2026-11-10",
+   "map": "Never Dull — Gypsy In My Mind (Disco Rave Edit 2022) (Sped Up & Cut Ver.)",
+   "difficulty": "Take & Drestau's Beginner",
+   "stars": 0.49,
+   "mods": [],
+   "accuracy": 54.17,
+   "pp": 0,
+   "maxCombo": 9,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2377334/covers/cover@2x.jpg?1758681144",
+   "scoreRank": "D",
+   "beatmapsetId": 2377334,
+   "beatmapId": 5146659
+  }
+ ],
+ "playsSynced": true,
+ "rankHistory": [
+  {
+   "date": "2026-09-27",
+   "rank": 79521
+  },
+  {
+   "date": "2026-09-28",
+   "rank": 79609
+  },
+  {
+   "date": "2026-09-29",
+   "rank": 79700
+  },
+  {
+   "date": "2026-09-30",
+   "rank": 79791
+  },
+  {
+   "date": "2026-10-01",
+   "rank": 79878
+  },
+  {
+   "date": "2026-10-02",
+   "rank": 79967
+  },
+  {
+   "date": "2026-10-03",
+   "rank": 80083
+  },
+  {
+   "date": "2026-10-04",
+   "rank": 80171
+  },
+  {
+   "date": "2026-10-05",
+   "rank": 80232
+  },
+  {
+   "date": "2026-10-06",
+   "rank": 80303
+  },
+  {
+   "date": "2026-10-07",
+   "rank": 80386
+  },
+  {
+   "date": "2026-10-08",
+   "rank": 80465
+  },
+  {
+   "date": "2026-10-09",
+   "rank": 80565
+  },
+  {
+   "date": "2026-10-10",
+   "rank": 80668
+  },
+  {
+   "date": "2026-10-11",
+   "rank": 80765
+  },
+  {
+   "date": "2026-10-12",
+   "rank": 80846
+  },
+  {
+   "date": "2026-10-13",
+   "rank": 80915
+  },
+  {
+   "date": "2026-10-14",
+   "rank": 80983
+  },
+  {
+   "date": "2026-10-15",
+   "rank": 81068
+  },
+  {
+   "date": "2026-10-16",
+   "rank": 81147
+  },
+  {
+   "date": "2026-10-17",
+   "rank": 81258
+  },
+  {
+   "date": "2026-10-18",
+   "rank": 81351
+  },
+  {
+   "date": "2026-10-19",
+   "rank": 81436
+  },
+  {
+   "date": "2026-10-20",
+   "rank": 81505
+  },
+  {
+   "date": "2026-10-21",
+   "rank": 81582
+  },
+  {
+   "date": "2026-10-22",
+   "rank": 81664
+  },
+  {
+   "date": "2026-10-23",
+   "rank": 81747
+  },
+  {
+   "date": "2026-10-24",
+   "rank": 81853
+  },
+  {
+   "date": "2026-10-25",
+   "rank": 81946
+  },
+  {
+   "date": "2026-10-26",
+   "rank": 82025
+  },
+  {
+   "date": "2026-10-27",
+   "rank": 82097
+  },
+  {
+   "date": "2026-10-28",
+   "rank": 82175
+  },
+  {
+   "date": "2026-10-29",
+   "rank": 82232
+  },
+  {
+   "date": "2026-10-30",
+   "rank": 82332
+  },
+  {
+   "date": "2026-10-31",
+   "rank": 82427
+  },
+  {
+   "date": "2026-11-01",
+   "rank": 82512
+  },
+  {
+   "date": "2026-11-02",
+   "rank": 82598
+  },
+  {
+   "date": "2026-11-03",
+   "rank": 82671
+  },
+  {
+   "date": "2026-11-04",
+   "rank": 82736
+  },
+  {
+   "date": "2026-11-05",
+   "rank": 82822
+  },
+  {
+   "date": "2026-11-06",
+   "rank": 82911
+  },
+  {
+   "date": "2026-11-07",
+   "rank": 83017
+  },
+  {
+   "date": "2026-11-08",
+   "rank": 83107
+  },
+  {
+   "date": "2026-11-09",
+   "rank": 83177
+  },
+  {
+   "date": "2026-11-10",
+   "rank": 81553
+  },
+  {
+   "date": "2026-11-11",
+   "rank": 81628
+  },
+  {
+   "date": "2026-11-12",
+   "rank": 81707
+  },
+  {
+   "date": "2026-11-13",
+   "rank": 81779
+  },
+  {
+   "date": "2026-11-14",
+   "rank": 81891
+  },
+  {
+   "date": "2026-11-15",
+   "rank": 81953
+  },
+  {
+   "date": "2026-11-16",
+   "rank": 82014
+  },
+  {
+   "date": "2026-11-17",
+   "rank": 82087
+  },
+  {
+   "date": "2026-11-18",
+   "rank": 82163
+  },
+  {
+   "date": "2026-11-19",
+   "rank": 82249
+  },
+  {
+   "date": "2026-11-20",
+   "rank": 82335
+  },
+  {
+   "date": "2026-11-21",
+   "rank": 82421
+  },
+  {
+   "date": "2026-11-22",
+   "rank": 82505
+  },
+  {
+   "date": "2026-11-23",
+   "rank": 82586
+  },
+  {
+   "date": "2026-11-24",
+   "rank": 82660
+  },
+  {
+   "date": "2026-11-25",
+   "rank": 82726
+  },
+  {
+   "date": "2026-11-26",
+   "rank": 82814
+  },
+  {
+   "date": "2026-11-27",
+   "rank": 82908
+  },
+  {
+   "date": "2026-11-28",
+   "rank": 82987
+  },
+  {
+   "date": "2026-11-29",
+   "rank": 83070
+  },
+  {
+   "date": "2026-11-30",
+   "rank": 83149
+  },
+  {
+   "date": "2026-12-01",
+   "rank": 83207
+  },
+  {
+   "date": "2026-12-02",
+   "rank": 83275
+  },
+  {
+   "date": "2026-12-03",
+   "rank": 83347
+  },
+  {
+   "date": "2026-12-04",
+   "rank": 83423
+  },
+  {
+   "date": "2026-12-05",
+   "rank": 83496
+  },
+  {
+   "date": "2026-12-06",
+   "rank": 83570
+  },
+  {
+   "date": "2026-12-07",
+   "rank": 83640
+  },
+  {
+   "date": "2026-12-08",
+   "rank": 83713
+  },
+  {
+   "date": "2026-12-09",
+   "rank": 83788
+  },
+  {
+   "date": "2026-12-10",
+   "rank": 83856
+  },
+  {
+   "date": "2026-12-11",
+   "rank": 83918
+  },
+  {
+   "date": "2026-12-12",
+   "rank": 83994
+  },
+  {
+   "date": "2026-12-13",
+   "rank": 84065
+  },
+  {
+   "date": "2026-12-14",
+   "rank": 84136
+  },
+  {
+   "date": "2026-12-15",
+   "rank": 84201
+  },
+  {
+   "date": "2026-12-16",
+   "rank": 84272
+  },
+  {
+   "date": "2026-12-17",
+   "rank": 84340
+  },
+  {
+   "date": "2026-12-18",
+   "rank": 84420
+  },
+  {
+   "date": "2026-12-19",
+   "rank": 84503
+  },
+  {
+   "date": "2026-12-20",
+   "rank": 84584
+  },
+  {
+   "date": "2026-12-21",
+   "rank": 84658
+  },
+  {
+   "date": "2026-12-22",
+   "rank": 84723
+  },
+  {
+   "date": "2026-12-23",
+   "rank": 84814
+  },
+  {
+   "date": "2026-12-24",
+   "rank": 84889
+  },
+  {
+   "date": "2026-12-25",
+   "rank": 84889
+  }
+ ],
+ "peak": {
+  "rank": 77729,
+  "date": "2026-09-11"
+ }
+}

@@ -1,0 +1,2199 @@
+{
+ "snapshots": [
+  {
+   "date": "2026-12-24",
+   "slot": "night",
+   "globalRank": 292021,
+   "countryRank": 54799,
+   "pp": 3149.08,
+   "accuracy": 95.86,
+   "playCount": 20025,
+   "playTimeSeconds": 1311067,
+   "level": 99,
+   "levelProgress": 33,
+   "rankedScore": 4433316313,
+   "totalScore": 20817909005,
+   "totalHits": 4549978,
+   "medals": 66,
+   "maxCombo": 1235,
+   "grades": {
+    "ss": 13,
+    "ssh": 11,
+    "s": 111,
+    "sh": 13,
+    "a": 618
+   }
+  }
+ ],
+ "plays": [
+  {
+   "date": "2026-03-08",
+   "map": "Porcelain Black — Pretty Little Psycho (Nightcore & Cut Ver.)",
+   "difficulty": "Parad0xa's Insane",
+   "stars": 4.16,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 96.56,
+   "pp": 175.69,
+   "maxCombo": 128,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2390209/covers/cover@2x.jpg?1760399535",
+   "scoreRank": "A",
+   "beatmapsetId": 2390209,
+   "beatmapId": 5320175
+  },
+  {
+   "date": "2025-11-03",
+   "map": "Yasuda Rei — Passcode 4854 -TV edit-",
+   "difficulty": "Insane",
+   "stars": 3.61,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 98.72,
+   "pp": 167.11,
+   "maxCombo": 177,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/251391/covers/cover@2x.jpg?1650627372",
+   "scoreRank": "A",
+   "beatmapsetId": 251391,
+   "beatmapId": 637549
+  },
+  {
+   "date": "2025-10-25",
+   "map": "Trident — Blue Field",
+   "difficulty": "Insane",
+   "stars": 3.71,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 98.18,
+   "pp": 162.27,
+   "maxCombo": 290,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/175968/covers/cover@2x.jpg?1622074225",
+   "scoreRank": "A",
+   "beatmapsetId": 175968,
+   "beatmapId": 449484
+  },
+  {
+   "date": "2025-11-04",
+   "map": "S3RL — Bass Slut (Original Mix)",
+   "difficulty": "TheShadow's Dirty Insane",
+   "stars": 4.18,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 90.74,
+   "pp": 149.3,
+   "maxCombo": 145,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/983911/covers/cover@2x.jpg?1650683411",
+   "scoreRank": "A",
+   "beatmapsetId": 983911,
+   "beatmapId": 2118445
+  },
+  {
+   "date": "2025-11-03",
+   "map": "MIMI feat. Hatsune Miku — Ai no Sukima",
+   "difficulty": "Light Insane",
+   "stars": 3.95,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 96.3,
+   "pp": 144.85,
+   "maxCombo": 231,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/952409/covers/cover@2x.jpg?1645787548",
+   "scoreRank": "A",
+   "beatmapsetId": 952409,
+   "beatmapId": 1988751
+  },
+  {
+   "date": "2026-09-13",
+   "map": "Porcelain Black — Pretty Little Psycho (Nightcore & Cut Ver.)",
+   "difficulty": "Armada's Hard",
+   "stars": 3.61,
+   "mods": [
+    "NC",
+    "HD"
+   ],
+   "accuracy": 97.23,
+   "pp": 144.36,
+   "maxCombo": 190,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2390209/covers/cover@2x.jpg?1760399535",
+   "scoreRank": "A",
+   "beatmapsetId": 2390209,
+   "beatmapId": 5204785
+  },
+  {
+   "date": "2025-12-06",
+   "map": "Hisui Rika & Hotarubi Kakeru — Natsu no Hi (Short Ver.)",
+   "difficulty": "cRyo",
+   "stars": 3.8,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 95.3,
+   "pp": 142.6,
+   "maxCombo": 340,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/41384/covers/cover@2x.jpg?1622051864",
+   "scoreRank": "S",
+   "beatmapsetId": 41384,
+   "beatmapId": 130754
+  },
+  {
+   "date": "2025-11-26",
+   "map": "joyful — chess (slowed down & cut ver.)",
+   "difficulty": "hard",
+   "stars": 3.42,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 98.79,
+   "pp": 142.43,
+   "maxCombo": 200,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2327424/covers/cover@2x.jpg?1744499380",
+   "scoreRank": "S",
+   "beatmapsetId": 2327424,
+   "beatmapId": 4989718
+  },
+  {
+   "date": "2025-12-06",
+   "map": "ClariS — Hitorigoto -TV MIX-",
+   "difficulty": "Little's Hard",
+   "stars": 3.43,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 97.8,
+   "pp": 141.33,
+   "maxCombo": 416,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/596704/covers/cover@2x.jpg?1650648964",
+   "scoreRank": "S",
+   "beatmapsetId": 596704,
+   "beatmapId": 1263036
+  },
+  {
+   "date": "2026-02-25",
+   "map": "Cartoon & Futuristik Feat. Mikk Mae — C U Again",
+   "difficulty": "Collab Hard",
+   "stars": 3.51,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 98.15,
+   "pp": 139.96,
+   "maxCombo": 336,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/740535/covers/cover@2x.jpg?1650659770",
+   "scoreRank": "S",
+   "beatmapsetId": 740535,
+   "beatmapId": 1562305
+  },
+  {
+   "date": "2025-11-16",
+   "map": "IOSYS — Usatei 2011",
+   "difficulty": "Usamimi",
+   "stars": 3.64,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 98.68,
+   "pp": 139.63,
+   "maxCombo": 420,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/37563/covers/cover@2x.jpg?1650609916",
+   "scoreRank": "A",
+   "beatmapsetId": 37563,
+   "beatmapId": 143033
+  },
+  {
+   "date": "2025-10-31",
+   "map": "TheFatRat ft. Laura Brehm — MAYDAY (Nightcore Mix)",
+   "difficulty": "hyper's Hyper",
+   "stars": 3.95,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 94.39,
+   "pp": 137.54,
+   "maxCombo": 150,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/754219/covers/cover@2x.jpg?1650661061",
+   "scoreRank": "A",
+   "beatmapsetId": 754219,
+   "beatmapId": 1588277
+  },
+  {
+   "date": "2025-11-23",
+   "map": "Shawn Wasabi — Marble Soda",
+   "difficulty": "Crier's Hyper",
+   "stars": 3.87,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 96.58,
+   "pp": 135.93,
+   "maxCombo": 366,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/387784/covers/cover@2x.jpg?1650635195",
+   "scoreRank": "A",
+   "beatmapsetId": 387784,
+   "beatmapId": 846260
+  },
+  {
+   "date": "2025-11-11",
+   "map": "MIYAVI & PVRIS — Snakes",
+   "difficulty": "Light Insane",
+   "stars": 4.17,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 93.32,
+   "pp": 134.03,
+   "maxCombo": 264,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2202868/covers/cover@2x.jpg?1724430673",
+   "scoreRank": "A",
+   "beatmapsetId": 2202868,
+   "beatmapId": 4663497
+  },
+  {
+   "date": "2025-10-25",
+   "map": "Kenshi Yonezu — Peace Sign (TV edit.)",
+   "difficulty": "Hard",
+   "stars": 3.54,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 96.66,
+   "pp": 133.77,
+   "maxCombo": 461,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/594429/covers/cover@2x.jpg?1645781351",
+   "scoreRank": "S",
+   "beatmapsetId": 594429,
+   "beatmapId": 1257955
+  },
+  {
+   "date": "2026-01-30",
+   "map": "MIMI feat. Hatsune Miku — Ai no Sukima",
+   "difficulty": "Hard",
+   "stars": 3.51,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 97.43,
+   "pp": 133.67,
+   "maxCombo": 317,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/952409/covers/cover@2x.jpg?1645787548",
+   "scoreRank": "S",
+   "beatmapsetId": 952409,
+   "beatmapId": 1988749
+  },
+  {
+   "date": "2025-11-04",
+   "map": "S3RL — Bass Slut (Original Mix)",
+   "difficulty": "Fort's Light Insane",
+   "stars": 4.09,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 94.49,
+   "pp": 132.91,
+   "maxCombo": 234,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/375648/covers/cover@2x.jpg?1650635238",
+   "scoreRank": "A",
+   "beatmapsetId": 375648,
+   "beatmapId": 831035
+  },
+  {
+   "date": "2025-12-07",
+   "map": "ELISA — Dear My Friend -Mada Minu Mirai e- (TV size)",
+   "difficulty": "Insane",
+   "stars": 4.04,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 93.11,
+   "pp": 132.57,
+   "maxCombo": 192,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/471261/covers/cover@2x.jpg?1645785849",
+   "scoreRank": "A",
+   "beatmapsetId": 471261,
+   "beatmapId": 1067123
+  },
+  {
+   "date": "2025-10-26",
+   "map": "Jamie Paige — Machine Love (Poicyss' Pearto Cover)",
+   "difficulty": "Froskya's Hard",
+   "stars": 3.26,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 99.11,
+   "pp": 132.07,
+   "maxCombo": 162,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2374646/covers/cover@2x.jpg?1748106714",
+   "scoreRank": "S",
+   "beatmapsetId": 2374646,
+   "beatmapId": 5129186
+  },
+  {
+   "date": "2025-11-27",
+   "map": "HO-KAGO TEA TIME — Tenshi ni Fureta yo! (Asterisk DnB Remix)",
+   "difficulty": "Shunao's Hard",
+   "stars": 3.65,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 96.98,
+   "pp": 132.06,
+   "maxCombo": 434,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/881769/covers/cover@2x.jpg?1650672443",
+   "scoreRank": "A",
+   "beatmapsetId": 881769,
+   "beatmapId": 1855218
+  },
+  {
+   "date": "2025-10-28",
+   "map": "ilyeucli — U make my heart beat fast! (feat. Hatsune Miku)",
+   "difficulty": "elzix's insane <3",
+   "stars": 3.95,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 93.22,
+   "pp": 132.06,
+   "maxCombo": 87,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2340453/covers/cover@2x.jpg?1750708208",
+   "scoreRank": "A",
+   "beatmapsetId": 2340453,
+   "beatmapId": 5155838
+  },
+  {
+   "date": "2025-10-25",
+   "map": "RADWIMPS — Zen Zen Zense (movie ver.)",
+   "difficulty": "Kalibe's Hard",
+   "stars": 3.52,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 97.78,
+   "pp": 131.26,
+   "maxCombo": 440,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/513590/covers/cover@2x.jpg?1650644032",
+   "scoreRank": "A",
+   "beatmapsetId": 513590,
+   "beatmapId": 1093529
+  },
+  {
+   "date": "2025-12-01",
+   "map": "Harusaruhi — Hyakka Ryouran",
+   "difficulty": "Hard",
+   "stars": 3.98,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 95.47,
+   "pp": 129.09,
+   "maxCombo": 359,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2416965/covers/cover@2x.jpg?1759508935",
+   "scoreRank": "A",
+   "beatmapsetId": 2416965,
+   "beatmapId": 5254583
+  },
+  {
+   "date": "2025-10-25",
+   "map": "Azari — D/N/A",
+   "difficulty": "Hard",
+   "stars": 3.46,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 97.53,
+   "pp": 128,
+   "maxCombo": 523,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2375698/covers/cover@2x.jpg?1748780916",
+   "scoreRank": "A",
+   "beatmapsetId": 2375698,
+   "beatmapId": 5139007
+  },
+  {
+   "date": "2025-12-08",
+   "map": "S3RL — Pika Girl (Nightcore & Cut Ver.)",
+   "difficulty": "Nilou's Hard",
+   "stars": 3.76,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 94.28,
+   "pp": 127.92,
+   "maxCombo": 331,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2169204/covers/cover@2x.jpg?1713879943",
+   "scoreRank": "A",
+   "beatmapsetId": 2169204,
+   "beatmapId": 4577576
+  },
+  {
+   "date": "2026-03-08",
+   "map": "Gakuen Seikatsu Bu — Friend Shitai",
+   "difficulty": "Insane",
+   "stars": 4.01,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 90.25,
+   "pp": 126.09,
+   "maxCombo": 278,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/336822/covers/cover@2x.jpg?1650631483",
+   "scoreRank": "A",
+   "beatmapsetId": 336822,
+   "beatmapId": 745345
+  },
+  {
+   "date": "2026-09-25",
+   "map": "S3RL — Bass Slut (Original Mix)",
+   "difficulty": "Obscene Hard",
+   "stars": 3.42,
+   "mods": [
+    "DT",
+    "HD"
+   ],
+   "accuracy": 97.07,
+   "pp": 125.69,
+   "maxCombo": 250,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/983911/covers/cover@2x.jpg?1650683411",
+   "scoreRank": "A",
+   "beatmapsetId": 983911,
+   "beatmapId": 2118442
+  },
+  {
+   "date": "2025-11-26",
+   "map": "ayase rie — yuima-ru*world",
+   "difficulty": "Akitoshi's Hard",
+   "stars": 3.39,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 97.98,
+   "pp": 125.26,
+   "maxCombo": 405,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/555132/covers/cover@2x.jpg?1650648588",
+   "scoreRank": "A",
+   "beatmapsetId": 555132,
+   "beatmapId": 1177520
+  },
+  {
+   "date": "2025-11-03",
+   "map": "Snails & Pegboard Nerds — Deep In The Night",
+   "difficulty": "Hard",
+   "stars": 3.95,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 94.92,
+   "pp": 125.06,
+   "maxCombo": 283,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/513194/covers/cover@2x.jpg?1622109267",
+   "scoreRank": "A",
+   "beatmapsetId": 513194,
+   "beatmapId": 1092200
+  },
+  {
+   "date": "2025-10-18",
+   "map": "Victorious Cast — Take a Hint feat. Victoria Justice & Elizabeth Gillies (Speed Up Ver.)",
+   "difficulty": "Light Insane",
+   "stars": 3.76,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 91.66,
+   "pp": 124.28,
+   "maxCombo": 219,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/984684/covers/cover@2x.jpg?1650681093",
+   "scoreRank": "A",
+   "beatmapsetId": 984684,
+   "beatmapId": 2060306
+  },
+  {
+   "date": "2025-10-26",
+   "map": "Jamie Paige — Machine Love",
+   "difficulty": "Hard",
+   "stars": 3.51,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 96.52,
+   "pp": 124.17,
+   "maxCombo": 401,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2378327/covers/cover@2x.jpg?1749629725",
+   "scoreRank": "A",
+   "beatmapsetId": 2378327,
+   "beatmapId": 5145353
+  },
+  {
+   "date": "2025-12-20",
+   "map": "Agnete Kjolsrud — Get Jinxed",
+   "difficulty": "Gold",
+   "stars": 3.48,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 97.83,
+   "pp": 123.35,
+   "maxCombo": 239,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/361740/covers/cover@2x.jpg?1645788409",
+   "scoreRank": "A",
+   "beatmapsetId": 361740,
+   "beatmapId": 807983
+  },
+  {
+   "date": "2025-11-04",
+   "map": "kid melt — schastliv vstretit'sya s toboy",
+   "difficulty": "froskya's hard",
+   "stars": 3.54,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 95.93,
+   "pp": 123,
+   "maxCombo": 404,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2349003/covers/cover@2x.jpg?1750065211",
+   "scoreRank": "A",
+   "beatmapsetId": 2349003,
+   "beatmapId": 5053745
+  },
+  {
+   "date": "2025-10-24",
+   "map": "DJ Fresh — Gold Dust",
+   "difficulty": "Nikakis' Hard",
+   "stars": 3.35,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 96.16,
+   "pp": 122.8,
+   "maxCombo": 449,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/935111/covers/cover@2x.jpg?1650676791",
+   "scoreRank": "S",
+   "beatmapsetId": 935111,
+   "beatmapId": 1966451
+  },
+  {
+   "date": "2025-11-02",
+   "map": "MIMI feat. Hatsune Miku — Mizuoto to Curtain",
+   "difficulty": "Hyper",
+   "stars": 3.91,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 92.95,
+   "pp": 122.54,
+   "maxCombo": 209,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/968171/covers/cover@2x.jpg?1645788271",
+   "scoreRank": "A",
+   "beatmapsetId": 968171,
+   "beatmapId": 2025940
+  },
+  {
+   "date": "2025-12-08",
+   "map": "Tate McRae — she's all i wanna be (cut ver.)",
+   "difficulty": "insane",
+   "stars": 3.87,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 94.68,
+   "pp": 122.32,
+   "maxCombo": 136,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2315719/covers/cover@2x.jpg?1749386375",
+   "scoreRank": "A",
+   "beatmapsetId": 2315719,
+   "beatmapId": 4956639
+  },
+  {
+   "date": "2026-02-15",
+   "map": "halca — Weekend Roll (TV Size)",
+   "difficulty": "Insane",
+   "stars": 4.13,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 90.6,
+   "pp": 122.14,
+   "maxCombo": 196,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2383408/covers/cover@2x.jpg?1750409321",
+   "scoreRank": "A",
+   "beatmapsetId": 2383408,
+   "beatmapId": 5153233
+  },
+  {
+   "date": "2025-11-14",
+   "map": "Yasuda Rei — Passcode 4854 -TV edit-",
+   "difficulty": "Insane",
+   "stars": 3.66,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 95.1,
+   "pp": 121.96,
+   "maxCombo": 313,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/740068/covers/cover@2x.jpg?1650659725",
+   "scoreRank": "A",
+   "beatmapsetId": 740068,
+   "beatmapId": 1561394
+  },
+  {
+   "date": "2025-11-26",
+   "map": "Will Stetson — Snow Halation (feat. BeasttrollMC)",
+   "difficulty": "Shunao's Hard",
+   "stars": 3.42,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 97.34,
+   "pp": 121.35,
+   "maxCombo": 302,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/881764/covers/cover@2x.jpg?1650672557",
+   "scoreRank": "A",
+   "beatmapsetId": 881764,
+   "beatmapId": 1843596
+  },
+  {
+   "date": "2026-07-02",
+   "map": "Porcelain Black — Pretty Little Psycho (Nightcore & Cut Ver.)",
+   "difficulty": "Hard",
+   "stars": 3.11,
+   "mods": [
+    "DT",
+    "HD"
+   ],
+   "accuracy": 97.87,
+   "pp": 120.64,
+   "maxCombo": 235,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2295884/covers/cover@2x.jpg?1751383816",
+   "scoreRank": "SH",
+   "beatmapsetId": 2295884,
+   "beatmapId": 4907227
+  },
+  {
+   "date": "2026-02-08",
+   "map": "Aqours — Aozora Jumping Heart",
+   "difficulty": "Hard",
+   "stars": 3.6,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 95.4,
+   "pp": 118.79,
+   "maxCombo": 424,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/479107/covers/cover@2x.jpg?1645778945",
+   "scoreRank": "A",
+   "beatmapsetId": 479107,
+   "beatmapId": 1023083
+  },
+  {
+   "date": "2025-11-26",
+   "map": "AiNA THE END — On The Way (TV Size)",
+   "difficulty": "Froskya's Hard",
+   "stars": 3.43,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 97.09,
+   "pp": 116.3,
+   "maxCombo": 326,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2398149/covers/cover@2x.jpg?1760421651",
+   "scoreRank": "A",
+   "beatmapsetId": 2398149,
+   "beatmapId": 5201802
+  },
+  {
+   "date": "2025-11-07",
+   "map": "dj TAKA — quaver",
+   "difficulty": "Kencho's Insane",
+   "stars": 4.23,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 91.21,
+   "pp": 115.32,
+   "maxCombo": 137,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/873811/covers/cover@2x.jpg?1650672502",
+   "scoreRank": "A",
+   "beatmapsetId": 873811,
+   "beatmapId": 1846226
+  },
+  {
+   "date": "2025-12-08",
+   "map": "Krewella — Say Goodbye (Nightcore & Cut Ver.)",
+   "difficulty": "Hard",
+   "stars": 3.6,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 94.52,
+   "pp": 114.93,
+   "maxCombo": 192,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1049899/covers/cover@2x.jpg?1724193986",
+   "scoreRank": "A",
+   "beatmapsetId": 1049899,
+   "beatmapId": 2430914
+  },
+  {
+   "date": "2025-11-27",
+   "map": "Koda Kumi — Guess Who Is Back (TV Size)",
+   "difficulty": "Hard",
+   "stars": 3.4,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 96.4,
+   "pp": 114.84,
+   "maxCombo": 416,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/906786/covers/cover@2x.jpg?1650674521",
+   "scoreRank": "A",
+   "beatmapsetId": 906786,
+   "beatmapId": 1892353
+  },
+  {
+   "date": "2025-10-29",
+   "map": "Turbo — PADORU / PADORU",
+   "difficulty": "SMOKELIND's Insane",
+   "stars": 4.18,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 79.1,
+   "pp": 114.82,
+   "maxCombo": 97,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1073074/covers/cover@2x.jpg?1650689325",
+   "scoreRank": "C",
+   "beatmapsetId": 1073074,
+   "beatmapId": 2245786
+  },
+  {
+   "date": "2025-11-23",
+   "map": "Jessie J — Domino (Whippa Hardstyle Remix) (Sped Up & Cut Ver.)",
+   "difficulty": "Roupus' Insane",
+   "stars": 4.21,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 87.73,
+   "pp": 114.74,
+   "maxCombo": 165,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2225625/covers/cover@2x.jpg?1730579910",
+   "scoreRank": "B",
+   "beatmapsetId": 2225625,
+   "beatmapId": 4727702
+  },
+  {
+   "date": "2025-11-06",
+   "map": "Icon For Hire — Make a Move (Speed Up Ver.)",
+   "difficulty": "naonao's Hard",
+   "stars": 3.77,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 90.65,
+   "pp": 114,
+   "maxCombo": 217,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/765778/covers/cover@2x.jpg?1650663123",
+   "scoreRank": "A",
+   "beatmapsetId": 765778,
+   "beatmapId": 1627149
+  },
+  {
+   "date": "2026-05-21",
+   "map": "Stonebank — The Pressure",
+   "difficulty": "CBH's Hard",
+   "stars": 3.81,
+   "mods": [
+    "NC"
+   ],
+   "accuracy": 95.42,
+   "pp": 113.65,
+   "maxCombo": 243,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/325307/covers/cover@2x.jpg?1650635136",
+   "scoreRank": "A",
+   "beatmapsetId": 325307,
+   "beatmapId": 844663
+  },
+  {
+   "date": "2025-11-04",
+   "map": "Ni-Sokkususu — Blade Dance",
+   "difficulty": "Very Hard",
+   "stars": 3.98,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 93.19,
+   "pp": 113.46,
+   "maxCombo": 253,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/200501/covers/cover@2x.jpg?1622076729",
+   "scoreRank": "A",
+   "beatmapsetId": 200501,
+   "beatmapId": 475206
+  },
+  {
+   "date": "2025-10-18",
+   "map": "Mrs. GREEN APPLE — Inferno (TV Size)",
+   "difficulty": "Hard",
+   "stars": 3.2,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 98.18,
+   "pp": 112.91,
+   "maxCombo": 385,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/999645/covers/cover@2x.jpg?1650682203",
+   "scoreRank": "A",
+   "beatmapsetId": 999645,
+   "beatmapId": 2090845
+  },
+  {
+   "date": "2025-10-28",
+   "map": "MIMI feat. Hatsune Miku — Marshmary",
+   "difficulty": "Hard",
+   "stars": 3.46,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 95.88,
+   "pp": 112.36,
+   "maxCombo": 322,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/962088/covers/cover@2x.jpg?1645788534",
+   "scoreRank": "A",
+   "beatmapsetId": 962088,
+   "beatmapId": 2014468
+  },
+  {
+   "date": "2026-01-27",
+   "map": "Kousaka Honoka (CV: Nitta Emi) — Snow halation (HONOKA Mix)",
+   "difficulty": "Meep's Hard",
+   "stars": 3.67,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 95.4,
+   "pp": 112.35,
+   "maxCombo": 316,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/982344/covers/cover@2x.jpg?1650683375",
+   "scoreRank": "A",
+   "beatmapsetId": 982344,
+   "beatmapId": 2086929
+  },
+  {
+   "date": "2025-11-26",
+   "map": "Cady Groves — This Little Girl (Nightcore & Cut Ver.)",
+   "difficulty": "Koyomi's Light Insane",
+   "stars": 3.7,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 95.97,
+   "pp": 112.27,
+   "maxCombo": 156,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2379887/covers/cover@2x.jpg?1749535372",
+   "scoreRank": "A",
+   "beatmapsetId": 2379887,
+   "beatmapId": 5143163
+  },
+  {
+   "date": "2025-10-25",
+   "map": "DJ Fresh feat. RaVaughn — The Feeling",
+   "difficulty": "Rdaco's Hard",
+   "stars": 3.62,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 95.58,
+   "pp": 112.13,
+   "maxCombo": 488,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1190578/covers/cover@2x.jpg?1749490321",
+   "scoreRank": "A",
+   "beatmapsetId": 1190578,
+   "beatmapId": 4986702
+  },
+  {
+   "date": "2025-10-26",
+   "map": "K/DA — POP/STARS (ft. Madison Beer, (G)I-DLE, Jaira Burns)",
+   "difficulty": "Hard",
+   "stars": 3.37,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 96.89,
+   "pp": 111.32,
+   "maxCombo": 430,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/874948/covers/cover@2x.jpg?1650671383",
+   "scoreRank": "A",
+   "beatmapsetId": 874948,
+   "beatmapId": 1829381
+  },
+  {
+   "date": "2025-12-31",
+   "map": "Trident — Blue Field",
+   "difficulty": "Hard",
+   "stars": 3.19,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 97.94,
+   "pp": 111.24,
+   "maxCombo": 336,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/175968/covers/cover@2x.jpg?1622074225",
+   "scoreRank": "S",
+   "beatmapsetId": 175968,
+   "beatmapId": 423986
+  },
+  {
+   "date": "2025-10-17",
+   "map": "bbno$ — check",
+   "difficulty": "mirai's hard",
+   "stars": 3.18,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 97.39,
+   "pp": 111.15,
+   "maxCombo": 488,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2344432/covers/cover@2x.jpg?1748713518",
+   "scoreRank": "S",
+   "beatmapsetId": 2344432,
+   "beatmapId": 5059291
+  },
+  {
+   "date": "2026-01-30",
+   "map": "ClariS — Hitorigoto -TV MIX-",
+   "difficulty": "Hard",
+   "stars": 3.62,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 95.3,
+   "pp": 110.12,
+   "maxCombo": 153,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/596704/covers/cover@2x.jpg?1650648964",
+   "scoreRank": "A",
+   "beatmapsetId": 596704,
+   "beatmapId": 1262009
+  },
+  {
+   "date": "2025-12-04",
+   "map": "toby fox — Bonetrousle",
+   "difficulty": "Hard",
+   "stars": 3.06,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 99.11,
+   "pp": 109.82,
+   "maxCombo": 308,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/366835/covers/cover@2x.jpg?1622095194",
+   "scoreRank": "S",
+   "beatmapsetId": 366835,
+   "beatmapId": 804882
+  },
+  {
+   "date": "2026-02-02",
+   "map": "Nashimoto Ui — AaAaAaAAaAaAAa",
+   "difficulty": "Kowari's HaRD",
+   "stars": 3.53,
+   "mods": [
+    "DT",
+    "HD"
+   ],
+   "accuracy": 92.49,
+   "pp": 109.82,
+   "maxCombo": 421,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1017271/covers/cover@2x.jpg?1650683889",
+   "scoreRank": "A",
+   "beatmapsetId": 1017271,
+   "beatmapId": 2129144
+  },
+  {
+   "date": "2025-11-10",
+   "map": "Baechuuimihang — Ttakpullnyeoro drop it",
+   "difficulty": "CBH's Insane Glue",
+   "stars": 3.69,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 93.75,
+   "pp": 109.75,
+   "maxCombo": 125,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/299643/covers/cover@2x.jpg?1650628825",
+   "scoreRank": "A",
+   "beatmapsetId": 299643,
+   "beatmapId": 672429
+  },
+  {
+   "date": "2025-10-19",
+   "map": "Poppy — Girls In Bikinis (Cut Ver.)",
+   "difficulty": "Insane",
+   "stars": 3.38,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 96.32,
+   "pp": 109.55,
+   "maxCombo": 208,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1241002/covers/cover@2x.jpg?1759855560",
+   "scoreRank": "S",
+   "beatmapsetId": 1241002,
+   "beatmapId": 2579979
+  },
+  {
+   "date": "2025-11-03",
+   "map": "55x55 — MY REZHEM KINOLENTY (feat. Cut The Crap)",
+   "difficulty": "CUT THE INSANE",
+   "stars": 3.65,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 94.09,
+   "pp": 109.16,
+   "maxCombo": 125,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/816264/covers/cover@2x.jpg?1622143933",
+   "scoreRank": "A",
+   "beatmapsetId": 816264,
+   "beatmapId": 1711830
+  },
+  {
+   "date": "2025-11-11",
+   "map": "Stonebank — The Pressure",
+   "difficulty": "Light Insane",
+   "stars": 4.07,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 91.29,
+   "pp": 108.83,
+   "maxCombo": 299,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/325307/covers/cover@2x.jpg?1650635136",
+   "scoreRank": "A",
+   "beatmapsetId": 325307,
+   "beatmapId": 737284
+  },
+  {
+   "date": "2025-11-04",
+   "map": "Petit Rabbit's — Nichijou Decoration",
+   "difficulty": "Insane",
+   "stars": 3.56,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 95.31,
+   "pp": 107.87,
+   "maxCombo": 152,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/187595/covers/cover@2x.jpg?1650623138",
+   "scoreRank": "A",
+   "beatmapsetId": 187595,
+   "beatmapId": 447506
+  },
+  {
+   "date": "2026-01-29",
+   "map": "TAK feat. Hatsune Miku — LEMON MELON COOKIE",
+   "difficulty": "Laurier's Insane",
+   "stars": 4.74,
+   "mods": [],
+   "accuracy": 97.55,
+   "pp": 107.71,
+   "maxCombo": 712,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2340739/covers/cover@2x.jpg?1742244375",
+   "scoreRank": "A",
+   "beatmapsetId": 2340739,
+   "beatmapId": 5029246
+  },
+  {
+   "date": "2025-11-04",
+   "map": "Vickeblanka — Black Rover (TV Size)",
+   "difficulty": "Shunao's Hard",
+   "stars": 3.78,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 93.56,
+   "pp": 107.61,
+   "maxCombo": 170,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/781509/covers/cover@2x.jpg?1650664944",
+   "scoreRank": "A",
+   "beatmapsetId": 781509,
+   "beatmapId": 1645700
+  },
+  {
+   "date": "2025-11-26",
+   "map": "RADWIMPS — Yume Tourou",
+   "difficulty": "Hard",
+   "stars": 3.47,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 96.79,
+   "pp": 107.34,
+   "maxCombo": 413,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/977916/covers/cover@2x.jpg?1650680860",
+   "scoreRank": "A",
+   "beatmapsetId": 977916,
+   "beatmapId": 2046679
+  },
+  {
+   "date": "2026-01-30",
+   "map": "Alexandra Stan feat. Connect-R — Vanilla Chocolat (Sped Up Ver.)",
+   "difficulty": "Kowari's Hard",
+   "stars": 3.05,
+   "mods": [
+    "DT",
+    "HD"
+   ],
+   "accuracy": 96.83,
+   "pp": 107.18,
+   "maxCombo": 311,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/975620/covers/cover@2x.jpg?1650680911",
+   "scoreRank": "SH",
+   "beatmapsetId": 975620,
+   "beatmapId": 2055858
+  },
+  {
+   "date": "2025-12-06",
+   "map": "9mm Parabellum Bullet — Inferno",
+   "difficulty": "Traumatized Hard",
+   "stars": 3.49,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 95.19,
+   "pp": 106.27,
+   "maxCombo": 434,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/482090/covers/cover@2x.jpg?1645783744",
+   "scoreRank": "A",
+   "beatmapsetId": 482090,
+   "beatmapId": 1034889
+  },
+  {
+   "date": "2025-10-19",
+   "map": "LiSA — Shirushi -TV ver.-",
+   "difficulty": "Insane",
+   "stars": 3.46,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 95.75,
+   "pp": 106,
+   "maxCombo": 239,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/230901/covers/cover@2x.jpg?1650625743",
+   "scoreRank": "A",
+   "beatmapsetId": 230901,
+   "beatmapId": 545389
+  },
+  {
+   "date": "2025-11-02",
+   "map": "nao — Anthem Short Version",
+   "difficulty": "Summer",
+   "stars": 3.68,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 92.48,
+   "pp": 105.77,
+   "maxCombo": 269,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/390071/covers/cover@2x.jpg?1650635505",
+   "scoreRank": "A",
+   "beatmapsetId": 390071,
+   "beatmapId": 850263
+  },
+  {
+   "date": "2025-11-23",
+   "map": "Uema Emi — Slow Starter (Game Ver.)",
+   "difficulty": "Yasai's Insane",
+   "stars": 4.07,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 91.14,
+   "pp": 105.71,
+   "maxCombo": 174,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/733192/covers/cover@2x.jpg?1749257632",
+   "scoreRank": "A",
+   "beatmapsetId": 733192,
+   "beatmapId": 1769785
+  },
+  {
+   "date": "2025-12-08",
+   "map": "Electro.muster feat. Chiyoko — Baby Fantastic! (Game Ver.)",
+   "difficulty": "Harumi's Hard",
+   "stars": 3.2,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 96.68,
+   "pp": 105.61,
+   "maxCombo": 421,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2434288/covers/cover@2x.jpg?1758822317",
+   "scoreRank": "S",
+   "beatmapsetId": 2434288,
+   "beatmapId": 5305485
+  },
+  {
+   "date": "2025-11-16",
+   "map": "Simple Plan — You Suck At Love (Speed Up Ver.)",
+   "difficulty": "Naitsirk's Hard",
+   "stars": 3.62,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 93.67,
+   "pp": 105.36,
+   "maxCombo": 291,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/819112/covers/cover@2x.jpg?1650668141",
+   "scoreRank": "A",
+   "beatmapsetId": 819112,
+   "beatmapId": 1746175
+  },
+  {
+   "date": "2025-11-02",
+   "map": "Mrs. GREEN APPLE — Inferno (TV Size)",
+   "difficulty": "Insane",
+   "stars": 4.09,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 91.89,
+   "pp": 104.25,
+   "maxCombo": 187,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/999645/covers/cover@2x.jpg?1650682203",
+   "scoreRank": "A",
+   "beatmapsetId": 999645,
+   "beatmapId": 2090846
+  },
+  {
+   "date": "2026-02-08",
+   "map": "ELISA — Dear My Friend -Mada Minu Mirai e- (TV size)",
+   "difficulty": "Insane",
+   "stars": 3.82,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 93.24,
+   "pp": 104.06,
+   "maxCombo": 174,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/402631/covers/cover@2x.jpg?1622098577",
+   "scoreRank": "A",
+   "beatmapsetId": 402631,
+   "beatmapId": 875557
+  },
+  {
+   "date": "2025-11-03",
+   "map": "Porter Robinson — Flicker",
+   "difficulty": "Light Insane",
+   "stars": 3.96,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 94.62,
+   "pp": 103.81,
+   "maxCombo": 220,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/284931/covers/cover@2x.jpg?1716873326",
+   "scoreRank": "A",
+   "beatmapsetId": 284931,
+   "beatmapId": 711004
+  },
+  {
+   "date": "2026-01-30",
+   "map": "Nanamori-chu * Goraku-bu — Yuriyurarararayuruyuri Daijiken (TV Size)",
+   "difficulty": "Lafa's Hard",
+   "stars": 3.64,
+   "mods": [
+    "DT",
+    "HD"
+   ],
+   "accuracy": 93.65,
+   "pp": 103.8,
+   "maxCombo": 199,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/877973/covers/cover@2x.jpg?1650673100",
+   "scoreRank": "A",
+   "beatmapsetId": 877973,
+   "beatmapId": 1836306
+  },
+  {
+   "date": "2026-03-08",
+   "map": "Nanamori-chu * Goraku-bu — My Pace de Ikimashou (TV Size)",
+   "difficulty": "hyper's Hyper",
+   "stars": 4.23,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 90.24,
+   "pp": 103.75,
+   "maxCombo": 142,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/868045/covers/cover@2x.jpg?1650670720",
+   "scoreRank": "A",
+   "beatmapsetId": 868045,
+   "beatmapId": 1814487
+  },
+  {
+   "date": "2026-03-08",
+   "map": "Porcelain Black — Pretty Little Psycho (Nightcore & Cut Ver.)",
+   "difficulty": "Kosi's Another",
+   "stars": 4.52,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 85.58,
+   "pp": 103.18,
+   "maxCombo": 80,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2390209/covers/cover@2x.jpg?1760399535",
+   "scoreRank": "B",
+   "beatmapsetId": 2390209,
+   "beatmapId": 5204788
+  },
+  {
+   "date": "2025-11-23",
+   "map": "dj TAKA — quaver",
+   "difficulty": "Joey's Hyper",
+   "stars": 3.79,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 94.7,
+   "pp": 103.09,
+   "maxCombo": 289,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/423527/covers/cover@2x.jpg?1650640646",
+   "scoreRank": "A",
+   "beatmapsetId": 423527,
+   "beatmapId": 1014244
+  },
+  {
+   "date": "2025-10-12",
+   "map": "TheFatRat — MAYDAY (feat. Laura Brehm)",
+   "difficulty": "Insane",
+   "stars": 3.88,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 89.39,
+   "pp": 102.16,
+   "maxCombo": 199,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/798261/covers/cover@2x.jpg?1650665695",
+   "scoreRank": "B",
+   "beatmapsetId": 798261,
+   "beatmapId": 1677119
+  },
+  {
+   "date": "2026-02-08",
+   "map": "Suzuki Konomi — Ao no Kanata (TV Size)",
+   "difficulty": "Kowari's Hard",
+   "stars": 3.47,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 94.96,
+   "pp": 102.06,
+   "maxCombo": 446,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1003234/covers/cover@2x.jpg?1650682590",
+   "scoreRank": "A",
+   "beatmapsetId": 1003234,
+   "beatmapId": 2099729
+  },
+  {
+   "date": "2025-11-03",
+   "map": "Avril Lavigne — What The Hell (Sped Up & Cut Ver.)",
+   "difficulty": "Mathew's Hard",
+   "stars": 3.59,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 94.18,
+   "pp": 101.84,
+   "maxCombo": 346,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1309426/covers/cover@2x.jpg?1748340290",
+   "scoreRank": "A",
+   "beatmapsetId": 1309426,
+   "beatmapId": 3100510
+  },
+  {
+   "date": "2025-10-12",
+   "map": "issey — MoeChakkaFire",
+   "difficulty": "Asagi's Hard",
+   "stars": 3.44,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 95.18,
+   "pp": 101.7,
+   "maxCombo": 481,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2369791/covers/cover@2x.jpg?1750080136",
+   "scoreRank": "A",
+   "beatmapsetId": 2369791,
+   "beatmapId": 5139878
+  },
+  {
+   "date": "2025-11-20",
+   "map": "Lady Gaga — Bloody Mary (Nightcore & Cut Ver.)",
+   "difficulty": "Gero's Insane",
+   "stars": 4.43,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 88.83,
+   "pp": 100.96,
+   "maxCombo": 104,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1992118/covers/cover@2x.jpg?1722259972",
+   "scoreRank": "B",
+   "beatmapsetId": 1992118,
+   "beatmapId": 4141034
+  },
+  {
+   "date": "2025-10-24",
+   "map": "Will Stetson — POP/STARS",
+   "difficulty": "Nikakis' Hard",
+   "stars": 3.35,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 95.59,
+   "pp": 100.88,
+   "maxCombo": 220,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/917345/covers/cover@2x.jpg?1650674742",
+   "scoreRank": "A",
+   "beatmapsetId": 917345,
+   "beatmapId": 1919494
+  },
+  {
+   "date": "2025-11-09",
+   "map": "Parry Gripp — Guinea Pig Bridge",
+   "difficulty": "Light Insane",
+   "stars": 3.98,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 83.8,
+   "pp": 100.66,
+   "maxCombo": 93,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1004468/covers/cover@2x.jpg?1645781181",
+   "scoreRank": "B",
+   "beatmapsetId": 1004468,
+   "beatmapId": 2102290
+  },
+  {
+   "date": "2025-11-07",
+   "map": "Machico — Happy Magic",
+   "difficulty": "Hard",
+   "stars": 3.34,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 93.64,
+   "pp": 100.52,
+   "maxCombo": 439,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1132748/covers/cover@2x.jpg?1622185002",
+   "scoreRank": "A",
+   "beatmapsetId": 1132748,
+   "beatmapId": 2372627
+  },
+  {
+   "date": "2020-11-14",
+   "map": "dj TAKA — quaver",
+   "difficulty": "Shunao's Hard",
+   "stars": 3.56,
+   "mods": [
+    "NC"
+   ],
+   "accuracy": 95.61,
+   "pp": 100.36,
+   "maxCombo": 281,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/873811/covers/cover@2x.jpg?1650672502",
+   "scoreRank": "A",
+   "beatmapsetId": 873811,
+   "beatmapId": 1827412
+  },
+  {
+   "date": "2025-11-15",
+   "map": "Momohara Natsuki (CV: Murakawa Rie) — Natsuzora Yell (TV Size)",
+   "difficulty": "Kowari's Hard",
+   "stars": 3.35,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 94.28,
+   "pp": 100.34,
+   "maxCombo": 159,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1028594/covers/cover@2x.jpg?1650684669",
+   "scoreRank": "A",
+   "beatmapsetId": 1028594,
+   "beatmapId": 2150734
+  },
+  {
+   "date": "2025-10-18",
+   "map": "DJ Fait — Because Of You (Nightcore & Cut Ver.)",
+   "difficulty": "Hard",
+   "stars": 3.59,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 93.67,
+   "pp": 99.85,
+   "maxCombo": 336,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2368765/covers/cover@2x.jpg?1748189554",
+   "scoreRank": "A",
+   "beatmapsetId": 2368765,
+   "beatmapId": 5110442
+  },
+  {
+   "date": "2025-10-25",
+   "map": "Ni-Sokkususu — Blade Dance",
+   "difficulty": "Hard",
+   "stars": 3.37,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 96.26,
+   "pp": 99.75,
+   "maxCombo": 266,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/200501/covers/cover@2x.jpg?1622076729",
+   "scoreRank": "A",
+   "beatmapsetId": 200501,
+   "beatmapId": 475684
+  },
+  {
+   "date": "2026-01-30",
+   "map": "Getter Jaani — Rockefeller Street (Nightcore Mix)",
+   "difficulty": "NiNo's Insane",
+   "stars": 4.43,
+   "mods": [],
+   "accuracy": 98.11,
+   "pp": 99.7,
+   "maxCombo": 319,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/942866/covers/cover@2x.jpg?1650678288",
+   "scoreRank": "A",
+   "beatmapsetId": 942866,
+   "beatmapId": 1974024
+  },
+  {
+   "date": "2025-10-29",
+   "map": "Nanamori-chu * Goraku-bu — My Pace de Ikimashou (TV Size)",
+   "difficulty": "Lafa's Hard",
+   "stars": 3.7,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 92.12,
+   "pp": 99.57,
+   "maxCombo": 239,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/868045/covers/cover@2x.jpg?1650670720",
+   "scoreRank": "A",
+   "beatmapsetId": 868045,
+   "beatmapId": 1814488
+  },
+  {
+   "date": "2025-10-18",
+   "map": "CHiCO with HoneyWorks — Watashi, Idol Sengen",
+   "difficulty": "Shunao's Hard",
+   "stars": 3.67,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 93.46,
+   "pp": 99.41,
+   "maxCombo": 314,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/831747/covers/cover@2x.jpg?1650668358",
+   "scoreRank": "A",
+   "beatmapsetId": 831747,
+   "beatmapId": 1743920
+  },
+  {
+   "date": "2025-11-02",
+   "map": "Digital Sexy — Til Death (Nightcore Mix)",
+   "difficulty": "Kowari's Hard",
+   "stars": 3.18,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 96.43,
+   "pp": 99.16,
+   "maxCombo": 244,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1002716/covers/cover@2x.jpg?1650682754",
+   "scoreRank": "A",
+   "beatmapsetId": 1002716,
+   "beatmapId": 2099565
+  },
+  {
+   "date": "2025-10-12",
+   "map": "Elmo and Cookie Monster — Cookie-Butter-Choco-Cookie",
+   "difficulty": "Hard",
+   "stars": 3.48,
+   "mods": [
+    "DT"
+   ],
+   "accuracy": 93.62,
+   "pp": 99.16,
+   "maxCombo": 131,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/542081/covers/cover@2x.jpg?1650647147",
+   "scoreRank": "A",
+   "beatmapsetId": 542081,
+   "beatmapId": 1153237
+  }
+ ],
+ "playsSynced": true,
+ "rankHistory": [
+  {
+   "date": "2026-09-27",
+   "rank": 275859
+  },
+  {
+   "date": "2026-09-28",
+   "rank": 276074
+  },
+  {
+   "date": "2026-09-29",
+   "rank": 276320
+  },
+  {
+   "date": "2026-09-30",
+   "rank": 276540
+  },
+  {
+   "date": "2026-10-01",
+   "rank": 276775
+  },
+  {
+   "date": "2026-10-02",
+   "rank": 277014
+  },
+  {
+   "date": "2026-10-03",
+   "rank": 277249
+  },
+  {
+   "date": "2026-10-04",
+   "rank": 277479
+  },
+  {
+   "date": "2026-10-05",
+   "rank": 277708
+  },
+  {
+   "date": "2026-10-06",
+   "rank": 277897
+  },
+  {
+   "date": "2026-10-07",
+   "rank": 278132
+  },
+  {
+   "date": "2026-10-08",
+   "rank": 278349
+  },
+  {
+   "date": "2026-10-09",
+   "rank": 278590
+  },
+  {
+   "date": "2026-10-10",
+   "rank": 278819
+  },
+  {
+   "date": "2026-10-11",
+   "rank": 279038
+  },
+  {
+   "date": "2026-10-12",
+   "rank": 279201
+  },
+  {
+   "date": "2026-10-13",
+   "rank": 279378
+  },
+  {
+   "date": "2026-10-14",
+   "rank": 279574
+  },
+  {
+   "date": "2026-10-15",
+   "rank": 279775
+  },
+  {
+   "date": "2026-10-16",
+   "rank": 279948
+  },
+  {
+   "date": "2026-10-17",
+   "rank": 280173
+  },
+  {
+   "date": "2026-10-18",
+   "rank": 280362
+  },
+  {
+   "date": "2026-10-19",
+   "rank": 280554
+  },
+  {
+   "date": "2026-10-20",
+   "rank": 280737
+  },
+  {
+   "date": "2026-10-21",
+   "rank": 280905
+  },
+  {
+   "date": "2026-10-22",
+   "rank": 281068
+  },
+  {
+   "date": "2026-10-23",
+   "rank": 281267
+  },
+  {
+   "date": "2026-10-24",
+   "rank": 281447
+  },
+  {
+   "date": "2026-10-25",
+   "rank": 281650
+  },
+  {
+   "date": "2026-10-26",
+   "rank": 281832
+  },
+  {
+   "date": "2026-10-27",
+   "rank": 281987
+  },
+  {
+   "date": "2026-10-28",
+   "rank": 282164
+  },
+  {
+   "date": "2026-10-29",
+   "rank": 282354
+  },
+  {
+   "date": "2026-10-30",
+   "rank": 282547
+  },
+  {
+   "date": "2026-10-31",
+   "rank": 282745
+  },
+  {
+   "date": "2026-11-01",
+   "rank": 282954
+  },
+  {
+   "date": "2026-11-02",
+   "rank": 283099
+  },
+  {
+   "date": "2026-11-03",
+   "rank": 283262
+  },
+  {
+   "date": "2026-11-04",
+   "rank": 283427
+  },
+  {
+   "date": "2026-11-05",
+   "rank": 283587
+  },
+  {
+   "date": "2026-11-06",
+   "rank": 283784
+  },
+  {
+   "date": "2026-11-07",
+   "rank": 283986
+  },
+  {
+   "date": "2026-11-08",
+   "rank": 284142
+  },
+  {
+   "date": "2026-11-09",
+   "rank": 284329
+  },
+  {
+   "date": "2026-11-10",
+   "rank": 284484
+  },
+  {
+   "date": "2026-11-11",
+   "rank": 284646
+  },
+  {
+   "date": "2026-11-12",
+   "rank": 284818
+  },
+  {
+   "date": "2026-11-13",
+   "rank": 284992
+  },
+  {
+   "date": "2026-11-14",
+   "rank": 285155
+  },
+  {
+   "date": "2026-11-15",
+   "rank": 285296
+  },
+  {
+   "date": "2026-11-16",
+   "rank": 285458
+  },
+  {
+   "date": "2026-11-17",
+   "rank": 285604
+  },
+  {
+   "date": "2026-11-18",
+   "rank": 285789
+  },
+  {
+   "date": "2026-11-19",
+   "rank": 285991
+  },
+  {
+   "date": "2026-11-20",
+   "rank": 286169
+  },
+  {
+   "date": "2026-11-21",
+   "rank": 286352
+  },
+  {
+   "date": "2026-11-22",
+   "rank": 286525
+  },
+  {
+   "date": "2026-11-23",
+   "rank": 286687
+  },
+  {
+   "date": "2026-11-24",
+   "rank": 286868
+  },
+  {
+   "date": "2026-11-25",
+   "rank": 287050
+  },
+  {
+   "date": "2026-11-26",
+   "rank": 287232
+  },
+  {
+   "date": "2026-11-27",
+   "rank": 287445
+  },
+  {
+   "date": "2026-11-28",
+   "rank": 287631
+  },
+  {
+   "date": "2026-11-29",
+   "rank": 287831
+  },
+  {
+   "date": "2026-11-30",
+   "rank": 287962
+  },
+  {
+   "date": "2026-12-01",
+   "rank": 288137
+  },
+  {
+   "date": "2026-12-02",
+   "rank": 288298
+  },
+  {
+   "date": "2026-12-03",
+   "rank": 288470
+  },
+  {
+   "date": "2026-12-04",
+   "rank": 288661
+  },
+  {
+   "date": "2026-12-05",
+   "rank": 288825
+  },
+  {
+   "date": "2026-12-06",
+   "rank": 289019
+  },
+  {
+   "date": "2026-12-07",
+   "rank": 289181
+  },
+  {
+   "date": "2026-12-08",
+   "rank": 289338
+  },
+  {
+   "date": "2026-12-09",
+   "rank": 289518
+  },
+  {
+   "date": "2026-12-10",
+   "rank": 289702
+  },
+  {
+   "date": "2026-12-11",
+   "rank": 289878
+  },
+  {
+   "date": "2026-12-12",
+   "rank": 290047
+  },
+  {
+   "date": "2026-12-13",
+   "rank": 290198
+  },
+  {
+   "date": "2026-12-14",
+   "rank": 290373
+  },
+  {
+   "date": "2026-12-15",
+   "rank": 290514
+  },
+  {
+   "date": "2026-12-16",
+   "rank": 290672
+  },
+  {
+   "date": "2026-12-17",
+   "rank": 290813
+  },
+  {
+   "date": "2026-12-18",
+   "rank": 290993
+  },
+  {
+   "date": "2026-12-19",
+   "rank": 291164
+  },
+  {
+   "date": "2026-12-20",
+   "rank": 291341
+  },
+  {
+   "date": "2026-12-21",
+   "rank": 291519
+  },
+  {
+   "date": "2026-12-22",
+   "rank": 291705
+  },
+  {
+   "date": "2026-12-23",
+   "rank": 291883
+  },
+  {
+   "date": "2026-12-24",
+   "rank": 292021
+  },
+  {
+   "date": "2026-12-25",
+   "rank": 292021
+  }
+ ],
+ "peak": {
+  "rank": 262109,
+  "date": "2026-07-31"
+ }
+}
