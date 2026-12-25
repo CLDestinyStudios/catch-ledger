@@ -1,0 +1,28 @@
+{
+ "title": "5 digits in every mode",
+ "target": 99999,
+ "set": "2026-12-25",
+ "completed": null,
+ "modes": {
+  "fruits": {
+   "startRank": 9883,
+   "startPp": 2019.46,
+   "reached": "2026-12-25"
+  },
+  "osu": {
+   "startRank": 292021,
+   "startPp": 3149,
+   "reached": null
+  },
+  "taiko": {
+   "startRank": 84889,
+   "startPp": 165,
+   "reached": "2026-12-25"
+  },
+  "mania": {
+   "startRank": 573011,
+   "startPp": 126,
+   "reached": null
+  }
+ }
+}

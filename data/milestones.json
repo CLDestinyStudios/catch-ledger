@@ -247,7 +247,7 @@
    "date": "2026-12-09",
    "slot": "night",
    "order": 12,
-   "title": "Quest complete: First 100pp play",
+   "title": "Mission complete: First 100pp play",
    "details": "Current top play: 114.71pp on ShortStumpyEngine — Thick of HiT (S8-10 Opening Mashup) [zonda's rain].",
    "photo": null,
    "major": true
@@ -256,7 +256,7 @@
    "date": "2026-12-09",
    "slot": "night",
    "order": 13,
-   "title": "Quest complete: First 3★ FC",
+   "title": "Mission complete: First 3★ FC",
    "details": "Highest-star FC in the top plays: 3.44★ S on ShortStumpyEngine — Thick of HiT (S8-10 Opening Mashup) [zonda's rain].",
    "photo": null,
    "major": true
@@ -394,8 +394,8 @@
    "date": "2026-12-18",
    "slot": "morning",
    "order": 9,
-   "title": "Quest complete: Top 10,000 global",
-   "details": "Morning API sync. Reached global rank 9,965. Started the hunt at 14,886.",
+   "title": "Mission complete: Top 10,000 global",
+   "details": "Morning API sync. Reached global rank 9,965. Started the climb at 14,886.",
    "photo": null,
    "major": true
   },
@@ -414,6 +414,36 @@
    "title": "SS on Memme — Plasma Gun [Hyper]",
    "details": "3.00★, SS rank, 100.00% accuracy, 305x combo (full combo), 92.09pp.",
    "photo": null
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "morning",
+   "order": 1,
+   "mode": "osu",
+   "title": "The climb starts",
+   "details": "Starting line for 5 digits in every mode. Standard at global rank 292,021, US rank 54,799, 3,149pp.",
+   "photo": null,
+   "major": true
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "morning",
+   "order": 2,
+   "mode": "taiko",
+   "title": "The climb starts",
+   "details": "Starting line for 5 digits in every mode. Taiko at global rank 84,889, US rank 11,906, 165pp.",
+   "photo": null,
+   "major": true
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "morning",
+   "order": 3,
+   "mode": "mania",
+   "title": "The climb starts",
+   "details": "Starting line for 5 digits in every mode. Mania at global rank 573,011, US rank 90,322, 126pp.",
+   "photo": null,
+   "major": true
   }
  ],
  "open": [
