@@ -115,7 +115,8 @@ main > section > h3 { margin-bottom: 1.1rem; }
 .sheet { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.1rem 1.6rem; margin-top: 1.8rem; }
 .sheet dt { color: var(--soft); font-size: .92rem; }
 .sheet dd { font-weight: 700; font-size: 1.22rem; font-variant-numeric: tabular-nums; }
-.sheet dd span { display: inline-block; font-size: .88rem; font-weight: 600; margin-left: .25rem; white-space: nowrap; }
+.sheet dd { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .5rem; }
+.sheet dd span { font-size: .88rem; font-weight: 600; white-space: nowrap; }
 .up { color: var(--hot); } .down, .dim { color: var(--soft); }
 .stand > .fine { margin-top: .6rem; }
 
@@ -188,6 +189,7 @@ main > section > h3 { margin-bottom: 1.1rem; }
 .plays li > div { padding: .9rem 1.1rem 1.2rem; }
 .cover { width: 100%; aspect-ratio: 16 / 7; object-fit: cover; background: var(--line); }
 .plays h4 { font-size: 1.5rem; overflow-wrap: anywhere; }
+.by i { font-style: normal; font-weight: 600; }
 .by { color: var(--soft); font-size: .95rem; margin: .15rem 0 .5rem; overflow-wrap: anywhere; }
 .tags { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .6rem; font-weight: 600; }
 .mod { background: var(--hot); color: var(--hot-ink); padding: 0 .5rem; font-size: .88rem; font-weight: 700; }
@@ -228,7 +230,8 @@ footer { text-align: center; padding: 1.5rem 16px 2.5rem; color: var(--on-soft);
   .top { align-items: flex-start; } .top > div { flex-direction: column; align-items: flex-end; gap: .35rem; }
   .four { --sl: 26px; grid-template-columns: 1fr; height: auto; }
   .panel, .panel:first-child, .panel:last-child { height: 128px; margin: 0 0 calc(var(--sl) * -1 + 5px); clip-path: polygon(0 var(--sl), 100% 0, 100% calc(100% - var(--sl)), 0 100%); }
-  .panel:first-child { clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--sl)), 0 100%); height: 112px; }
+  .panel:first-child { clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--sl)), 0 100%); height: 124px; }
+  .panel:first-child .panel-in { padding-bottom: 26px; padding-top: 4px; }
   .panel:last-child { clip-path: polygon(0 var(--sl), 100% 0, 100% 100%, 0 100%); margin: 0; }
   .art { height: 420px; top: -150px; }
   .panel-in, .panel:not(:first-child) .panel-in, .panel:last-child .panel-in { inset: 0; grid-template-columns: minmax(0, 1fr) auto; align-content: center; gap: .15rem .8rem; padding: 10px 16px 4px 20px; }
@@ -239,7 +242,7 @@ footer { text-align: center; padding: 1.5rem 16px 2.5rem; color: var(--on-soft);
   .stand-top { grid-template-columns: 1fr; }
   .miso.big { flex-direction: row; } .miso.big button { width: 132px; order: 2; }
   .miso.big .says { flex: 1; font-size: 1rem; padding: .8rem 1.4rem .9rem .9rem; clip-path: polygon(0 0, calc(100% - 12px) 0, calc(100% - 12px) 38%, 100% 50%, calc(100% - 12px) 62%, calc(100% - 12px) 100%, 0 100%); }
-  .sheet { grid-template-columns: 1fr 1fr; gap: .9rem 1rem; } .sheet dd { font-size: 1.1rem; } .sheet dd span { display: block; margin: 0; }
+  .sheet { grid-template-columns: 1fr 1fr; gap: .9rem 1rem; } .sheet dd { font-size: 1.1rem; } 
   .climb b { font-size: .8rem; padding-right: .1rem; } .climb li:not(:last-child, .now) b { visibility: var(--show, visible); }
   .head { flex-direction: column; align-items: stretch; } .miso { max-width: none; } .head .miso { justify-content: flex-end; }
   .two { grid-template-columns: 1fr; }

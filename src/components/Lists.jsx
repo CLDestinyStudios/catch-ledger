@@ -59,7 +59,7 @@ export function Plays({ m, j }) {
                 <Cover p={p} />
                 <div>
                   <h4>{title}</h4>
-                  <p className="by">{artist} [{p.difficulty}]</p>
+                  <p className="by">{artist}, <i>{p.difficulty}</i></p>
                   <p className="tags"><b>{p.stars?.toFixed(2)}★</b>{band && <span>{band.name}</span>}{p.mods?.map((x) => <span key={x} className="mod">{x}</span>)}</p>
                   <p className="pp">{fmtPp(p.pp)}<small>pp</small></p>
                   <p className="fine">{GRADE[p.scoreRank] ?? p.scoreRank} rank, {fmtAcc(p.accuracy)}, {fmtInt(p.maxCombo)}x, {fmtDate(p.date)}</p>
