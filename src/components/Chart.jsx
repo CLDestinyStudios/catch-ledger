@@ -3,6 +3,15 @@ import { useEffect, useRef, useState } from 'react';
 const DAY = 864e5;
 const tick = (t) => new Date(t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
 
+// Round numbers inside [lo, hi].
+export function niceTicks(lo, hi, want = 3) {
+  const raw = (hi - lo) / want, mag = 10 ** Math.floor(Math.log10(raw));
+  const step = [1, 2, 2.5, 5, 10].map((k) => k * mag).find((s) => s >= raw * 0.999);
+  const out = [];
+  for (let v = Math.ceil(lo / step) * step; v <= hi + step * 1e-6; v += step) out.push(Math.round(v * 1e6) / 1e6);
+  return out;
+}
+
 export function useWidth(fallback = 600) {
   const ref = useRef(null);
   const [w, setW] = useState(fallback);
@@ -32,7 +41,7 @@ export default function Chart({ title, points, format, tickFormat = format, inve
   const t0 = points[0].t, t1 = Math.max(last.t, t0 + DAY);
   const X = (t) => L + ((t - t0) / (t1 - t0)) * (W - L - R);
   const Y = (v) => { const k = (v - lo) / (hi - lo); return invert ? T + k * (H - T - B) : H - B - k * (H - T - B); };
-  const ticks = [0.12, 0.5, 0.88].map((k) => lo + (hi - lo) * k);
+  const ticks = niceTicks(lo, hi, tall ? 4 : 3);
   const n = Math.max(2, Math.min(5, Math.floor(W / 130)));
   const xt = Array.from({ length: n }, (_, i) => t0 + ((t1 - t0) * i) / (n - 1));
   const path = points.map((p, i) => `${i ? 'L' : 'M'}${X(p.t).toFixed(1)} ${Y(p.v).toFixed(1)}`).join('');

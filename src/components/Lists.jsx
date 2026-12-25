@@ -45,7 +45,7 @@ function Cover({ p }) {
 const GRADE = { X: 'SS', XH: 'SS', SH: 'S' };
 
 export function Plays({ m, j }) {
-  const [shown, setShown] = useState(12);
+  const [shown, setShown] = useState(11);
   return (
     <section id="plays" aria-labelledby="plays-t">
       <div className="head"><div><h3 id="plays-t">Best plays</h3><p>Ranked by pp, straight from osu!.</p></div><Miso page="plays" m={m} j={j} /></div>

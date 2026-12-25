@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { fmtAcc, fmtPp, songOf } from '../lib/journal.js';
 import { isS, isSS } from '../lib/modes.js';
-import { useWidth } from './Chart.jsx';
+import { niceTicks, useWidth } from './Chart.jsx';
 import Miso from './Miso.jsx';
 
 const grade = (p) => (isSS(p) ? 'SS' : p.scoreRank.replace('H', ''));
@@ -21,7 +21,7 @@ function Spread({ plays }) {
   const r = (p) => 4 + 8 * Math.sqrt(Math.max(0, p.pp ?? 0) / big);
   const step = x1 - x0 > 4 ? 1 : 0.5;
   const xt = []; for (let s = x0; s <= x1 + 1e-9; s += step) xt.push(s);
-  const yt = [0, 1, 2, 3].map((k) => 100 - ((100 - y0) * k) / 3);
+  const yt = niceTicks(y0, 100, 4);
   const at = hover ?? [...pts].sort((a, b) => (b.pp ?? 0) - (a.pp ?? 0))[0];
   return (
     <figure className="chart">
@@ -31,7 +31,7 @@ function Spread({ plays }) {
       </figcaption>
       <div className="plot" ref={box} onPointerLeave={() => setHover(null)}>
         <svg width={W} height={H} role="img" aria-label="Best plays by star rating and accuracy">
-          {yt.map((a) => <g key={a}><line x1={L} x2={W - R} y1={Y(a)} y2={Y(a)} className="grid" /><text x={L - 8} y={Y(a) + 4} textAnchor="end">{Math.round(a)}%</text></g>)}
+          {yt.map((a) => <g key={a}><line x1={L} x2={W - R} y1={Y(a)} y2={Y(a)} className="grid" /><text x={L - 8} y={Y(a) + 4} textAnchor="end">{a}%</text></g>)}
           {xt.map((s) => <text key={s} x={X(s)} y={H - 8} textAnchor="middle">{s}★</text>)}
           {[...pts].sort((a, b) => (b.pp ?? 0) - (a.pp ?? 0)).map((p, i) => (
             <circle key={i} cx={X(p.stars)} cy={Y(p.accuracy)} r={r(p)} className={`${tone(p)}${at === p ? ' on' : ''}`} onPointerEnter={() => setHover(p)} onClick={() => setHover(p)} />

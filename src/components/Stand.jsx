@@ -79,12 +79,14 @@ export default function Stand({ m, j }) {
   );
 }
 
+const brief = (pts) => pts.map((p) => ({ ...p, label: p.label.replace(/, \d{4}/, '').replace(/^(\w{3})\w*/, '$1') }));
+
 export function Lines({ m }) {
   const { rank, pp, accuracy, playCount } = m.lines;
   const small = [
-    <Chart key="pp" title="Performance" points={pp} format={(v) => `${fmtPp(Math.round(v * 100) / 100)}pp`} tickFormat={fmtInt} />,
-    <Chart key="acc" title="Accuracy" points={accuracy} format={fmtAcc} tickFormat={(v) => `${v.toFixed(1)}%`} />,
-    <Chart key="plays" title="Plays" points={playCount} format={fmtInt} />,
+    <Chart key="pp" title="Performance" points={brief(pp)} format={(v) => `${fmtPp(Math.round(v * 100) / 100)}pp`} tickFormat={fmtInt} />,
+    <Chart key="acc" title="Accuracy" points={brief(accuracy)} format={fmtAcc} tickFormat={(v) => `${v.toFixed(1)}%`} />,
+    <Chart key="plays" title="Plays" points={brief(playCount)} format={fmtInt} />,
   ];
   const ready = pp.length >= 4;
   const jump = m.jump && m.jump.gain >= 100 ? `Biggest single day: ${fmtInt(m.jump.gain)} places gained on ${fmtShort(m.jump.date)}.` : null;
