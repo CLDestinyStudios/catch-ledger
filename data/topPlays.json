@@ -33,6 +33,22 @@
    "beatmapId": 4490210
   },
   {
+   "date": "2026-12-24",
+   "map": "Memme — Plasma Gun",
+   "difficulty": "Hyper",
+   "stars": 3,
+   "mods": [],
+   "accuracy": 100,
+   "pp": 92.09,
+   "maxCombo": 305,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1141444/covers/cover@2x.jpg?1622185811",
+   "scoreRank": "X",
+   "beatmapsetId": 1141444,
+   "beatmapId": 2384118
+  },
+  {
    "date": "2026-12-18",
    "map": "Jeff Williams feat. Casey Lee Williams — This Will Be the Day (TV Size)",
    "difficulty": "Platter",
@@ -575,6 +591,22 @@
    "scoreRank": "S",
    "beatmapsetId": 2276504,
    "beatmapId": 4861959
+  },
+  {
+   "date": "2026-12-24",
+   "map": "fiend — 2DF2",
+   "difficulty": "Rain",
+   "stars": 3.22,
+   "mods": [],
+   "accuracy": 99.11,
+   "pp": 70.57,
+   "maxCombo": 98,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2120798/covers/cover@2x.jpg?1705662489",
+   "scoreRank": "S",
+   "beatmapsetId": 2120798,
+   "beatmapId": 4456164
   },
   {
    "date": "2026-11-13",
@@ -1567,38 +1599,6 @@
    "scoreRank": "S",
    "beatmapsetId": 192208,
    "beatmapId": 457372
-  },
-  {
-   "date": "2026-11-27",
-   "map": "joyful — chess (slowed down & cut ver.)",
-   "difficulty": "platter",
-   "stars": 2.67,
-   "mods": [],
-   "accuracy": 98.02,
-   "pp": 51.4,
-   "maxCombo": 121,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/2363570/covers/cover@2x.jpg?1747834522",
-   "scoreRank": "S",
-   "beatmapsetId": 2363570,
-   "beatmapId": 5095601
-  },
-  {
-   "date": "2026-12-11",
-   "map": "Parry Gripp — There's A Cat Licking Your Birthday Cake",
-   "difficulty": "Platter",
-   "stars": 2.77,
-   "mods": [],
-   "accuracy": 98.34,
-   "pp": 51.29,
-   "maxCombo": 101,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/1964641/covers/cover@2x.jpg?1680842110",
-   "scoreRank": "S",
-   "beatmapsetId": 1964641,
-   "beatmapId": 4073714
   }
  ]
 }

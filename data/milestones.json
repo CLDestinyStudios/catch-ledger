@@ -406,6 +406,14 @@
    "title": "Level 76 reached",
    "details": "Morning API sync. Level 76, 2% toward the next level. Global rank 9,955, US rank 1,185, 2,003.29 pp.",
    "photo": null
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "night",
+   "order": 1,
+   "title": "SS on Memme — Plasma Gun [Hyper]",
+   "details": "3.00★, SS rank, 100.00% accuracy, 305x combo (full combo), 92.09pp.",
+   "photo": null
   }
  ],
  "open": [
