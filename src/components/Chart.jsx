@@ -1,81 +1,63 @@
 import { useEffect, useRef, useState } from 'react';
-import { chartLabel, entryLabel } from '../lib/journal.js';
 
-// Hand-rolled SVG line chart. Gaps in the data break the line on purpose:
-// a gap means "not written down", not zero.
-export default function Chart({ title, snapshots, field, format, tickFormat, invert = false, note }) {
-  const pts = snapshots.map((s, i) => ({ i, s, v: typeof s[field] === 'number' ? s[field] : null }));
-  const vals = pts.filter((p) => p.v != null).map((p) => p.v);
-  const latest = [...pts].reverse().find((p) => p.v != null);
-  const [hover, setHover] = useState(null);
-  const box = useRef(null);
-  const [W, setW] = useState(600);
+const DAY = 864e5;
+const tick = (t) => new Date(t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+
+export function useWidth(fallback = 600) {
+  const ref = useRef(null);
+  const [w, setW] = useState(fallback);
   useEffect(() => {
-    if (!box.current) return;
-    const ro = new ResizeObserver(([e]) => setW(Math.max(260, Math.round(e.contentRect.width))));
-    ro.observe(box.current);
+    if (!ref.current) return;
+    const ro = new ResizeObserver(([e]) => setW(Math.max(240, Math.round(e.contentRect.width))));
+    ro.observe(ref.current);
     return () => ro.disconnect();
   }, []);
+  return [ref, w];
+}
 
-  const H = 260, L = 64, R = 14, T = 14, B = 34;
-  const n = Math.max(pts.length - 1, 1);
+// Hand-rolled line chart on a real time axis.
+export default function Chart({ title, points, format, tickFormat = format, invert = false, goal, note, tall = false }) {
+  const [box, W] = useWidth();
+  const [hover, setHover] = useState(null);
+  const H = tall ? 320 : 210, L = 62, R = 18, T = 18, B = 30;
+  const last = points.at(-1);
+  if (points.length < 2) return null;
+
+  const vals = points.map((p) => p.v);
   let lo = Math.min(...vals), hi = Math.max(...vals);
+  const showGoal = goal != null && goal > lo * 0.6 && goal < hi * 1.6;
+  if (showGoal) { lo = Math.min(lo, goal); hi = Math.max(hi, goal); }
   if (lo === hi) { lo -= 1; hi += 1; }
-  const pad = (hi - lo) * 0.08; lo -= pad; hi += pad;
-  const X = (i) => L + (i / n) * (W - L - R);
-  const Y = (v) => { const t = (v - lo) / (hi - lo); return invert ? T + t * (H - T - B) : H - B - t * (H - T - B); };
+  const pad = (hi - lo) * 0.1; lo -= pad; hi += pad;
+  const t0 = points[0].t, t1 = Math.max(last.t, t0 + DAY);
+  const X = (t) => L + ((t - t0) / (t1 - t0)) * (W - L - R);
+  const Y = (v) => { const k = (v - lo) / (hi - lo); return invert ? T + k * (H - T - B) : H - B - k * (H - T - B); };
+  const ticks = [0.12, 0.5, 0.88].map((k) => lo + (hi - lo) * k);
+  const n = Math.max(2, Math.min(5, Math.floor(W / 130)));
+  const xt = Array.from({ length: n }, (_, i) => t0 + ((t1 - t0) * i) / (n - 1));
+  const path = points.map((p, i) => `${i ? 'L' : 'M'}${X(p.t).toFixed(1)} ${Y(p.v).toFixed(1)}`).join('');
 
-  const segs = []; let cur = [];
-  for (const p of pts) { if (p.v == null) { if (cur.length) segs.push(cur); cur = []; } else cur.push(p); }
-  if (cur.length) segs.push(cur);
-  const ticks = [0, 1, 2, 3].map((k) => lo + ((hi - lo) * k) / 3);
-  const every = Math.ceil(pts.length / Math.max(3, Math.floor(W / 90)));
-
-  const onMove = (ev) => {
+  const move = (ev) => {
     const r = box.current.getBoundingClientRect();
-    const sx = ((ev.clientX - r.left) / r.width) * W;
-    const i = Math.round(((sx - L) / (W - L - R)) * n);
-    const p = pts[Math.max(0, Math.min(pts.length - 1, i))];
-    setHover(p && p.v != null ? p : null);
+    const x = ev.clientX - r.left;
+    setHover(points.reduce((a, p) => (Math.abs(X(p.t) - x) < Math.abs(X(a.t) - x) ? p : a), points[0]));
   };
+  const at = hover ?? last;
 
   return (
-    <article className="chart-card">
-      <div className="chart-top"><h3>{title}</h3><p className="chart-now">Latest {latest ? format(latest.v) : '–'}</p></div>
-      {vals.length < 2 ? <p className="chart-empty">Not enough saved lines to draw this yet.</p> : (
-        <div className="chart-frame" ref={box} onPointerMove={onMove} onPointerLeave={() => setHover(null)}>
-          <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`${title} by snapshot`}>
-            {ticks.map((t) => (
-              <g key={t}>
-                <line x1={L} x2={W - R} y1={Y(t)} y2={Y(t)} stroke="#5a32142e" strokeDasharray="3 4" />
-                <text x={L - 8} y={Y(t) + 4} textAnchor="end" fontSize="12" fill="#5a4332">{(tickFormat ?? format)(t)}</text>
-              </g>
-            ))}
-            {pts.map((p) => (p.i % every === 0 || p.i === pts.length - 1) && (
-              <text key={p.i} x={X(p.i)} y={H - 10} textAnchor="middle" fontSize="11" fill="#5a4332">{chartLabel(p.s)}</text>
-            ))}
-            {segs.map((sg, k) => (
-              <polyline key={k} fill="none" stroke="#ff66aa" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round"
-                points={sg.map((p) => `${X(p.i)},${Y(p.v)}`).join(' ')} vectorEffect="non-scaling-stroke" />
-            ))}
-            {pts.filter((p) => p.v != null).map((p) => (
-              <circle key={p.i} cx={X(p.i)} cy={Y(p.v)} r={hover?.i === p.i ? 6 : 4} fill="#fff8ea" stroke="#9d245c" strokeWidth="2" vectorEffect="non-scaling-stroke" />
-            ))}
-          </svg>
-          {hover && (
-            <div className="tooltip" style={{ left: `${Math.min(Math.max(X(hover.i), 70), W - 70)}px`, top: `${Y(hover.v)}px` }}>
-              <p>{entryLabel(hover.s)}</p><strong>{format(hover.v)}</strong>
-            </div>
-          )}
-        </div>
-      )}
-      {note && <p className="chart-note">{note}</p>}
-      <details className="chart-table">
-        <summary>Every saved line</summary>
-        <table><thead><tr><th>Date</th><th>{title}</th></tr></thead>
-          <tbody>{pts.map((p) => <tr key={p.i}><td>{entryLabel(p.s)}</td><td>{p.v == null ? 'Not recorded' : format(p.v)}</td></tr>)}</tbody>
-        </table>
-      </details>
-    </article>
+    <figure className="chart">
+      <figcaption><h4>{title}</h4><p><strong>{format(at.v)}</strong> <span>{at.label}</span></p></figcaption>
+      <div className="plot" ref={box} onPointerMove={move} onPointerDown={move} onPointerLeave={() => setHover(null)}>
+        <svg width={W} height={H} role="img" aria-label={`${title}, from ${format(points[0].v)} to ${format(last.v)}`}>
+          {ticks.map((v) => <g key={v}><line x1={L} x2={W - R} y1={Y(v)} y2={Y(v)} className="grid" /><text x={L - 8} y={Y(v) + 4} textAnchor="end">{tickFormat(v)}</text></g>)}
+          {xt.map((t, i) => <text key={t} x={X(t)} y={H - 8} textAnchor={i === 0 ? 'start' : i === n - 1 ? 'end' : 'middle'}>{tick(t)}</text>)}
+          {showGoal && <g className="goal"><line x1={L} x2={W - R} y1={Y(goal)} y2={Y(goal)} /><text x={W - R} y={Y(goal) - 7} textAnchor="end">5-digit line</text></g>}
+          <path d={path} className="trace" />
+          {hover && <line x1={X(at.t)} x2={X(at.t)} y1={T} y2={H - B} className="grid" />}
+          <rect x={X(at.t) - 6} y={Y(at.v) - 6} width="12" height="12" transform={`rotate(45 ${X(at.t)} ${Y(at.v)})`} className="mark" />
+        </svg>
+      </div>
+      {note && <p className="fine">{note}</p>}
+    </figure>
   );
 }

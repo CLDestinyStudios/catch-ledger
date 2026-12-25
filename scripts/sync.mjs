@@ -20,6 +20,8 @@ const file = (n) => join(ROOT, 'data', n);
 const load = (n) => JSON.parse(readFileSync(file(n), 'utf8'));
 const save = (n, v) => writeFileSync(file(n), JSON.stringify(v, null, 1) + '\n');
 
+const listOf = (r) => (Array.isArray(r) ? r : r?.scores ?? []);
+
 const TZ = 'America/Los_Angeles';
 const API = 'https://osu.ppy.sh/api/v2';
 
@@ -37,8 +39,11 @@ async function token() {
   return (await res.json()).access_token;
 }
 
-async function api(path, tok) {
-  const res = await fetch(API + path, { headers: { Authorization: `Bearer ${tok}`, Accept: 'application/json', 'x-api-version': '20240529' } });
+async function api(path, tok, body) {
+  const res = await fetch(API + path, {
+    ...(body ? { method: 'POST', body: JSON.stringify(body) } : {}),
+    headers: { Authorization: `Bearer ${tok}`, Accept: 'application/json', 'x-api-version': '20240529', ...(body ? { 'Content-Type': 'application/json' } : {}) },
+  });
   if (!res.ok) throw new Error(`osu! API ${path} failed: HTTP ${res.status}`);
   return res.json();
 }
@@ -56,7 +61,27 @@ async function fetchMode(mode) {
   const user = await api(`/users/${encodeURIComponent(ref)}/${mode}`, tok);
   const best = await api(`/users/${user.id}/scores/best?mode=${mode}&limit=100`, tok);
   const recent = await api(`/users/${user.id}/scores/recent?mode=${mode}&limit=100&include_fails=0`, tok);
+  await addModStars([...listOf(best), ...listOf(recent)], mode);
   return { user, best, recent };
+}
+
+// osu! lists a map's star rating without mods. DT, HR and friends change it, so ask for the
+// real one and remember it (data/starCache.json) instead of asking again every sync.
+const STAR_NEUTRAL = new Set(['CL', 'HD', 'NF', 'SD', 'PF', 'SO', 'BL', 'NS', 'MU', 'AC', 'TD']);
+const starCache = existsSync(file('starCache.json')) ? load('starCache.json') : {};
+async function addModStars(scores, mode) {
+  for (const s of scores) {
+    const mods = (s.mods ?? []).map((m) => (typeof m === 'string' ? { acronym: m } : m)).filter((m) => !STAR_NEUTRAL.has(m.acronym));
+    if (!mods.length || !s.beatmap?.id) continue;
+    const k = `${mode}|${s.beatmap.id}|${mods.map((m) => m.acronym + (m.settings ? JSON.stringify(m.settings) : '')).sort().join('+')}`;
+    if (starCache[k] == null && !process.env.SYNC_FIXTURE) {
+      try {
+        const r = await api(`/beatmaps/${s.beatmap.id}/attributes`, tok, { ruleset: mode, mods });
+        if (r.attributes?.star_rating != null) starCache[k] = Math.round(r.attributes.star_rating * 100) / 100;
+      } catch (e) { console.error(`No modded stars for ${k}: ${e.message}`); }
+    }
+    if (starCache[k] != null) s.moddedStars = starCache[k];
+  }
 }
 
 // ---------- helpers ----------
@@ -88,7 +113,7 @@ function score(s) {
     date: when ? ptParts(new Date(when)).date : ptParts(now).date,
     map: `${set.artist ?? '?'} — ${set.title ?? '?'}`,
     difficulty: bm.version ?? '?',
-    stars: bm.difficulty_rating != null ? Math.round(bm.difficulty_rating * 100) / 100 : null,
+    stars: s.moddedStars ?? (bm.difficulty_rating != null ? Math.round(bm.difficulty_rating * 100) / 100 : null),
     mods,
     accuracy: Math.round(acc * 100) / 100,
     pp: s.pp != null ? Math.round(s.pp * 100) / 100 : null,
@@ -109,7 +134,6 @@ const shortName = (p) => p.map.split(' — ').pop();
 const isSS = (p) => p.scoreRank === 'X' || p.scoreRank === 'XH';
 
 const isS = (p) => isSS(p) || p.scoreRank === 'S' || p.scoreRank === 'SH';
-const listOf = (r) => (Array.isArray(r) ? r : r?.scores ?? []);
 
 const MODES = [
   { id: 'fruits', name: 'Catch' },
@@ -297,6 +321,7 @@ function advanceMissions({ best, recent }, plays) {
 mkdirSync(file('modes'), { recursive: true });
 const meta = load('meta.json');
 const failed = [];
+const starsBefore = JSON.stringify(starCache);
 let changed = false;
 const ranks = {};
 
@@ -344,6 +369,7 @@ if (!campaign.completed && MODES.every((m) => inGoal(m.id))) {
   changed = true;
 }
 
+if (JSON.stringify(starCache) !== starsBefore) save('starCache.json', starCache);
 if (changed) {
   ms.milestones.push(...stamps);
   meta.lastUpdate = now.toISOString();

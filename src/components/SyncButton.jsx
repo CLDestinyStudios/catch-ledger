@@ -14,9 +14,9 @@ async function getJSON(url, init) {
 
 const LABEL = {
   idle: 'Sync now',
-  starting: 'Calling the guild…',
+  starting: 'Calling osu!…',
   running: 'Pulling from osu!…',
-  deploying: 'New hunt logged, updating…',
+  deploying: 'New scores in, updating…',
 };
 
 export default function SyncButton() {
@@ -58,20 +58,20 @@ export default function SyncButton() {
       const { status, body } = await getJSON('/api/sync', { method: 'POST' });
       if (status === 503) { setNote('The sync button isn’t switched on yet.'); return setPhase('idle'); }
       if (status === 429) { setNote(`Synced moments ago. Try again in ${fmt(body?.retryAfter ?? 60)}.`); return setPhase('idle'); }
-      if (status !== 202 && status !== 409) { setNote('The guild didn’t answer. Try again in a bit.'); return setPhase('idle'); }
+      if (status !== 202 && status !== 409) { setNote('No answer. Try again in a bit.'); return setPhase('idle'); }
 
       setPhase('running');
       const done = await waitForRun(status === 409 ? Date.parse(body.run.createdAt) : since);
       if (!done) { setNote('Still syncing. Refresh in a minute.'); return setPhase('idle'); }
       if (done.run.conclusion !== 'success') { setNote('That sync failed on GitHub. Try again in a few minutes.'); return setPhase('idle'); }
-      if (!done.mainSha || done.mainSha === BUILD_SHA) { setNote('Synced. Nothing new from osu! since the last report.'); return setPhase('idle'); }
+      if (!done.mainSha || done.mainSha === BUILD_SHA) { setNote('Synced. Nothing new from osu! since the last sync.'); return setPhase('idle'); }
 
       setPhase('deploying');
       if (await waitForDeploy(done.mainSha)) { location.reload(); return; }
       setNote('Synced. The new page is still building, refresh in a minute.');
       setPhase('idle');
     } catch {
-      setNote('The guild didn’t answer. Try again in a bit.');
+      setNote('No answer. Try again in a bit.');
       setPhase('idle');
     }
   }
