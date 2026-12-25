@@ -126,7 +126,7 @@
    "date": "2021-08-24",
    "map": "linear ring — enchanted love",
    "difficulty": "[7K] Necho's Another",
-   "stars": 3.14,
+   "stars": 2.93,
    "mods": [
     "4K"
    ],
@@ -352,7 +352,7 @@
    "date": "2021-02-10",
    "map": "Victorious Cast — Take a Hint feat. Victoria Justice & Elizabeth Gillies (Speed Up Ver.)",
    "difficulty": "[7K] Cris' Insane",
-   "stars": 2.31,
+   "stars": 2.22,
    "mods": [
     "4K"
    ],
@@ -370,7 +370,7 @@
    "date": "2021-03-04",
    "map": "GALNERYUS — RAISE MY SWORD",
    "difficulty": "[7K] A THOUSAND FLAMES",
-   "stars": 3.42,
+   "stars": 3.07,
    "mods": [
     "4K"
    ],
@@ -388,7 +388,7 @@
    "date": "2021-03-04",
    "map": "GYZE — HONESTY",
    "difficulty": "[7K] RIGHTEOUSNESS OF MORALITY",
-   "stars": 3.6,
+   "stars": 3.11,
    "mods": [
     "4K"
    ],
@@ -451,7 +451,7 @@
    "beatmapId": 5514426
   }
  ],
- "playsSynced": false,
+ "playsSynced": true,
  "rankHistory": [
   {
    "date": "2026-09-27",

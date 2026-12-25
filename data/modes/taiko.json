@@ -126,7 +126,7 @@
    "date": "2020-03-22",
    "map": "Musashi Project & Toshiro Masuda — Ofuzake Mode",
    "difficulty": "Marianna's Easy",
-   "stars": 0.67,
+   "stars": 0.83,
    "mods": [
     "DT"
    ],
@@ -144,7 +144,7 @@
    "date": "2026-11-10",
    "map": "BaconAkin — Yeah Boy - Shooting Stars",
    "difficulty": "Easy",
-   "stars": 0.74,
+   "stars": 0.99,
    "mods": [
     "NC"
    ],
@@ -274,7 +274,7 @@
    "date": "2026-11-10",
    "map": "TheFatRat ft. Laura Brehm — MAYDAY (Nightcore Mix)",
    "difficulty": "Easy",
-   "stars": 0.76,
+   "stars": 0.94,
    "mods": [
     "NC"
    ],
@@ -308,7 +308,7 @@
    "date": "2020-03-22",
    "map": "Nightcore — Lucky Star II",
    "difficulty": "Jar's Easy",
-   "stars": 0.8,
+   "stars": 0.96,
    "mods": [
     "DT"
    ],
@@ -422,7 +422,7 @@
    "date": "2020-03-22",
    "map": "IOSYS — Cirno's Perfect Math Class",
    "difficulty": "Easy",
-   "stars": 0.6,
+   "stars": 0.77,
    "mods": [
     "DT"
    ],
@@ -453,7 +453,7 @@
    "beatmapId": 5146659
   }
  ],
- "playsSynced": false,
+ "playsSynced": true,
  "rankHistory": [
   {
    "date": "2026-09-27",
