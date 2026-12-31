@@ -215,6 +215,30 @@
     "sh": 13,
     "a": 618
    }
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "morning",
+   "globalRank": 293050,
+   "countryRank": 54954,
+   "pp": 3149.08,
+   "accuracy": 95.86,
+   "playCount": 20030,
+   "playTimeSeconds": 1311581,
+   "level": 99,
+   "levelProgress": 33,
+   "rankedScore": 4433316313,
+   "totalScore": 20830545739,
+   "totalHits": 4553348,
+   "medals": 66,
+   "maxCombo": 1235,
+   "grades": {
+    "ss": 13,
+    "ssh": 11,
+    "s": 111,
+    "sh": 13,
+    "a": 618
+   }
   }
  ],
  "plays": [
