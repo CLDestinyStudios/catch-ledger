@@ -33,6 +33,22 @@
    "beatmapId": 4490210
   },
   {
+   "date": "2027-01-01",
+   "map": "UROBOROS — Black Swallowtail (TV Size)",
+   "difficulty": "Aku's Platter",
+   "stars": 3.01,
+   "mods": [],
+   "accuracy": 100,
+   "pp": 94.94,
+   "maxCombo": 469,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2264181/covers/cover@2x.jpg?1732133212",
+   "scoreRank": "X",
+   "beatmapsetId": 2264181,
+   "beatmapId": 4843810
+  },
+  {
    "date": "2026-12-24",
    "map": "Memme — Plasma Gun",
    "difficulty": "Hyper",
@@ -113,6 +129,22 @@
    "beatmapId": 2413833
   },
   {
+   "date": "2027-01-01",
+   "map": "you — Wake Up",
+   "difficulty": "platter",
+   "stars": 3.01,
+   "mods": [],
+   "accuracy": 99.38,
+   "pp": 88.46,
+   "maxCombo": 182,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2108845/covers/cover@2x.jpg?1704984844",
+   "scoreRank": "S",
+   "beatmapsetId": 2108845,
+   "beatmapId": 4426283
+  },
+  {
    "date": "2026-12-18",
    "map": "WangleLine — Dice",
    "difficulty": "Hard",
@@ -143,6 +175,22 @@
    "scoreRank": "S",
    "beatmapsetId": 2222005,
    "beatmapId": 4711100
+  },
+  {
+   "date": "2027-01-01",
+   "map": "Kurokotei — wtf",
+   "difficulty": "platter",
+   "stars": 3.01,
+   "mods": [],
+   "accuracy": 98.93,
+   "pp": 86.36,
+   "maxCombo": 176,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2068896/covers/cover@2x.jpg?1704931469",
+   "scoreRank": "S",
+   "beatmapsetId": 2068896,
+   "beatmapId": 4328918
   },
   {
    "date": "2026-12-11",
@@ -207,6 +255,22 @@
    "scoreRank": "S",
    "beatmapsetId": 2459003,
    "beatmapId": 5420317
+  },
+  {
+   "date": "2027-01-01",
+   "map": "SEBii — Play Poker Remix (w/ Maple) (Cut Ver.)",
+   "difficulty": "Rain",
+   "stars": 3.01,
+   "mods": [],
+   "accuracy": 99.69,
+   "pp": 82.75,
+   "maxCombo": 261,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1512572/covers/cover@2x.jpg?1626457259",
+   "scoreRank": "S",
+   "beatmapsetId": 1512572,
+   "beatmapId": 3101670
   },
   {
    "date": "2026-12-11",
@@ -641,20 +705,20 @@
    "beatmapId": 4948068
   },
   {
-   "date": "2026-12-04",
-   "map": "Kurokotei — wtf",
-   "difficulty": "platter",
-   "stars": 3.01,
+   "date": "2027-01-01",
+   "map": "saradisk — 183 - yo-kai disco",
+   "difficulty": "shameimaru's platter",
+   "stars": 3.18,
    "mods": [],
-   "accuracy": 98.22,
-   "pp": 68.69,
-   "maxCombo": 122,
+   "accuracy": 98.82,
+   "pp": 68.94,
+   "maxCombo": 195,
    "notes": "",
    "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/2068896/covers/cover@2x.jpg?1704931469",
+   "cover": "https://assets.ppy.sh/beatmaps/2159774/covers/cover@2x.jpg?1729867710",
    "scoreRank": "S",
-   "beatmapsetId": 2068896,
-   "beatmapId": 4328918
+   "beatmapsetId": 2159774,
+   "beatmapId": 4818782
   },
   {
    "date": "2026-12-10",
@@ -945,22 +1009,6 @@
    "beatmapId": 4835366
   },
   {
-   "date": "2026-12-22",
-   "map": "SEBii — Play Poker Remix (w/ Maple) (Cut Ver.)",
-   "difficulty": "Rain",
-   "stars": 3.01,
-   "mods": [],
-   "accuracy": 98.75,
-   "pp": 65.33,
-   "maxCombo": 200,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/1512572/covers/cover@2x.jpg?1626457259",
-   "scoreRank": "S",
-   "beatmapsetId": 1512572,
-   "beatmapId": 3101670
-  },
-  {
    "date": "2026-11-28",
    "map": "Ellen Joe (CV: Shion Wakayama) — MoeChakkaFire",
    "difficulty": "Hex's Platter",
@@ -991,6 +1039,22 @@
    "scoreRank": "S",
    "beatmapsetId": 1921382,
    "beatmapId": 3967057
+  },
+  {
+   "date": "2026-12-31",
+   "map": "Vengaboys — Boom, Boom, Boom, Boom!! (Nightcore & Cut Ver.)",
+   "difficulty": "Rain",
+   "stars": 3.72,
+   "mods": [],
+   "accuracy": 96.65,
+   "pp": 64.23,
+   "maxCombo": 129,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2572301/covers/cover@2x.jpg?1783121445",
+   "scoreRank": "A",
+   "beatmapsetId": 2572301,
+   "beatmapId": 5726106
   },
   {
    "date": "2026-12-10",
@@ -1329,20 +1393,20 @@
    "beatmapId": 3351184
   },
   {
-   "date": "2026-12-18",
-   "map": "Vengaboys — Boom, Boom, Boom, Boom!! (Nightcore & Cut Ver.)",
-   "difficulty": "Rain",
-   "stars": 3.72,
+   "date": "2027-01-01",
+   "map": "Jeff Williams — When It Falls (feat. Casey Lee Williams)",
+   "difficulty": "Platter",
+   "stars": 3.21,
    "mods": [],
-   "accuracy": 95.6,
-   "pp": 57.23,
-   "maxCombo": 143,
+   "accuracy": 98.64,
+   "pp": 57.13,
+   "maxCombo": 181,
    "notes": "",
    "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/2572301/covers/cover@2x.jpg?1783121445",
-   "scoreRank": "A",
-   "beatmapsetId": 2572301,
-   "beatmapId": 5726106
+   "cover": "https://assets.ppy.sh/beatmaps/366298/covers/cover@2x.jpg?1650644512",
+   "scoreRank": "S",
+   "beatmapsetId": 366298,
+   "beatmapId": 938027
   },
   {
    "date": "2026-12-04",
@@ -1505,22 +1569,6 @@
    "beatmapId": 5792412
   },
   {
-   "date": "2026-12-11",
-   "map": "saradisk — 183 - yo-kai disco",
-   "difficulty": "shameimaru's platter",
-   "stars": 3.18,
-   "mods": [],
-   "accuracy": 98.53,
-   "pp": 54.7,
-   "maxCombo": 194,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/2159774/covers/cover@2x.jpg?1729867710",
-   "scoreRank": "S",
-   "beatmapsetId": 2159774,
-   "beatmapId": 4818782
-  },
-  {
    "date": "2026-12-18",
    "map": "ClariS — Hitorigoto -TV MIX-",
    "difficulty": "Fii's Platter",
@@ -1551,54 +1599,6 @@
    "scoreRank": "S",
    "beatmapsetId": 2390090,
    "beatmapId": 5174883
-  },
-  {
-   "date": "2026-12-11",
-   "map": "dark cat — BUBBLE TEA (feat. juu & cinders)",
-   "difficulty": "Ascendance's Platter",
-   "stars": 2.91,
-   "mods": [],
-   "accuracy": 98.78,
-   "pp": 54.31,
-   "maxCombo": 246,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/769917/covers/cover@2x.jpg?1650663270",
-   "scoreRank": "S",
-   "beatmapsetId": 769917,
-   "beatmapId": 1630241
-  },
-  {
-   "date": "2026-12-22",
-   "map": "A-One — Wanna Be My Dream (Cut Ver.)",
-   "difficulty": "MomoX & Verti's Platter",
-   "stars": 3.02,
-   "mods": [],
-   "accuracy": 98.41,
-   "pp": 53.73,
-   "maxCombo": 251,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/1474048/covers/cover@2x.jpg?1639757346",
-   "scoreRank": "S",
-   "beatmapsetId": 1474048,
-   "beatmapId": 3325208
-  },
-  {
-   "date": "2026-11-21",
-   "map": "Hirano Aya, Katou Emiri, Fukuhara Kaori, Endou Aya — Motteke! Sailor Fuku (TV Size)",
-   "difficulty": "Platter",
-   "stars": 2.81,
-   "mods": [],
-   "accuracy": 98.43,
-   "pp": 52.97,
-   "maxCombo": 249,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/1822454/covers/cover@2x.jpg?1680360092",
-   "scoreRank": "S",
-   "beatmapsetId": 1822454,
-   "beatmapId": 3748300
   }
  ]
 }
