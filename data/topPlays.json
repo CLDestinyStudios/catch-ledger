@@ -433,6 +433,22 @@
    "beatmapId": 5534345
   },
   {
+   "date": "2027-01-01",
+   "map": "MARETU — Tool",
+   "difficulty": "Miel's Rain",
+   "stars": 3.49,
+   "mods": [],
+   "accuracy": 97.76,
+   "pp": 75.38,
+   "maxCombo": 97,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/2448475/covers/cover@2x.jpg?1768298226",
+   "scoreRank": "A",
+   "beatmapsetId": 2448475,
+   "beatmapId": 5352694
+  },
+  {
    "date": "2026-12-18",
    "map": "Kuroneko Dungeon — Ryuu to Shoujo to Decoherence",
    "difficulty": "RAIN",
@@ -591,6 +607,22 @@
    "scoreRank": "S",
    "beatmapsetId": 1446113,
    "beatmapId": 3354271
+  },
+  {
+   "date": "2027-01-01",
+   "map": "Morimori Atsushi — Mangetsu no Chikurin (MRM REMIX)",
+   "difficulty": "Platter",
+   "stars": 3.09,
+   "mods": [],
+   "accuracy": 99.38,
+   "pp": 71.2,
+   "maxCombo": 355,
+   "notes": "",
+   "screenshot": null,
+   "cover": "https://assets.ppy.sh/beatmaps/1631702/covers/cover@2x.jpg?1667887847",
+   "scoreRank": "S",
+   "beatmapsetId": 1631702,
+   "beatmapId": 3335518
   },
   {
    "date": "2026-12-18",
@@ -1567,38 +1599,6 @@
    "scoreRank": "S",
    "beatmapsetId": 2580772,
    "beatmapId": 5792412
-  },
-  {
-   "date": "2026-12-18",
-   "map": "ClariS — Hitorigoto -TV MIX-",
-   "difficulty": "Fii's Platter",
-   "stars": 3.17,
-   "mods": [],
-   "accuracy": 98.76,
-   "pp": 54.56,
-   "maxCombo": 149,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/624544/covers/cover@2x.jpg?1650650580",
-   "scoreRank": "S",
-   "beatmapsetId": 624544,
-   "beatmapId": 1316292
-  },
-  {
-   "date": "2026-11-28",
-   "map": "Rabdo — Tungtungride",
-   "difficulty": "Platter",
-   "stars": 2.99,
-   "mods": [],
-   "accuracy": 98.99,
-   "pp": 54.44,
-   "maxCombo": 187,
-   "notes": "",
-   "screenshot": null,
-   "cover": "https://assets.ppy.sh/beatmaps/2390090/covers/cover@2x.jpg?1758224580",
-   "scoreRank": "S",
-   "beatmapsetId": 2390090,
-   "beatmapId": 5174883
   }
  ]
 }
